@@ -1,4 +1,10 @@
+
+&nbsp;  
+
 <div style="page-break-after: always;"></div>
+
+&nbsp;  
+
 <p align=center><img src="images/ugima1.jpeg" alt="UG Image 1"></img></p>
 <h2 align="center">Welcome to VCC</h2>
 <h3 align="center">(Virtual Color Computer)</h3>
