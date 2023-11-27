@@ -3,7 +3,7 @@
 <h2 align="center">Welcome to VCC</h2>
 <h3 align="center">(Virtual Color Computer)</h3>
 
-View online: <https://github.com/VCCE/VCC/wiki/UserGuide/>
+View documents online: <https://github.com/VCCE/VCC/wiki>
 
 The Color Computer 3 was the last of a line of micro-computers
 designed by, and distributed through Radio Shack stores, released in
@@ -3021,7 +3021,7 @@ with the drive commands directly via ML, it will show it's nasty head.
 If you know any other bugs in VCC, please report them to the "Issues" page 
 on the VCC GitHub site where you downloaded this installation package.
 
-View online: <https://github.com/VCCE/VCC/wiki/UserGuide/>
+View documents online: <https://github.com/VCCE/VCC/wiki>
 
 &nbsp;  
 &nbsp;  
