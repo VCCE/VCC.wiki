@@ -555,7 +555,7 @@ found on the internet or you can make your own.
   - **CPU**
     - **Overclocking:** Set as desired. Can effect game play.
     - **Memory Size:** 2048k
-    - **CPU:** MC6809 or MC6309, depending on OS9/NitrOS9 version.
+    - **CPU:** MC6809 or HD6309, depending on OS9/NitrOS9 version.
   - **Display**
     - **Monitor Type:** - RGB
     - **Frame Skip:** Default
@@ -1176,7 +1176,7 @@ memory size of your Coco 3 emulation.
     - **8192 K** - Emulates Paul T. Barton's 8 meg memory board
   - **CPU** - This option allows CPU selection for your Coco 3
     - **Motorola MC6809** - The standard Color Computer 6809 CPU
-    - **Hitachi HD6309** - Emulates use of Hitachi's HD6039 CPU.  Faster
+    - **Hitachi HD6309** - Emulates use of Hitachi's HD6309 CPU.  Faster
       than the 6809 with an enhanced instruction set.  This CPU was a popular
       mod for Coco users in the early 1990s.
 
