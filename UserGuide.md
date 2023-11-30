@@ -31,7 +31,7 @@ Unfortunately in 1991 Tandy decided to discontinue the line.
 Lack of support didn't seem to deter the fans. Third party vendors
 stepped in to fill the void. New products were and are still being
 developed. Today you can buy 512k memory cards, IDE and SCSI
-hard disk interfaces and faster, more powerful CPUs in the HD63B09E.
+hard disk interfaces and faster, more powerful CPUs in the HD6309.
 There is even a free user supported Multi-tasking Multi-User OS
 (NitrOS9) available for this more than three decade old 8 bit machine.
 
