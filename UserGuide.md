@@ -1176,7 +1176,7 @@ memory size of your Coco 3 emulation.
     - **8192 K** - Emulates Paul T. Barton's 8 meg memory board
   - **CPU** - This option allows CPU selection for your Coco 3
     - **Motorola MC6809** - The standard Color Computer 6809 CPU
-    - **Hitachi HD6309** - Emulates use of Hitachi's HD68B09 CPU.  Faster
+    - **Hitachi HD6309** - Emulates use of Hitachi's HD6039 CPU.  Faster
       than the 6809 with an enhanced instruction set.  This CPU was a popular
       mod for Coco users in the early 1990s.
 
