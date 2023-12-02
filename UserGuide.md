@@ -31,7 +31,7 @@ Unfortunately in 1991 Tandy decided to discontinue the line.
 Lack of support didn't seem to deter the fans. Third party vendors
 stepped in to fill the void. New products were and are still being
 developed. Today you can buy 512k memory cards, IDE and SCSI
-hard disk interfaces and faster, more powerful CPUs in the HD6309.
+hard disk interfaces and faster, more powerful CPUs in the HD63B09E.
 There is even a free user supported Multi-tasking Multi-User OS
 (NitrOS9) available for this more than three decade old 8 bit machine.
 
@@ -246,7 +246,7 @@ user of VCC as well as the "real" Color Computer 1, 2, & 3 hardware.
 As new developments are made on VCC, we hope to expand this manual as
 needed.
 
-As one last note: VCC *will* *always* *be* in a BETA state and by no
+As one last note: VCC is in a BETA state and by no
 means is a finished product. As of this release, quite a few things
 have been changed from the original. There are still many bugs to be
 worked out and enhancements to be added. It is this very reason the
@@ -264,10 +264,6 @@ tried to keep the "look and feel" of the real machine while
 maintaining a sense of a newer and better machine. There may be a few
 bugs lurking in the remnants of the old C code, but for the most part,
 the emulation is still one of the best Coco 3 emulations available.
-Currently, work is underway to convert VCC to *multi-platform*
-software, enabling VCC to be run on Windows, Mac, Linux and possibly
-even Mobile Devices. If this is accomplished, we will have a Coco 3
-emulator available for most *modern* systems.
 
 *System Requirements*
 -----------------------
@@ -405,8 +401,7 @@ The VCC Color Computer 3 installation is complete.
 ### *VCC 2.x.x.x Installation Zip File*
 
 Alternately, you can download the VCC 2.x.x.x zip file and install VCC
-as you please. This file will unzip to your desired folder and you
-will have to manually copy files to any destination you choose.
+as you please. This file can be unzipped to your desired folder.
 
 ### *VCC Installation Package Contents*
 
@@ -956,10 +951,9 @@ cartridge slot add the following entries to the Cartridge menu:
       needed for the module to function using Coco Basic. This action may
       reset the Coco 3 based cartridge settings in the Misc tab. There
       is no advantage to selecting a module that does not require a rom.
-    - **Persistent Pak Images (New)** - Allows VCC to *remember* which
+    - **Persistent Pak Images** - Allows VCC to *remember* which
       carts you have selected and reloads them each time you run VCC. This
-      function is still a little wonky, but works unless you remove and
-      reinsert the MPI.
+      works unless you remove and reinsert the MPI.
 
 **fd502.dll**
 
