@@ -401,7 +401,8 @@ The VCC Color Computer 3 installation is complete.
 ### *VCC 2.x.x.x Installation Zip File*
 
 Alternately, you can download the VCC 2.x.x.x zip file and install VCC
-as you please. This file can be unzipped to your desired folder.
+as you please. This can be unzipped to your desired folder.  Newer
+versions of Windows may require you to mark the files as "safe."
 
 ### *VCC Installation Package Contents*
 
@@ -1555,17 +1556,23 @@ closed, the emulator's framerate are not impacted.
 64KB processor space. All values in the memory display are updated in
 real time.
 
+<p align=center><img src="images/ugima54.png" alt="UG Image 54"></img></p>
 **Processor State** - Selecting the Processor State option will show the
-internals of the CPU. All values displayed are updated in real
-time. Use the "Halt", "Run", and "Step" buttons to control CPU state.
-The "SetPC" box and button can be used to change the program counter to 
-a specific hex address.  The CPU must be halted to change the PC. 
+Processor Window which shows CPU registor values and the current instruction
+in real time.  Use the "Halt", "Run", and "Step" buttons to control
+instruction execution.  Use the "SetPC" box to change the program counter to 
+a specific hex address.  The CPU must be halted to change the PC.
 
-<p align=center><img width="600" height="400"
-   src="images/ugima30.jpeg" alt="UG Image 30"></img></p>
+<p align=center><img src="images/ugima55.png" alt="UG Image 55"></img></p>
+**Disassembly** - Selecting the Disassembly option will show the
+Disassembly Window.  If you enter a "From" and "To" address range and 
+press the "Apply" button the window will show you disassembled code for
+that range.  Addresses must be entered in hexidecimal and the maximum
+range is 4K butes (1000 hex).
 
+<p align=center><img src="images/ugima56.png" alt="UG Image 56"></img></p>
 **Breakpoints** - Selecting the breakpoints option will allow you
-    to load an LWASM source listing and set breakpoints.
+to load an LWASM source listing and set breakpoints.
 
 The Source Debugger can only deal with certain source listings. Currently the 
 breakpoints window will only accept  *LWASM Source Listings*. To create such as 
