@@ -1,5 +1,6 @@
 <h2 align="center">Vcc Change Log</h2>
-- VCC v2.1.8.3
+
+- VCC v2.1.8.3 Jan/2024
     - Add instruction decode to Debugger Processor Window - EJJ
     - Add Disassembler Window - EJJ
     - Add command line auto paste option - EJJ
