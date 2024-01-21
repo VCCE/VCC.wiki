@@ -2287,9 +2287,8 @@ emulation.
 <div style="page-break-after: always;"></div>
 <h2 align="center">The VCC Command Line Options</h2>
 
-VCC allows a couple of command line options. One has been
-available since at least VCC 1.42, and the other is a new addition in
-a recent release. It is expected more options will be added at a later date
+VCC allows a few command line options. One has been available since 
+at least VCC 1.42.  It is expected more options will be added.
 
 *NOTE: Command line options are used in the Windows "Command Prompt".
 You must change directory to the location of the VCC installation
@@ -2321,6 +2320,18 @@ To use the quick file load function you can use the command line as follows:
  Caution that if you associated these file types with a previous version of
  Vcc you may have de-associate them first. Windows does not include full paths
  in program associations.
+
+ **Auto Paste Text** - You can specify a basic command that will be auto pasted
+ into DECB when VCC starts using the -p option followed by the command or
+ commands seperated by colons.  If there are spaces in the command string
+ it must be surrounded by double quotes. However double quotes are allowed
+ within the quoted string, as shown in the second example:
+ <pre>
+   To auto run the dos command:
+     C> vcc -pDOS
+   Auto load a bin file from disk and exec it:
+     C> vcc -p "drive 3: loadm "sig": exec"
+ </pre>
 
  **Custom VCC.ini Load ** - You can load a custom vcc.ini file
  from the command line in a Windows Command Prompt. You must first have
