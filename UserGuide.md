@@ -2645,10 +2645,12 @@ Floppy from the menu.
  card under VCC without any driver modifications. As such it is
  compatible the both HDB-DOS and the Super-Driver currently in the
  Toolshed and NitrOS9 repositories. It adds three menu items used to
- Insert/Eject backup images (.IMG files) created by the sideutil program
- and to set the base address of the virtual controller. Also note that
- currently the sideutil program only allows dumping of removable CF
+ Insert/Eject backup images (.IMG files) created by SideKick Utility
+ programs and to set the base address of the virtual controller. Note that
+ currently the SideKick utility only allows dumping of removable CF
  cards, Hard disks are not currently supported for safety reasons.
+ Sidekick and Sidekick Utilities for HDB-DOS can be found in the
+ Color Computer Archive.
 
 <p align=center><img src="images/ugima43.jpeg" alt="UG Image 43"></img></p>
 
