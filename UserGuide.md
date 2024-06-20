@@ -1027,7 +1027,7 @@ Selecting the Processor State option will show the Processor Window which shows 
 #### Disassembler
 
 <p align=center><img src="images/ugima55.png" alt="UG Image 55"></img></p>
-Selecting the Disassembler option will show the Disassembler Window.  If you enter an address and press the "Apply" button the window will show you disassembled code for that address. Addresses must be entered in hexidecimal. The disassembled code can be used to set breakpoints. In addition, if the processor is paused (halted) while the Disassembly Window is open it will disassemble code starting at the current CPU address. A disassembler tutorial can be found at https://github.com/VCCE/VCC/wiki.
+Selecting the Disassembler option will show the Disassembler Window.  If you enter an address and press the "Apply" button the window will show you disassembled code for that address. Addresses must be entered in hexadecimal. The disassembled code can be used to set breakpoints. In addition, if the processor is paused (halted) while the Disassembly Window is open it will disassemble code starting at the current CPU address. A disassembler tutorial can be found at https://github.com/VCCE/VCC/wiki.
 
 #### Source Debugger
 
