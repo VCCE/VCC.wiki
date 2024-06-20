@@ -634,7 +634,7 @@ Displays the 64KB memory space that is visible to the processor. Even though the
 
 This displays the current state of the processor. Internal registers, Condition Code Register, stack/user pointers, and the program counter are updated in real time. In addition, you can halt, step, and run the processor at any time.  When the processor is halted you can also change the PC register and step or run from that point.
 
-### Disassembly
+### Disassembler
 
 This window disassembles a selected range addresses and allows the setting of breakpoints. It also tracks and displays a disassembly of code that was executing when the CPU is paused.  This provides machine level debugging for a loaded program.
 
@@ -1024,10 +1024,10 @@ Selecting the memory display option will present the 64KB processor space. All v
 <p align=center><img src="images/ugima54.png" alt="UG Image 54"></img></p>
 Selecting the Processor State option will show the Processor Window which shows CPU registor values and the current instruction in real time.  Use the "Halt", "Run", and "Step" buttons to control instruction execution.  Use the "SetPC" box to change the program counter to a specific hex address.  The CPU must be halted to change the PC.
 
-#### Disassembly
+#### Disassembler
 
 <p align=center><img src="images/ugima55.png" alt="UG Image 55"></img></p>
-Selecting the Disassembly option will show the Disassembly Window.  If you enter an address and press the "Apply" button the window will show you disassembled code for that address. Addresses must be entered in hexidecimal. The disassembled code can be used to set breakpoints. In addition, if the processor is paused (halted) while the Disassembly Window is open it will disassemble code starting at the current CPU address. A disassembler tutorial can be found at https://github.com/VCCE/VCC/wiki.
+Selecting the Disassembler option will show the Disassembler Window.  If you enter an address and press the "Apply" button the window will show you disassembled code for that address. Addresses must be entered in hexidecimal. The disassembled code can be used to set breakpoints. In addition, if the processor is paused (halted) while the Disassembly Window is open it will disassemble code starting at the current CPU address. A disassembler tutorial can be found at https://github.com/VCCE/VCC/wiki.
 
 #### Source Debugger
 
