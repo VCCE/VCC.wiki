@@ -3,7 +3,7 @@
 
 # Virtual Color Computer User Guide (VCC)
 
-This Guide is written using github markdown and is available online at <https://github.com/VCCE/VCC/wiki>. The online version is updated frequenty and is likely to be more up-to-date but might describe features not yet in release you are using. The MarkText program (github.com/marktext/marktext) is used to generate the PDF version of the guide.
+This Guide is written using github markdown and is available online at <https://github.com/VCCE/VCC/wiki>. The online version is updated frequenty and is likely to be more up-to-date but might describe features not yet in the release you are using. The MarkText program (github.com/marktext/marktext) is used to generate the PDF version of the guide.
 
 VCC is a Tandy Color Computer 3 emulator that runs on the Windows operating system (Windows XP or greater). It allows software written for this 30+ year old computer to run on modern hardware.  Please take the time to read this guide to discover some of the features and shortcomings of this emulator.  Vcc is a CoCo3 emulator only, it does not emulate a CoCo2 or CoCo1.
 
@@ -39,7 +39,7 @@ You should have received a copy of the GNU General Public License along with thi
 
 The code that comprises this emulator was written by Joseph Forgeone with the following exceptions:
 
-The RGB to composite color conversion algorithm, Floppy disk CRC algorithm and the 32x16 font set were borrowed from M.E.S.S. The MESS source was also a valuable source of technical information, without which, this emulator would not be as good as it is today.
+The RGB to composite color conversion algorithm, Floppy disk CRC algorithm and the 32x16 font set were borrowed from M.E.S.S. The MESS source is a valuable source of technical information, without which, this emulator would not be as good as it is today.
 
 The "Becker Port" implementation was patched by Aaron Wolfe and David Ladd, giving "VCC 1.4.3b" the ability to communicate to the host PC via the DriveWire4 protocol and since then, in VCC 2.0.1, the Becker Port was moved to a cartridge emulation "becker.dll" and must be loaded into the MPI.
 
@@ -65,14 +65,15 @@ Aaron Wolfe and David Ladd for the addition of the "Becker Port" for using VCC w
 
 Gary Colbourn for his work in converting Joseph's Visual Studio 6 C++ code to compile in Visual Studio 2015 Community Edition.
 
-Wes Gale for his bug hunting and squashing during the initial release
-of VCC to open source.
+Wes Gale for his bug hunting and squashing during the initial release of VCC to open source.
 
 Walter Zambotti for his contribution in fixing the HD6309 CPU to function properly and adding in the missing instructions. Also for inspiring us to add a second hard drive.
 
 David Johnson for an extensive proofreading of the VCC manual and pointing out MANY typos for me.
 
 Mike Rojas for his great work on the VCC Debugger. This one has been a long time coming and we hope it will get even better in the future.
+
+Bill Pierce for keeping the project alive, for all his great insights, contacts, and knowledge of how Color Computers are being used by the community.  Without Bill VCC would not have advanced much beyond Joesph Forgeone's orginal work
 
 Especially James Ross, James Rye, Peter Westburg (R.I.P.), Ed Jaquay, and Trey Tomes for their endless work on the enhancements and bug fixes of the last couple of releases. Without them, we would not be making this release.
 
