@@ -62,7 +62,7 @@ You can use Processor State "Step" button or the Disassembler 'S' key to step th
 
 ### Setting a breakpoint
 
-With Vcc halted at the DECB promp set a breakpoint on the RTS instruction at A7D7.  Decode and use the mouse to click on the line containing the RTS and press the 'B' key.  The address at that line will turn red to indicate that there is a breakpoint there.  If you press the 'L' key a listbox will show all the break points that have been set.  (Don't worry about remembering all these keys, clicking on the HELP button will show them)
+With Vcc halted at the DECB prompt set a breakpoint on the RTS instruction at A7D7.  Decode and use the mouse to click on the line containing the RTS and press the 'B' key.  The address at that line will turn red to indicate that there is a breakpoint there.  If you press the 'L' key a listbox will show all the break points that have been set.  (Don't worry about remembering all these keys, clicking on the HELP button will show them)
 
 ![fig dis04](images/dis04.png)
 

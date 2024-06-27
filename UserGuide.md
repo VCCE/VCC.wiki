@@ -453,6 +453,7 @@ This tab allows you to select various Coco 3 system defaults such as memory, CPU
 - **CPU**
   - **Motorola MC6809 CPU** - Emulates the stock CPU installed in the Coco3.
   - **Hitachi HD6309 CPU** - Emulates the aftermarket Hitachi 6309 instruction/speed enhanced CPU.
+- **Enable Break** - Checking this box enables lwasm BREAK instruction ($113E)
 
 <span style="color:red">WARNING: If the CPU type or memory size is changed the Coco3 will reset and all memory contents will be erased.</span>
 
@@ -727,7 +728,7 @@ items reside here.
 ### CPU Tab
 
 <p align=center><img width="400" height="450"
-   src=images/ugima5.jpeg alt="UG Image 5"></img></p>
+   src=images/ugima5.png alt="UG Image 5"></img></p>
 
 The CPU tab is where you select the CPU type used in VCC and the
 memory size of your Coco 3 emulation.
@@ -750,6 +751,7 @@ memory size of your Coco 3 emulation.
   - **Hitachi HD6309** - Emulates use of Hitachi's HD6309 CPU.  Faster
     than the 6809 with an enhanced instruction set.  This CPU was a popular
     mod for Coco users in the early 1990s.
+- **Enable Break** - Checking this box enables lwasm BREAK instruction to halt the CPU. If box is unchecked $113E is a two byte NOP.
 
 ### Display Tab
 
@@ -1014,20 +1016,28 @@ The Debugger menu allows selection of several debugger windows that allow you to
 
 **Note:** Interrogating the machine's internals and displaying the results in real time *may* impact the frame rate of the emulator. On reasonably fast machines this will not be an issue. However, if you are playing a graphic intensive game and want to maintain 60 FPS, keep the debugger windows closed until you need them. When the windows are closed, the emulator's framerate are not impacted.
 
+<div style="page-break-after: always;"></div>
+
 #### Memory Display
 
-<p align=center><img src="images/ugima28.jpeg" alt="UG Image 28"></img></p>
-Selecting the memory display option will present the 64KB processor space. All values in the memory display are updated in real time.
+<p align=center><img src="images/ugima28.png" alt="UG Image 28"></img></p>
+Selecting the memory display give a hex memory dump. If the "Real Memory" box is checked a starting block number can be entered. Otherwise the 64KB processor space is shown. Entering an address in the find box will move the display to the 0-$FFFF address or block offset.  Values in the memory display are updated in real time.  Memory can be edited by double clicking on any byte in the display to enter edit mode.  The byte will turn red and can be changed by entering hex digits.  Pressing the Enter key commits the change and advances to the next byte for editing.
 
-#### Processor State
+<div style="page-break-after: always;"></div>
+
+### Processor State
 
 <p align=center><img src="images/ugima54.png" alt="UG Image 54"></img></p>
 Selecting the Processor State option will show the Processor Window which shows CPU registor values and the current instruction in real time.  Use the "Halt", "Run", and "Step" buttons to control instruction execution.  Use the "SetPC" box to change the program counter to a specific hex address.  The CPU must be halted to change the PC.
+
+<div style="page-break-after: always;"></div>
 
 #### Disassembler
 
 <p align=center><img src="images/ugima55.png" alt="UG Image 55"></img></p>
 Selecting the Disassembler option will show the Disassembler Window.  If you enter an address and press the "Apply" button the window will show you disassembled code for that address. Addresses must be entered in hexadecimal. The disassembled code can be used to set breakpoints. In addition, if the processor is paused (halted) while the Disassembly Window is open it will disassemble code starting at the current CPU address. A disassembler tutorial can be found at https://github.com/VCCE/VCC/wiki.
+
+<div style="page-break-after: always;"></div>
 
 #### Source Debugger
 
@@ -1061,6 +1071,8 @@ When the CPU halts, the breakpoint window will scan the source listing and locat
 **Note 1:** The source listing is used as the only means of source debugging. No disassembly of machine code is performed. This means if the program uses self-modifying code or data as instructions, the source listing window may not reflect exactly what the machine is executing. The memory window will contain the exact bytes seen by the processor, but the source listing may not. However, the breakpoint window will try its best to stay relevant to the area of the code being executed.
 
 **Note 2** The Source Debugger only works for programs currently loaded in memory accessible to the processor.  Programs not mapped by the MMU can not be debugged with this tool.
+
+<div style="page-break-after: always;"></div>
 
 #### MMU Monitor
 

@@ -4,6 +4,7 @@
     - Disassembler window breakpoints and step code when paused - EJJ.
     - Support for lwasm "BREAK" instruction (0x113E) - EJJ
     - Disassembler documentation
+    - Support CR line endings when pasting text
     - User Guide fixes
 
 - VCC v2.1.8.3 Jan/2024
