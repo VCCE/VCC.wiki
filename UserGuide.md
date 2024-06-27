@@ -3,9 +3,9 @@
 
 # Virtual Color Computer User Guide (VCC)
 
-This Guide is written using github markdown and is available online at <https://github.com/VCCE/VCC/wiki>. The "MarkText" (github.com/marktext/marktext) program is used to generate the PDF version.
+This Guide is written using github markdown and is available online at <https://github.com/VCCE/VCC/wiki>. The online version is updated frequenty and is likely to be more up-to-date but might describe features not yet in release you are using. The MarkText program (github.com/marktext/marktext) is used to generate the PDF version of the guide.
 
-VCC is a Tandy Color Computer 3 emulator that runs on the Windows operating system (Windows XP or greater). It allows software written for this 30+ year old computer to run on modern hardware.  Please take the time to read this guide to discover some of the features and shortcomings of this emulator.
+VCC is a Tandy Color Computer 3 emulator that runs on the Windows operating system (Windows XP or greater). It allows software written for this 30+ year old computer to run on modern hardware.  Please take the time to read this guide to discover some of the features and shortcomings of this emulator.  Vcc is a CoCo3 emulator only, it does not emulate a CoCo2 or CoCo1.
 
 You should be aware that VCC by it's self only emulates the Coco 3 with no peripherals. Peripherals are added by run-time plug-ins that emulate the various add-in cards that were/are available. See the section on Loadable Modules for an explanation of this.
 
@@ -37,8 +37,7 @@ VCC is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY;
 
 You should have received a copy of the GNU General Public License along with this program. If not, see <http://www.gnu.org/licenses/>.
 
-The code that comprises this emulator was written by Joseph Forgeone
-with the following exceptions:
+The code that comprises this emulator was written by Joseph Forgeone with the following exceptions:
 
 The RGB to composite color conversion algorithm, Floppy disk CRC algorithm and the 32x16 font set were borrowed from M.E.S.S. The MESS source was also a valuable source of technical information, without which, this emulator would not be as good as it is today.
 
@@ -146,7 +145,7 @@ The Windows requirements are:
 
 3. On older Windows systems (XP), We suggest at least 512 meg of memory.  On newer systems (Vista and greater), We suggest at least 1 gigabyte or memory, and 4 gigs for heavy users, especially if using DriveWire4.
 
-4. DirectX 9 or greater. Most Windows PC graphics systems will work well with VCC. (some newer versions of Windows may need the "DirectX 9 runtime" dll).
+4. DirectX 9 or greater.  Most Windows PC graphics systems will work with VCC.  The known incompatibilities seem to affect full screen mode. Even if full screen mode has issues, Vcc should run well in windowed mode.
 
 5. If you are using VCC with DriveWire4, an internet connection is also desirable.
 
@@ -156,7 +155,7 @@ The Windows requirements are:
 
 VCC is distributed in a self-installing executable package. Just "double click" the "VCC setup.exe" and follow the prompts. Windows will install all components and provide a Desktop icon for starting VCC.  If you want to install VCC in a different location than the default, choose the "Custom" option when installing, otherwise, VCC will normally install to "C:\\Program Files (x86)\\VCC" on your hard drive.
 
-Alternately, you can download the VCC 2.x.x.x zip file and install VCC as you please. This can be unzipped to your desired folder.  Newer versions of Windows may require you to mark the files as "safe."
+Alternately, you can download the VCC 2.x.x.x zip file and install VCC as you please. This can be unzipped to your desired folder. All .dll's and supplied .rom files should be kept in the same folder as Vcc.exe. Newer versions of Windows may require you to mark the files as "safe."
 
 VCC allows several setup configurations with RGB or Composite monitor emulation, 6809 or 6309 CPU, from 128k to 8 megabytes of memory, and many others. In these next sections we will try to step through each option and explain its function.
 
