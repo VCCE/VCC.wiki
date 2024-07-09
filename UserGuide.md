@@ -359,7 +359,7 @@ Allows you to remap your PC keyboard to different keymaps to emulate the layout 
 
 <p align=center><img src="images/ugima8.png" alt="UG Image 8"></img></p>
 
-**Joysticks** contains controls for using the mouse or keyboard as Coco joysticks. There are two panels for settings, one for the Left Joystick and one for the Right Joystick. 
+**Joysticks** contains controls for using the mouse or keyboard as Coco joysticks. There are two panels for settings, one for the Left Joystick and one for the Right Joystick.
 
 - **Audio** - Disabled. The intent is this will be used to emulate 6 bit audio sampling through the Joystick port similar to some Coco software sampling packages.
 - **Joystick** - Allows selection of any joystick connected to the PC.
@@ -381,7 +381,7 @@ Allows you to remap your PC keyboard to different keymaps to emulate the layout 
 
 <div style="page-break-after: always;"></div>
 
-### Misc 
+### Misc
 
 <p align=center><img src="images/ugima9.png" alt="UG Image 9"></img></p>
 
@@ -469,11 +469,11 @@ Tandy FD-502 Disk controller. Inserting this adds entries to the cartrige that a
 - **FD-502 Drive 2** - Browse virtual disk images (.dsk) into Slot 2
 - **FD-502 Drive 3** - Browse virtual disk images (.dsk) into Slot 3
 - **New Disk Image**
-  
+
 <p align=center><img src="images/ugima16.jpeg" alt="UG Image 19"></img></p>
 
 This menu comes up when a non-existing filename is entered when inserting a disk into a slot. Here you can specify an image type and track count for a new disk image and VCC will create the file for you
-  
+
   - **DMK** - DMK virtual disk image type
   - **JVC** - JVC virtual disk imagetype (preferred)
   - **VDK** - VDK virtual disk image type
@@ -509,7 +509,7 @@ This dll enables hard drive emulation.  To use this dll fd502.dll should also be
 - **Hard Drive 1** - Insert hard drive images (.vhd) here.
 
 - **Create Hard Disk Image**
-  
+
 <p align=center><img src="images/ugima19.jpeg" alt="UG Image 19"></img></p>
 
 If a non-existing file is typed into a VHD "Insert" selection Vcc will bring up the "Create Hard Disk Image" menu in which you can create a new VHD of that name.
@@ -598,6 +598,8 @@ Selecting the memory display give a hex memory dump. If the "Real Memory" box is
 
 ### Processor State
 
+<p align=center><img src="images/ugima57.png" alt="UG Image 57"></img></p>
+
 This displays the current state of the processor. Register values are displayed and updated in real time. In addition, you can halt, step, and run the processor at any time.  When the processor is halted you can also change the PC register and step or run from that point.
 
 <div style="page-break-after: always;"></div>
@@ -620,7 +622,7 @@ This window allows you to load an LWASM assembler listing and set breakpoints. T
  lwasm \--format=decb \--list=sr3.lst \--output=sr3.bin sr3.asm
 </pre>
 
- This produces a listing file like this:
+This produces a listing file like this:
 
     6000 1A50       ( sr3.asm):00047 START  ORCC    #$50 * Turn off interrupts
     6002 7FFF40     ( sr3.asm):00048        CLR     $FF40
@@ -786,13 +788,13 @@ This is a view of the VCC screen showing the "status line".  The status line con
 
 ## Configuring VCC
 
- This section will try to explain the options to configure VCC for normal use.
+This section will try to explain the options to configure VCC for normal use.
 
- Setting up VCC should be as easy as double clicking the VCC setup file icon and following the onscreen prompts. We have tried to make the *default* as close to a "stock" Tandy Color Computer 3, just as you would have bought it in 1986.
+Setting up VCC should be as easy as double clicking the VCC setup file icon and following the onscreen prompts. We have tried to make the *default* as close to a "stock" Tandy Color Computer 3, just as you would have bought it in 1986.
 
 ### VCC Defaults
 
- Here are the default settings for VCC.
+Here are the default settings for VCC.
 
 - Audio - Primary Sound Driver. This should default to whatever your
     PC is using.
@@ -824,15 +826,15 @@ The emulator can be configured many ways and emulate some of the more unique Col
 
 VCC will remember any settings you make and these settings become the "default" for running VCC in the future.
 
-See the VCC Quick Start guide for common scenarios. 
+See the VCC Quick Start guide for common scenarios.
 
 ### Using the MultiPak Interface
 
 Included with VCC is an emulation of the Tandy MultiPak Interface (MPI). To use the MPI, Click the "Cartridge" menu selection at the top of the emulator window. Select "Cartridge" (actually, the only choice initially). Select "Load Cart". If the navigation panel does not start in your VCC installation folder, you must navigate to this folder, usually "C:\\Program Files (x86)\\VCC xxxx" (or wherever you installed it, \"xxxx\" being the version number). Select the "mpi.dll" and click "Open". On some more *modern* versions of Windows (Vista, 7, 8 & 10), the ".dll" extension may be hidden from view. If this is the case, just select "mpi".
 
- Once you have loaded the MPI, you will notice now that the "Cartridge" menu has expanded. You will see 4 "Cartridge Slots" and an "MPI Config" selection. These "slots" are where you insert the custom "ROM carts" included with the VCC installation or most any of the "ROM carts" you can find and download from any of the Color Computer archive websites. To use a ROM cart, you must *select* the proper slot in the "MPI Config". Just move the "Slot Select" slider to the slot in which you have inserted the cart.
+Once you have loaded the MPI, you will notice now that the "Cartridge" menu has expanded. You will see 4 "Cartridge Slots" and an "MPI Config" selection. These "slots" are where you insert the custom "ROM carts" included with the VCC installation or most any of the "ROM carts" you can find and download from any of the Color Computer archive websites. To use a ROM cart, you must *select* the proper slot in the "MPI Config". Just move the "Slot Select" slider to the slot in which you have inserted the cart.
 
- The Color Computer came with two kinds of cartridges. Most only contained rom images of programs that the Coco would run. This was typical of game and utility carts. VCC expects these to be stored as .ROM files. The other kind of cartridge contained peripheral hardware in addition to rom. VCC requires these to be custom .DLL files written specifically for it.
+The Color Computer came with two kinds of cartridges. Most only contained rom images of programs that the Coco would run. This was typical of game and utility carts. VCC expects these to be stored as .ROM files. The other kind of cartridge contained peripheral hardware in addition to rom. VCC requires these to be custom .DLL files written specifically for it.
 
 VCC comes with several of these DLL carts:
 
@@ -917,9 +919,9 @@ All that is currently know about the GMC is that it is an emulation of the "TI S
 
 Additional information on the GMC, and some found from the "CoCopedia" WIKI site is the document "Game Master Cart Info" included in this distribution.
 
-### System ROMs
+### System and DLL ROMs
 
-Program Packs (ROM) images contain 6x09 programs that are executed by the emulated Coco. They must be installed in VCC's home directory, which is "C:\\Program Files\\VCC x.x.x.x" by default.
+These are ROM images that contain 6x09 programs that are required by the emulated Coco or hardware emulation DLLs. They must be installed in VCC's home directory, which is "C:\\Program Files\\VCC x.x.x.x" by default.
 
 This installation of VCC comes with the following ROM images installed in the VCC installation folder along with the emulator and it's supporting software:
 
@@ -948,7 +950,8 @@ Or in a Windows hex editor, you can change the values permanently by changing th
 - **"hdbdw3bck w-offset 5A000.rom"**
   "Becker Port" HDBDOS ROM without the *speedup* (2 MHz) poke installed. This ROM allows time critical Games and Apps that do not run well (or run too fast) with the speedup poke.
 
-Compiled from the HDBDOS sources at the ToolShed repository, but modified for using dual partitioned VHD images for OS-9 and RSDOS. The offsets are set at "$5A000" for *standard* VHD images that use a 90 megabyte OS- 9 partition and and RSDOS partition with 256 virtual drives.
+- **"rs232.rom"**
+   The rs232.rom is a copy of the rom from the Radio Shack Deluxe RS232 program Pack. It is loaded by acia.dll.
 
 The RGBDOS and HDBDOS ROMs offsets can be changed to match any size VHD images with any size partitions using the methods used above for the RGBDOS ROM. The same ROM addresses apply to HDBDOS. To calculate the proper offset for your VHD partition, We suggest using Robert Gault's "SPECS.BAS" program found on "RGBDOS Tools Disk image" found on his website (listed above). This program will calculate the size of your OS-9 partition (which must come first) and give you the proper offset to the RSDOS partition. The SPECS.BAS program can be found on the "Tools.dsk" in the RGBDOS zip available for download on his site.
 
@@ -962,13 +965,13 @@ Also note that the "hdblba.rom" used for SuperIDE on DECB that was distributed w
 
 ## The VCC Command Line Options
 
-VCC allows a few command line options. One has been available since at least VCC 1.42.  It is expected more options will be added.
+VCC allows a few command line options. One has been available since at least VCC 1.42. It is expected more options will be added.
 
-*NOTE: Command line options are used in the Windows "Command Prompt".  You must change directory to the location of the VCC installation directory or use the complete file path to "VCC.exe" before using any command line options.*
+*NOTE: Command line options are used in the Windows Command Prompt or in Shortcut targets. You must change directory to the location of the VCC installation directory or use the complete file path to "VCC.exe" before using any command line options.*
 
 **Quick File Load** Certain files can be automatically loaded and started when VCC starts by specifying them on the command line.  The files are identified by their extensions; .CCC, .ROM, or .BIN
 
-.CCC and .ROM files are considered to be images from Color Computer Cartridges.  They are loaded and will auto start if "AutoStart Cart" is checked in Vcc Options "Misc" tab.
+.CCC and .ROM files are considered to be images from Color Computer Cartridges. They are loaded and will auto start if "AutoStart Cart" is checked in Vcc Options "Misc" tab.
 
 .BIN files are in the format DECB uses to save binary files using "SAVEM". If you have a .dsk file containing these files you can use a coco .dsk utility such as "decb" from the "toolshed" package to copy them to windows.
 
@@ -981,14 +984,15 @@ To use the quick file load function you can use the command line as follows:
 Alternatly you can simply drag and drop one of these files onto a Vcc Shortcut on your desktop to run vcc with the binary loaded.  Or you double click on any of these file types in Windows File Explorer (if already associated with another program, you may need to right click, select "Open With", then associate the extension to VCC.exe), then associate these extensions with VCC, they will open VCC and run, from any directory.  Caution that if you associated these file types with a previous version of Vcc you may have de-associate them first. Windows does not include full paths in program associations.
 
 **Auto Paste Text** - You can specify a basic command that will be auto pasted into DECB when VCC starts using the -p option followed by the command or commands seperated by colons.  If there are spaces in the command string it must be surrounded by double quotes. However double quotes are allowed within the quoted string, as shown in the second example:
- <pre>
+
+<pre>
    To auto run the dos command:
      C> vcc -pDOS
    Auto load a bin file from disk and exec it:
      C> vcc -p "drive 3: loadm "sig": exec"
- </pre>
+</pre>
 
-**Custom VCC.ini Load** - You can load a custom vcc.ini file from the command line in a Windows Command Prompt. You must first have created such a file from manually editing a vcc.ini file and saving it under a different name (w/the ini extension), or having "Saved" the custom ini file from the "File/Save Config" feature (below). To load a custom ini from the cmd line:
+**Custom VCC.ini Load** - When VCC starts mormally it loads and stores configuration settings in the initialization file "%APPDATA%\VCC\Vcc.ini".  You can cause VCC to use an alternate file from the command line with the '-i' option.  You should first have created such a file from manually editing a vcc.ini file and saving it under a different name (w/the ini extension), or having "Saved" the custom ini file from the "File/Save Config" feature (below). To load a custom ini from the cmd line:
  <pre>
    C> vcc -i IniFileName.ini
  </pre>
@@ -997,11 +1001,11 @@ You can also set your Windows shortcut to VCC to load the custom config file on 
 
 In the "General" tab in the "Target" list, type (include quotes)
 
- "C:\\Program Files (x86)\\VCCxxx\\VCC.exe" -i "%appdata%\\VCC\\Custom.ini" 
+ "C:\\Program Files (x86)\\VCCxxx\\VCC.exe" -i "%appdata%\\VCC\\Custom.ini"
 
 Now when you click your VCC shortcut, you will start with your custom config.
 
-In addition to selecting the .ini file other command line options can be added to a shortcut to autoload a binary or to paste a basic command string. You can eve have one multiple click shortcuts for each of your favorite VCC configurations.
+In addition to selecting the .ini file other command line options can be added to a shortcut to autoload a binary or to paste a basic command string. You can even create one multiple click shortcuts for each of your favorite VCC configurations.
 
 ## Loading and Saving Custom VCC.ini Files
 
@@ -1219,7 +1223,7 @@ This is simulation of the Glenside IDE and Cloud9's SuperIDE controller with the
 
 The base address must be set to match the address of the real hardware the CF card image was taken from.
 
-Do not use 0xFF40 base address with the FD-502 module loaded as it uses part of this range as does the becker.dll. 
+Do not use 0xFF40 base address with the FD-502 module loaded as it uses part of this range as does the becker.dll.
 
 The default base address is 0xFF50. This address conficts with the RTC in FD502 so uncheck the Clock at 0xFF50-52 box in FD-502 Configuration if the default base address is used.
 
@@ -1258,7 +1262,7 @@ Scroll to the bottom of the page for RGBDOS. Almost all that applies to RGBDOS w
 
 VCC definitely has a few bugs, and some are more "evasive" than others.
 
-The CPU is not exactly "cycle accurate". It's just a hair slightly faster than a real CoCo 3 and there are a couple of things that this causes problems with. For example "Popstar Pilot" has a screen flicker and a couple of SockMaster's demos will not work correctly. These programs count cycles in the render process and VCC is slightly off in timing. 
+The CPU is not exactly "cycle accurate". It's just a hair slightly faster than a real CoCo 3 and there are a couple of things that this causes problems with. For example "Popstar Pilot" has a screen flicker and a couple of SockMaster's demos will not work correctly. These programs count cycles in the render process and VCC is slightly off in timing.
 
 When using VCC & DriveWire4, sometimes when doing a cold start (F9 twice), VCC & DW4 will lose sync, and VCC will have to be restarted.
 
