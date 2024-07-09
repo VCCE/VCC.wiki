@@ -289,7 +289,7 @@ This will swap the joystick settings from left to right.
 
 ### Audio
 
-<p align=center><img width="400" height="450" src=images/ugima4.png alt="UG Image 4"></img></p>
+<p align=center><img src=images/ugima4.png alt="UG Image 4"></img></p>
 
 This can usually be left "as is" as it automatically recognizes your Windows computer defaults and should not need to be changed.  However there are those users who may have more than one audio output or card and may want to change these setting to suit their needs. For instance, a musician & recording engineer might have several sound options on the computer which makes this tab useful to then.
 
@@ -303,7 +303,7 @@ Note: Currently Windows 10 and 11 is not able to chage the audio output device. 
 
 ### CPU
 
-<p align=center><img width="400" height="450" src=images/ugima5.png alt="UG Image 5"></img></p>
+<p align=center><img src=images/ugima5.png alt="UG Image 5"></img></p>
 
 This allows you to select various Coco 3 system defaults such as memory, CPU type, and Overclocking.
 
@@ -324,7 +324,7 @@ This allows you to select various Coco 3 system defaults such as memory, CPU typ
 
 ### Display
 
-<p align=center><img width="400" height="450" src="images/ugima6.png" alt="UG Image 6"></img></p>
+<p align=center><img src="images/ugima6.png" alt="UG Image 6"></img></p>
 
 Allows you to set your VCC windowed PC display to match your choice of standard Coco 3 display types
 
@@ -341,7 +341,7 @@ Allows you to set your VCC windowed PC display to match your choice of standard 
 
 ### Keyboard
 
-<p align=center><img width="400" height="450" src="images/ugima7.png" alt="UG Image 7"></img></p>
+<p align=center><img src="images/ugima7.png" alt="UG Image 7"></img></p>
 
 Allows you to remap your PC keyboard to different keymaps to emulate the layout of a real Coco 3 keyboard, or use it similar to an AT or PS/2 keyboard interface.  Keyboard Mapping is selected by choosing one of the radio buttons.
 *(See the "VCC Keyboard Map" section for actual keymaps)*
@@ -357,7 +357,7 @@ Allows you to remap your PC keyboard to different keymaps to emulate the layout 
 
 ### Joysticks
 
-<p align=center><img width="400" height="450" src="images/ugima8.png" alt="UG Image 8"></img></p>
+<p align=center><img src="images/ugima8.png" alt="UG Image 8"></img></p>
 
 **Joysticks** contains controls for using the mouse or keyboard as Coco joysticks. There are two panels for settings, one for the Left Joystick and one for the Right Joystick. 
 
@@ -383,7 +383,7 @@ Allows you to remap your PC keyboard to different keymaps to emulate the layout 
 
 ### Misc 
 
-<p align=center><img width="400" height="450" src="images/ugima9.png" alt="UG Image 9"></img></p>
+<p align=center><img src="images/ugima9.png" alt="UG Image 9"></img></p>
 
 Cartridge emulation settings
 
@@ -394,7 +394,7 @@ Cartridge emulation settings
 
 ### Tape
 
-<p align=center><img width="400" height="450" src="images/ugima10.png" alt="UG Image 10"></img></p>
+<p align=center><img src="images/ugima10.png" alt="UG Image 10"></img></p>
 
 **Tape** is for cassette tape emulation in VCC.  Note that the BASIC commands "MOTOR ON/OFF" and "AUDIO ON/OFF" do not affect the VCC tape recorder as on a real Coco.
 
@@ -415,7 +415,7 @@ Cartridge emulation settings
 
 ### BitBanger
 
-<p align=center><img width="400" height="450" src="images/ugima11.png" alt="UG Image 11"></img></p>
+<p align=center><img src="images/ugima11.png" alt="UG Image 11"></img></p>
 
 The BitBanger port is included as a means for VCC to print Coco text files to PC text file. All transfers are in raw ASCII text.
 
