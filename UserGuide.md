@@ -648,15 +648,13 @@ When the CPU halts, the breakpoint window will scan the source listing and locat
 
 ### MMU Monitor
 
-<p align=center><img width="600" height="400" src="images/ugima31.jpeg" alt="UG Image 31"></img></p>
+<p align=center><img src="images/ugima31.png" alt="UG Image 31"></img></p>
 
-Selecting the MMU Monitor option will allow you to see the current state of the Memory Management Unit (MMU). This device handles the mapping of the machine's real memory (128KB or 512KB in most CoCo3s) to the CPU's 64KB memory space.
-
-On a CoCo3, the MMU has two sets of mappings of real memory to CPU memory: MAP 0 and MAP 1. Which mapping is used is determined by the MMU Task Bit (0 = MAP 0, 1 = MAP 1). The monitor will display which map is in effect by drawing lines from the MAP column to the CPU Memory ranges.
-
-The MMU will map real memory into CPU memory by 8KB pages - that is 8192 bytes per page. These pages are numbered from 0 to 3F (hex) and are placed in the MMU's 8 registers to make a mapping. The CoCo3's MMU has two sets of 8 registers, so that two maps can always be ready to be used.
+Selecting the MMU Monitor option will allow you to see the current state of the Memory Management Unit (MMU). This device handles the mapping of the machine's real memory (128KB or 512KB in most CoCo3s) to the CPU's 64KB memory space. The MMU will map real memory into CPU memory in 8KB pages (8192 bytes).  The page numbers are placed in the MMU's 8 registers to make a mapping. The CoCo3's MMU has two sets of 8 registers, so that two maps can always be ready to be used. The mapping is used is determined by the MMU Task Bit (0 = MAP 0, 1 = MAP 1). The monitor will display which map is in effect by drawing lines from the MAP column to the CPU Memory ranges.
 
 ### Execution Trace
+
+<p align=center><img src="images/ugima58.png" alt="UG Image 58"></img></p>
 
 This window allows you to record a detailed trace of instructions as they are executed.
 
