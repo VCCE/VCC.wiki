@@ -53,8 +53,6 @@ There have been various additions, enhancements and bug fixes by Bill Pierce, Ga
 
 We welcome anyone interested in programming & enhancement of the VCCE project. Contact us on the "Color Computer" FaceBook group with your ideas and we will determine if it fits the direction we are headed with the VCC project.
 
-<div style="page-break-after: always;"></div>
-
 # Credits
 
 First and foremost, Joseph Forgeone, the original author of the VCC Color Computer 3 emulator. Without all his hard work, this wonderful emulator would have never come about.
@@ -246,16 +244,21 @@ Following is a discussion of the menus and choices for configuring VCC.
 
 ## VCC's File Menu
 
-- **Run** - Turns on the VCC Color Computer 3's emulation.  If you have "Auto Start Emulation" check in the "Config/Misc" tab below, the VCC will stat emulation on startup. Hitting F9 twice has the effect of turning the computer off, then on.
+<p align=center><img src="images/ugima2.jpeg" alt="UG Image 2"></img></p>
+
+- **Run** - Turns on the VCC Color Computer 3's emulation.  Not necessary if you have "Auto Start Emulation" check in "Misc Config."
 - **Save Config** - Saves you current configuration to the "VCC.ini" file or you can save a custom ini file of your own to recall at any time.
 - **Load Config** - You can load any custom configuration file you may have saved. As the default, "VCC.ini" is loaded automatically on startup.
-- **[F9] Hard Reset** - Like turning you Coco 3 on or off. This will clear all memory when used.
+- **[F9] Hard Reset** - Toggles the Coco off and then on, which hard resets the emulation. Anything in memory will be lost.  If the F9 key is used it must be pressed twice, once for off, and again for on.
 - **[F5] Soft Reset** - The same as hitting the reset button on your Coco 3.
-- **[F7] Pause** - Pauses the emulation (toggles)
+- **[F7] Pause** - Pauses the emulation.  (Toggles)
+- **Exit** - This ends the VCC emulation and returns you to Windows. Any unsaved data and or programs will be lost as the program ends with no prompts and control returns to the Windows OS.
 
 ## VCC's Edit Menu
 
-The *Edit* menu contains probably the most requested feature for VCC - COPY & PASTE.
+<p align=center><img src="images/ugima3.jpeg" alt="UG Image 3"></img></p>
+
+The **Edit Menu** enables text editing options for VCC.  It contains probably the most requested feature for VCC - COPY & PASTE.
 
 - **Copy Text** - Clicking this item immediately copies *ALL* text on the VCC screen into your PC's clipboard for pasting into your PC text documents. (RSDOS & OS-9/NitrOS9)
 - **Paste Text** - Click this item will paste text from your PC's clipboard onto your VCC's screen as if you typed it in. Good for command line entries and works well in most text editors. This function does not work well pasting BASIC listings, see below.  (RSDOS & OS-9/NitrOS9)
@@ -264,7 +267,11 @@ The *Edit* menu contains probably the most requested feature for VCC - COPY & PA
 
 <span style="color:red">NOTE: Copy and Paste **ONLY** work on the Coco 3's hardware text screens (both RSDOS and OS-9/NitrOS9). You **CANNOT** copy or paste from/to a Coco 3 graphics screen.</span>
 
+<div style="page-break-after: always;"></div>
+
 ## VCC's Configuration Menu
+
+<p align=center><img src="images/ugima46.png" alt="UG Image 46"></img></p>
 
 After installation when you start VCC, you will be greeted with the familiar "green screen" and Tandy/Microsoft/ Microware Extended BASIC logo. You have basically started a Tandy Color Computer 3 (Coco3) just as it came out the box with 128k and *nothing* attached. From here you have *many* choices and they all start with the "Configuration" & "Cartridge" menus at the top of the VCC Window.
 
@@ -274,32 +281,31 @@ First, you want to configure you Coco3 to the basic machine you desire, whether 
 
 This will toggle PMODE artifact colors to the alternate set. Handy for games.
 
-### Config
+### Swap Joysticks
 
-Config brings up the tabbed Vcc Options window. Each tab has it's own options and settings.  Using these tabs you can configure your Coco3 just like *you* want it. These settings reflect the *internal* settings of the Coco3. Eexternal hardware settings will be done through the "Cartridge"
-menu in the next section.
+This will swap the joystick settings from left to right.
 
-- **Audio**
-- **CPU**
-- **Display**
-- **Keyboard**
-- **Joysticks**
-- **Misc**
-- **Tape**
-- **Bitbanger**
+<div style="page-break-after: always;"></div>
 
-Clicking "Apply" immediately sets the current settings for any altered setting, but remains in the config menu. Clicking "OK" will also set any altered settings but will leave the menu and return to the emulation window.
+### Audio
 
-#### Audio
+<p align=center><img width="400" height="450" src=images/ugima4.png alt="UG Image 4"></img></p>
 
-This tab can usually be left "as is" as it automatically recognizes your Windows computer defaults and should not need to be changed.  However there are those users who may have more than one audio output or card and may want to change these setting to suit their needs. For instance, a musician & recording engineer might have several sound options on the computer which makes this tab useful to then.
+This can usually be left "as is" as it automatically recognizes your Windows computer defaults and should not need to be changed.  However there are those users who may have more than one audio output or card and may want to change these setting to suit their needs. For instance, a musician & recording engineer might have several sound options on the computer which makes this tab useful to then.
 
 - **Output Device** - A drop down menu which shows your PC system's choices in sound output devices. Most will use the "Primary Sound Drive" used by most Windows programs.
-- **Sound Quality** - Selects the available sound quality in kHz available for you selected device (above). Most will use "44100" kHz.
+- **Mute** - Disables audio output.
+- **VU Meters** - (horizontal bars) These meters are a visual representation of the sound volume in VCC
 
-#### CPU
+Note: Currently Windows 10 and 11 is not able to chage the audio output device. This is due to the way these handle audio devices. This is expected to be fixed in future versions.
 
-This tab allows you to select various Coco 3 system defaults such as memory, CPU type, and Overclocking.
+<div style="page-break-after: always;"></div>
+
+### CPU
+
+<p align=center><img width="400" height="450" src=images/ugima5.png alt="UG Image 5"></img></p>
+
+This allows you to select various Coco 3 system defaults such as memory, CPU type, and Overclocking.
 
 - **Over-Clocking** - The slider will set the speed in which the CPU operates. Minimum is .87mhz/1.778mhz", maximum is 202.938mhz. This can also be accessed via the F3 & F4 keys.
 - **Memory Size** - Set the maximum amount of memory your Coco3 will be allowed to use.
@@ -310,11 +316,15 @@ This tab allows you to select various Coco 3 system defaults such as memory, CPU
 - **CPU**
   - **Motorola MC6809 CPU** - Emulates the stock CPU installed in the Coco3.
   - **Hitachi HD6309 CPU** - Emulates the aftermarket Hitachi 6309 instruction/speed enhanced CPU.
-- **Enable Break** - Checking this box enables lwasm BREAK instruction ($113E)
+- **Enable Break** - Checking this box enables lwasm BREAK instruction ($113E).  If unchecked this instruction acts as a two byte NOP.
 
 <span style="color:red">WARNING: If the CPU type or memory size is changed the Coco3 will reset and all memory contents will be erased.</span>
 
-#### Display
+<div style="page-break-after: always;"></div>
+
+### Display
+
+<p align=center><img width="400" height="450" src="images/ugima6.png" alt="UG Image 6"></img></p>
 
 Allows you to set your VCC windowed PC display to match your choice of standard Coco 3 display types
 
@@ -327,9 +337,14 @@ Allows you to set your VCC windowed PC display to match your choice of standard 
 - **Remember Screen Size** Allows you to resize the VCC window and exit, the VCC will remember your previous screen size and return to it the next time you run VCC.
 - **[F8] Throttle Speed** - Turns off all speed restraints and allows VCC to run at the speed of the host PC, including the keyboard rollover which may cause pressed keys to repeat at an unusable rate.
 
-#### Keyboard
+<div style="page-break-after: always;"></div>
+
+### Keyboard
+
+<p align=center><img width="400" height="450" src="images/ugima7.png" alt="UG Image 7"></img></p>
 
 Allows you to remap your PC keyboard to different keymaps to emulate the layout of a real Coco 3 keyboard, or use it similar to an AT or PS/2 keyboard interface.  Keyboard Mapping is selected by choosing one of the radio buttons.
+*(See the "VCC Keyboard Map" section for actual keymaps)*
 
 - **Coco (DECB)** - The PC keyboard is remapped to emulate the layout of an actual Coco 3 (as much as possible)
 - **Natural (OS-9)** - The PC keyboard is mapped "as is" with the exception of a few special keys
@@ -338,12 +353,16 @@ Allows you to remap your PC keyboard to different keymaps to emulate the layout 
 - **Choose File** - Load a Custom KeyMap file
 - **Edit** - Opens the Custom KeyMap Editor
 
-#### Joysticks
+<div style="page-break-after: always;"></div>
 
- There are two panels, one for the left joystick and one for right.  Each allows the following settings:
+### Joysticks
 
-- **Audio** - Not available, originally was to be used to emulate 6 bit audio sampling through the Joystick port similar to some Coco software sampling packages.
-- **Joystick** - Allows selection of any joystick connected to the PC
+<p align=center><img width="400" height="450" src="images/ugima8.png" alt="UG Image 8"></img></p>
+
+**Joysticks** contains controls for using the mouse or keyboard as Coco joysticks. There are two panels for settings, one for the Left Joystick and one for the Right Joystick. 
+
+- **Audio** - Disabled. The intent is this will be used to emulate 6 bit audio sampling through the Joystick port similar to some Coco software sampling packages.
+- **Joystick** - Allows selection of any joystick connected to the PC.
 - **Mouse** - Selects the PC mouse as your joystick
 - **Keyboard** - Defines keys on the PC keyboard to be used as a 2 button joystick. WARNING this will disable the normal use of these keys.
   - **Left** - Select key to define Left joystick movement (default \<Left Arrow\>)
@@ -356,21 +375,28 @@ Allows you to remap your PC keyboard to different keymaps to emulate the layout 
   - **Standard** - Standard Tandy joystick emulation
   - **Tandy Hi-Res** - Tandy Hi-Res interface emulation
   - **CC Max** - CocoMax3 Hi-Res interface emulation
+- **Show Windows Mouse Pointer in VCC Screen** - If unchecked the windows mouse pointer is hidden while in the Vcc screen.
 
 **WARNING:** *If you set the Arrow Keys (or any other keys for that matter) to act as Joysticks, those keys will be unusable for anything other than joysticks.*
 
-If the "Show Windows Mouse Pointer in VCC screen" check box is checked the windows cursor will be shown within the VCC screen.  By default this box is not checked and the cursor is not visible within the screen.
+<div style="page-break-after: always;"></div>
 
-#### Misc
+### Misc 
+
+<p align=center><img width="400" height="450" src="images/ugima9.png" alt="UG Image 9"></img></p>
 
 Cartridge emulation settings
 
-- **AutoStart Emulation** - Unchecked starts VCC in an "Off" state. You must press "F9" to turn the emulation on. Checked, VCC will start with the power "On".
-- **AutoStart Cart** - Unchecked, program paks will not "autostart". This simulates "taping" the cartridge detect pin on a cart. This is useful for using the Orchestra90 cart emulation for stereo sound.  When using the MPI (MultiPak Interface) module, the carts will only autostart when the MPI slot switch is set to the slot in which the cart is inserted. When using the "Quick Load" command line argument for .CCC or .ROM files autostart must be checked for Vcc to autostart these cart images.
+- **AutoStart Emulation** - Unchecked starts VCC in an "Off" state. You must press "F9" or use the File Menu to turn the emulation on. Checked, VCC will start with the power "On".
+- **AutoStart Cart** - Unchecked, program paks will not "autostart". This simulates disabling the cartridge detect pin on a cart. This is useful for using the Orchestra90 cart emulation for stereo sound.  When using the MPI (MultiPak Interface) module, the carts will only autostart when the MPI slot switch is set to the slot in which the cart is inserted. When using the "Quick Load" command line argument for .CCC or .ROM files autostart must be checked for Vcc to autostart these cart images.
 
-#### Tape
+<div style="page-break-after: always;"></div>
 
- This tab is for the cassette tape emulation in VCC. As a note, the BASIC commands "MOTOR ON/OFF" and "AUDIO ON/OFF" do not affect the VCC tape recorder as on a real Coco.
+### Tape
+
+<p align=center><img width="400" height="450" src="images/ugima10.png" alt="UG Image 10"></img></p>
+
+**Tape** is for cassette tape emulation in VCC.  Note that the BASIC commands "MOTOR ON/OFF" and "AUDIO ON/OFF" do not affect the VCC tape recorder as on a real Coco.
 
 - **Browse** - this button allows you to *browse* your PC for ".cas" or ".wav" files of recorded cassette tape format programs. The 2 types differ in their formats as follows:
   - **wav** - An 8 bit, 44.199 kHz audio recording of the actual cassette file. The file MUST be 8 bit & 44.199 kHz (see below).
@@ -385,28 +411,40 @@ Cartridge emulation settings
 
 <span style="color:red"> WARNING: If you use ".wav" files, be warned!!  If the ".wav" file is NOT recorded in "44,100 kHz, 8-bit", VCC will mangle the file just by loading it, you don't even have to "play" it.  Most "standard" wave files are in 16-bit, 44,199 kHz. These will not work in VCC and even if you just browse to them and select them into the tape interface, VCC will try to convert them to 8-bit and ruin the file. This issue is being looked into. You were warned </span>
 
-#### BitBanger
+<div style="page-break-after: always;"></div>
 
- The BitBanger port is included as a means for VCC to print Coco text files to PC text file. There is no form of conversion and all transfers are in raw ASCII text
+### BitBanger
+
+<p align=center><img width="400" height="450" src="images/ugima11.png" alt="UG Image 11"></img></p>
+
+The BitBanger port is included as a means for VCC to print Coco text files to PC text file. All transfers are in raw ASCII text.
 
 - **Open** - This button "opens" a selected capture file. Any data sent to the serial port will be sent to this file in raw ASCII format.
 - **Close** - This closes the serial capture file.
 - **Add LF to CR** - Checking this item will cause VCC to add a Line Feed character to every Carriage Return VCC encounters while sending data to the capture file. PC text files use CR/LF as a standard where the Coco uses CR alone.
 - **Print Monitor Window** - Opens an extra window panel on your Windows desktop that will display any data sent to the bitbanger port
 
+<div style="page-break-after: always;"></div>
+
 ## VCC's Cartridge Menu
+
+<p align=center><img src="images/ugima12.jpeg" alt="UG Image 12"></img></p>
 
 The "Cartridge" selection is an emulation of the Coco's cartridge slot in that here, you will insert cartridge .ROM or .DLL files that emulate various Coco controller carts, such as, the Multipak Interface, Orchestra 90, the FD-502 disk controller, several HD controllers, the Becker Port cart, and RS232 program paks.
 
-Most Coco cartridges only contained read only memory (ROM) for a Coco program that would run as soon as the cartridge was started. This is typical for game cartridges. These are inserted into the Vcc cartidge menu as .ROM image files.
+Most Coco cartridges contained read only memory (ROM) for a Coco program that would run as soon as the cartridge was started. This is typical for game cartridges. These are inserted into the Vcc cartidge menu as .ROM image files.
 
-Other cartridges, such as the Multipak interface, Disk controllers, Orchestra 90, and others, also contained the add on hardware needed to interface external devices.  These are inserted into the Vcc cartridge menu as DLL files. The DLL file contains the Windows software that emulates the add on hardware. If the DLL requires a .ROM file it will try to automatically install it.
+Other cartridges, such as the Multipak interface, Disk controllers, Orchestra 90, and others, also contained the add on hardware needed to interface external devices.  These are inserted into the Vcc cartridge menu as DLL files. The DLL file contains Windows software that emulates the peripheral hardware. If the DLL requires a .ROM file it will try to automatically install it.
 
 The Cartridge Menu is dynamic, as DLL cartridges are added the menu expands to include items for configuring the cartridge added.
 
 The DLL files included with Vcc that add to the Cartridge menu are as follows:
 
+<div style="page-break-after: always;"></div>
+
 ### mpi.dll
+
+<p align=center><img src="images/ugima13.jpeg" alt="UG Image 13"></img></p>
 
 The Tandy Multipak Interface. Allows insertion of up to 4 additional ROMS or DLL files. Inserting the mpi.dll module into the emulator cartridge slot add the following entries to the Cartridge menu:
 
@@ -418,7 +456,11 @@ The Tandy Multipak Interface. Allows insertion of up to 4 additional ROMS or DLL
   - **Slot Select** - Selects the Slot to become the *active* Slot.  The active slot controls which module will load the rom needed for the module to function using Coco Basic. This action may reset the Coco 3 based cartridge settings in the Misc tab. There is no advantage to selecting a module that does not require a rom.
   - **Persistent Pak Images** - Allows VCC to *remember* which carts you have selected and reloads them each time you run VCC. This works unless you remove and reinsert the MPI.
 
+<div style="page-break-after: always;"></div>
+
 ### fd502.dll
+
+<p align=center><img src="images/ugima15.jpeg" alt="UG Image 15"></img></p>
 
 Tandy FD-502 Disk controller. Inserting this adds entries to the cartrige that allow you to Insert virtual disk images (.DSK) into drive slots and to configute the controller.
 
@@ -426,6 +468,22 @@ Tandy FD-502 Disk controller. Inserting this adds entries to the cartrige that a
 - **FD-502 Drive 1** - Browse virtual disk images (.dsk) into Slot 1
 - **FD-502 Drive 2** - Browse virtual disk images (.dsk) into Slot 2
 - **FD-502 Drive 3** - Browse virtual disk images (.dsk) into Slot 3
+- **New Disk Image**
+  
+<p align=center><img src="images/ugima16.jpeg" alt="UG Image 19"></img></p>
+
+This menu comes up when a non-existing filename is entered when inserting a disk into a slot. Here you can specify an image type and track count for a new disk image and VCC will create the file for you
+  
+  - **DMK** - DMK virtual disk image type
+  - **JVC** - JVC virtual disk imagetype (preferred)
+  - **VDK** - VDK virtual disk image type
+  - **35** - Creates a 35 track virtual disk image
+  - **40** - Creates a 40 track virtual disk image
+  - **80** - Creates an 80 track virtual disk image
+  - **Double Sided** - Checking this creates a double sided disk
+
+Push "Yes" to confirm our choices or "No" to cancel.  Vcc does not format the new disk for you - the disk must still be formatted using DECB (dskini) or OS9/NitrOS9 (format) commands.
+
 - **FD-502 Config** - Configure the FD-502 controller
   - **DOS Image -** Selects what DOS rom is to be used
     - **External ROM Image** - Loads an external DOS ROM (HDBDOS, RGBDOS, etc)
@@ -439,14 +497,34 @@ Tandy FD-502 Disk controller. Inserting this adds entries to the cartrige that a
     - **B** - Selects Physical Drive B
 - **External Disk ROM Image** - Browse for an external Disk ROM image to use as an alternative Disk Operating System.
 
+<div style="page-break-after: always;"></div>
+
 ### harddisk.dll
 
-This dll enables hard drive emulation. It requires fd502.dll to also be installed to function properly
+<p align=center><img src="images/ugima18.jpeg" alt="UG Image 18"></img></p>
+
+This dll enables hard drive emulation.  To use this dll fd502.dll should also be installed if a version of Disk Extended Basic is needed (Such as DOS or RGB DOS)
 
 - **Hard Drive 0** - Insert hard drive images (.vhd) here.
 - **Hard Drive 1** - Insert hard drive images (.vhd) here.
 
+- **Create Hard Disk Image**
+  
+<p align=center><img src="images/ugima19.jpeg" alt="UG Image 19"></img></p>
+
+If a non-existing file is typed into a VHD "Insert" selection Vcc will bring up the "Create Hard Disk Image" menu in which you can create a new VHD of that name.
+
+- **Create New File** - Creates the VHD of the specified size.
+- **Cancel** - Cancels the operation
+- **Initial Disk Size** - Input the size (in Kilobytes) that you want for your VHD. The default size is 132,480k, which is the standard size for an HDBDOS HD with 256 RSDOS disks and a (aproximately) 92meg OS-9 HD, with HDBDOS set at an offset of \$5A000. This size can be changed to any size you want, but remember to set your OS-9 HD driver to accomidate your VHD size.
+
+When VHD files are created by Vcc they still need to be formatted using the appropriate utility in DECB or OS9/NitrOS9.
+
+<div style="page-break-after: always;"></div>
+
 ### SuperIDE.dll
+
+<p align=center><img src="images/ugima20.jpeg" alt="UG Image 20"></img></p>
 
 Glenside IDE / SuperIDE emulation for using CF card images
 
@@ -463,384 +541,28 @@ The GMC DLL Emulates John Linville's "Game Master Cart" (GMC) for custom game ca
 
 - **Select GMC ROM** - Select and insert the GMC compatible game/sound ROM.
 
-### becker.dll
-
-This DLL provide Becker Port emulation for DriveWire4 and TCP communication
-
-- **DriveWire Server** Select DriveWire server address and port.
-
-### acia.dll
-
-This DLL attempts to emulate the sc6551 Asyncronous Communication Interface Adapter found in the Tandy Deluxe RS232 and Direct Connect Modem Paks.  (See ACIA section in this manual)
-
-- **Acia Config**
-  - **Type** - Select operating mode; Console, File Read, File Write, TCPIP, or Windows COM port.
-  - **Acia Address** - Select the Coco port address to be used; $FF68 for RS-232 Pak, $FF6C for Modem Pak.
-  - **Name** - Used for selecting filename, PC port, or Server address.
-  - **Port** - Used for selecting port number
-  - **Text Mode** - Turns on/off the sending of CR/CRLF in the Read/Write file modes.
-
-## VCC's Debugger Menu
-
-The VCC Debugger is one of the latest additions to VCC, and is probably one of the 2nd or 3rd most requested features. With the Debugger, you can view the inner workings of the Color Computer 3 as you run software. This is great for debugging your projects or just viewing how it all works. There are six options for the Debugger:
-
-### Memory Display
-
-Displays the 64KB memory space that is visible to the processor. Even though the Coco 3 has a minimum of 128KB of RAM, only 64KB can be seen by the processor. The MMU is responsible for mapping the extra RAM into this 64KB workspace.
-
-### Processor State
-
-This displays the current state of the processor. Internal registers, Condition Code Register, stack/user pointers, and the program counter are updated in real time. In addition, you can halt, step, and run the processor at any time.  When the processor is halted you can also change the PC register and step or run from that point.
-
-### Disassembler
-
-This window disassembles a selected range addresses and allows the setting of breakpoints. It also tracks and displays a disassembly of code that was executing when the CPU is paused.  This provides machine level debugging for a loaded program.
-
-### Source Debugger
-
-This window allows you to load an LWASM assembler listing and set breakpoints. This provides a source level debugging capability for a loaded program.
-
-### MMU Monitor
-
-This window will let you view how memory blocks are being mapped into the 64KB memory space visible to the processor.
-
-### Execution Trace
-
-This window allows you to record a detailed trace of instructions as they are executed.
-
-## Help Menu
-
- This menu selection has two choices:
-
-- **About VCC** - Displays the VCC "About Box" which contains the "Function Key" list and Copyright information.
-- **User Guide** - Launches the windows system browser with a link to this document on-line.
-
 <div style="page-break-after: always;"></div>
 
-# Configuration details with images
-
-The following pages contain screen shots with detailed explainations of the various Vcc menus and functions.
-
-## File Menu
-
-<p align=center><img src="images/ugima2.jpeg" alt="UG Image 2"></img></p>
-
-The **File Menu** controls basic operating functions of VCC
-
-- **Run** - If the "Configuration/Config/Misc/AutoStart Emulation" box is unchecked, this selection will start the Coco 3 emulation. If the box is checked, emulation will start when VCC starts and this selection does nothing. Consider it a "Power Button" of sorts. This is also invoked by the "F9" function key on the PC keyboard.
-- **Save Config** - Saves a "Custom INI" file with the current VCC configuration that can be loaded with the command below, or with command line options, or custom Windows "Shortcut" configuration.
-- **Load Config** - Loads a "Custom INI" file that was saved with the above feature or maybe even one you have manually edited and saved.
-- **[F9] Hard Reset** - Hitting [F9] twice simulates switching the power to the Coco "Off" then "On" again. You must hit [F9] two times to complete the cycle. Anything in memory will be lost.
-- **[F5] Soft Reset** - Hitting [F5] simulates pressing the "Reset" button on a real Coco 3. The results are the same as a real Coco. Anything in memory will be preserved.
-- **[F7] Pause** - Pauses the processor. Hit it again to resume.
-- **Exit** - This ends the VCC emulation and returns you to Windows.  Any unsaved data and or programs will be lost as the program ends with no prompts and control returns to the Windows OS.
-
-## Edit Menu
-
-<p align=center><img src="images/ugima3.jpeg" alt="UG Image 3"></img></p>
-
-The **Edit Menu** enables text editing options for VCC
-
-- **Copy Text:** Copies all text on the VCC/Coco screen (40 & 80
-    column modes are still being worked on)
-- **Paste Text:** Pastes any text in the Windows clipboard into
-    the VCC keyscan just as you would type it in.
-- **Paste BASIC Code (merge):** Pastes BASIC text to the
-    input buffer acting as a "MERGE" with any existing program in
-    memory.
-- **Paste BASIC Code (with NEW):** Pastes BASIC text
-    to the input buffer, but first executing a "NEW" command, clearing
-    the Coco 3 memory of any loaded program.
-
-## Configuration Menu
-
-<p align=center><img width="200" height="55"
-   src="images/ugima46.png" alt="UG Image 46"></img></p>
-
-The **Configuration Menu** contains only two entries but most "configuration"
-items reside here.
-
-- **Flip Artifact Colors** - Changes the PMODE artifact color
-  set to the alternate color set without interrupting the emulation.
-  Handy for Coco 2 games that come up in the wrong color set.
-- **Config** - This sub-menu contains a tabbed panel with most of the
-  config items. On each of these panels, you must click "Apply" for
-  your changes to take place. Clicking "OK" will also finalize your
-  choices, but also exits the "Config" menu.
-
-### Audio Tab
-
-<p align=center><img width="400" height="450"
-   src=images/ugima4.jpeg alt="UG Image 4"></img></p>
-
-**Audio** controls VCC's audio emulation.
-
-- **Output Device** - A pull down menu to select the Windows sound device
-  for VCC to use for the Coco's 6-bit DAC and Orchestra 90 sound output.
-- **Sound Quality** - Select the frequency resolution for your PC's soundcard
-  (normally 44100).
-- **VU Meters** - (vertical bars to the right) These meters are a visual
-  representation of the sound volume in VCC
-
-### CPU Tab
-
-<p align=center><img width="400" height="450"
-   src=images/ugima5.png alt="UG Image 5"></img></p>
-
-The CPU tab is where you select the CPU type used in VCC and the
-memory size of your Coco 3 emulation.
-
-- **Over-Clocking** - Set CPU clock speed. This can speed up text
-  scrolling and graphics functions as well as some aspects of disk
-  access. The slider can be adjusted from 1.78 MHZ (normal Coco 3 speed)
-  to 202.938 MHZ which is ridiculously fast. <br> Over-clocking the CPU to
-  extremely high speeds may not work well on older PCs. Use with caution.
-  This can be accessed using the F3 & F4 keys. F3 will decrease the speed,
-  and F4 will increase the speed.
-- **Memory Size** - Select the memory size for your Coco 3
-   emulation
-  - **128 K** - The stock Coco 3 memory size.
-  - **512 K** - Emulates a Coco with the 512k upgrade
-  - **2048 K** - Emulates Disto's 2 meg memory board
-  - **8192 K** - Emulates Paul T. Barton's 8 meg memory board
-    - **CPU** - This option allows CPU selection for your Coco 3
-  - **Motorola MC6809** - The standard Color Computer 6809 CPU
-  - **Hitachi HD6309** - Emulates use of Hitachi's HD6309 CPU.  Faster
-    than the 6809 with an enhanced instruction set.  This CPU was a popular
-    mod for Coco users in the early 1990s.
-- **Enable Break** - Checking this box enables lwasm BREAK instruction to halt the CPU. If box is unchecked $113E is a two byte NOP.
-
-### Display Tab
-
-<p align=center><img width="400" height="450"
-   src="images/ugima6.jpeg" alt="UG Image 6"></img></p>
-
-**Display** is where you set the display type of your Coco 3 emulation.
-
-- **[F6] Monitor Type** - Select the monitor type you want to emulate.
-- **RGB** - Emulates the use of the Tandy CM-8 RGB monitor
-- **Composite** - Emulates the use of a composite monitor or TV.  Mostly used when "artifact colors" are desired.
-- **Frame Skip** - Selects how many frames to skip in the video scans. Mostly used for older, slower PCs with cheap graphics cards.
-- **Scan Lines** - used to simulate the scan lines seen in a TV display.
-- **Force Aspect** - Maintain the Color Computer's screen aspect when stretched or enlarged. The "Full Screen" mode might NOT retain it's aspect and will stretch the full width of your computer screen.
-- **Remember Screen Size** - VCC will remember your current screen size from one run to the next. Unchecking this box will force VCC to always start in the default 640x480 mode, but still allows The window to be resized as needed.
-- **[F8] Throttle Speed** - Unchecking this box allows VCC to run at the full speed of the host PC. This is *not* desirable in most situations, but does have its uses. In most cases, Unchecking this will cause *double* & *triple* keystrokes.
-
-### Keyboard Tab
-
-<p align=center><img width="400" height="450"
-   src="images/ugima7.jpeg" alt="UG Image 7"></img></p>
-
-**Keyboard** is used to Select Keyboard Mapping. *(See the "VCC Keyboard Map"
-section for actual keymaps)*
-
-- **Coco** your PC's keyboard is mapped in a layout similar to an actual Coco 3 keyboard (DECB).
-- **Natural** your PC's keyboard is in its "normal" state with the exception of a few special keys (later).
-- **Compact** same as above (PC), but with a few keys altered to compensate for missing keys on laptops.
-- **Custom** - Use a custom keymap (see "KeyMap Editor") - **Choose File** Choose custom keymap file.
-- **Edit** - Edit or create a custom keymap. If this button is pushed "Custom" keymap will be automaticall selected.
-
-### Joysticks Tab
-
-<p align=center><img width="400" height="450"
-   src="images/ugima8.jpeg" alt="UG Image 8"></img></p>
-
-**Joysticks** contains controls for using the mouse or keyboard as Coco joysticks. There are two panels for settings, one for the Left Joystick and one for the Right Joystick as follows:
-
-- **Audio** - Disabled. In the future, this is hoped to be used as on the real Color Computer 3 as an *audio* *input* for recording digital 6 bit audio just as on the real machine.
-- **Joystick** - This option will only be available if you have a real PC type joystick plugged into your PC. Your Joystick should available through the pull down menu.
-- **Mouse** - Allows use of the PC's mouse as the joystick.  - **Keyboard** - Allows the user to select custom keyboard keys as the various joystick directional controls. Keys defined here will not be available for typing.
-- **Standard** - Standard Tandy joystick emulation
-- **Tandy Hi-Res** - Tandy Hi-Res interface emulation
-- **CC Maxx** - CocoMax3 interface emulation
-- **Show Windows Mouse Pointer in VCC Screen** - If unchecked the windows mouse pointer is hidden while in the Vcc screen.
-
-### Misc Tab
-
-<p align=center><img width="400" height="450"
-   src="images/ugima9.jpeg" alt="UG Image 9"></img></p>
-
-**Misc** Sets the cartridge emulation type.
-
-- **AutoStart Emulation** - Unchecked starts VCC in an "Off" state. You must press "F9" to turn the emulation on. Checked, VCC will start with the power "On".
-- **AutoStart Cart** - Unchecked, program paks will not "autostart". This simulates "taping" the cartridge detect pin on a cart.  Checked, all carts will autostart as normal. When using the MPI (MultiPak Interface) module, the carts will only autostart when the MPI slot switch is set to the slot in which the cart is inserted.
-
-### Tape Tab
-
-<p align=center><img width="400" height="450"
-   src="images/ugima10.jpeg" alt="UG Image 10"></img></p>
-
-**Tape** tab is for the cassette tape emulation in VCC.
-
-Note: The BASIC commands "MOTOR ON/OFF" and "AUDIO ON/OFF" do not affect the VCC tape recorder as on a real Coco.
-
-- **Browse** - this button allows you to *browse* your PC for ".cas" or ".wav" files of recorded cassette tape format programs. The 2 types differ in their formats as follows:
-  - **wav** - An 8 bit, 44.199 kHz audio recording of the actual cassette file. The file MUST be 8 bit & 44.199 kHz (see blow).
-  - **cas** - A specially encoded, digital representation of the program data. This format is much more compact than wav and loads much faster.
-- **Rec** - Sets the tape emulation to record. The tape will stay on "pause" until you issue a "CSAVE" or "CSAVEM" command from basic.
-- **Play** - Sets the tape player to "play" and as above, stays on pause until a "CLOAD" or "CLOADM" command is issued from BASIC.
-- **Stop** - This will stop the recorder just as on a real tape deck.  It will not respond to any BASIC commands while stopped. The current "cas" or "wav" file remains in the buffer.
-- **Eject** - This button closes then "unloads" the tape file from VCC. You will no longer have access to this file until it's loaded again.
-- **Rewind** - This will rewind the "tape" file to the beginning of the tape.
-
-WARNING: If you use ".wav" files, be warned, if the ".wav" file is *not* recorded in "8-bit, 44,100 kHz", VCC may mangle the file just by loading it, you don't even have to "play" it. Most "standard" wave files are in 16-bit, 44,199 kHz. These will not work in VCC and even if you just browse to them and select them into the tape interface, VCC will try to convert them to 8-bit and ruin the file. You were warned.
-
-### BitBanger Tab
-
-<p align=center><img width="400" height="450"
-   src="images/ugima11.jpeg" alt="UG Image 11"></img></p>
-
-**BitBanger** is the emulated "serial" port on the VCC Coco 3.
-
-- **Open** - This button "opens" a selected capture file. Any data sent to the serial port will be sent to this file in raw ASCII format.
-- **Close** - This closes the serial capture file.
-- **Add LF to CR** - Checking this item will cause VCC to add a Line Feed character to every Carriage Return VCC encounters while sending data to the capture file. PC text files use CR/LF as a standard where the Coco uses CR alone.
-- **Print Monitor Window** - Opens an extra window panel on your Windows desktop that will display any data sent to the bitbanger port.
-
-NOTE: The "DriveWire4" server features that were available here in "VCC 1.43b" have now been moved to the "Becker.dll" rom cart emulation. To access the DW4/Becker Port features , you must insert the Becker cart into the cartridge slot or a slot in the MPI (Multi Pak Interface).
-
-### Cartridge Menu
-
-<p align=center><img src="images/ugima12.jpeg" alt="UG Image 12"></img></p>
-
-**Cartridge** - The "Cartridge" selection is an emulation of the Coco's cartridge slot in that here, you will insert ROM images or special (included) cartridge dll files emulating various Coco controller carts, such as, the Multipak Interface, Orchestra 90, the FD-502 disk controller, several HD controllers, and the Becker Port cart. ***Each cart may add items to the "Cartridge" menu***. Most of these additions are listed below. The full description of each cart emulation can be found in the "Loadable Modules" section:
-
-#### MPI
-
-<p align=center><img src="images/ugima13.jpeg" alt="UG Image 13"></img></p>
-
-**mpi.dll** - Tandy Multipak Interface.  *Inserting the mpi.dll module into the emulator cartridge slot results in the menu*  The Multipak Interface sllows insertion of up to 4 cart dlls
-
-- **MPI Slot 4** - Slot 4 of the MPI (duh!)
-- **MPI Slot 3** - Slot 3 of the MPI
-- **MPI Slot 2** - Slot 2 of the MPI
-- **MPI Slot 1** - Slot 1 of the MPI
-- **MPI Config** - Configures the MPI settings
-
-<p align=center><img src="images/ugima14.jpeg" alt="UG Image 14"></img></p>
-
-**MPI Config** - Display MPI status. Loaded cartridges are shown in the "Slot" boxes.  To the right of that is a box that will show information about the selected slot.
-
-- **Slot Select** - Selects the Slot to become the *active* Slot (this action may or may not reset the Coco 3 based on what cart is in the slot and your cartridge settings in the Misc tab)
-
-- **Persistent Pak Images** - Allows VCC to *remember* what carts you have selected and reload them each time you run VCC. This function is still a little wonky, but works unless you remove the MPI and reinsert it.
-
-#### FD-502
-
-<p align=center><img src="images/ugima15.jpeg" alt="UG Image 15"></img></p>
-
-**FD-502 Drive 0, 1, 2, 3** This menu is added when fd502.dll is inserted into an MPI slot or the Cartridge slot.
-
-- **Insert** Drings up a file browser where the disk image file (.dsk) can be choosen by pushing the OPEN button. Typing a non-existing image name into the File Name field when will bring up the "Insert Disk Image" menu (next figure) in which you can create a new disk of that name.
-
-- **Eject** Eject the current disk image.
-
-- **New Disk Image**
-  
-  <p align=center><img src="images/ugima16.jpeg" alt="UG Image 19"></img></p>
-  This menu comes up when a non-existing filename is entered. Here you can specify an image type and track count for a new disk image and VCC will create the file for you
-  
-  - **DMK** - DMK virtual disk image type
-  - **JVC** - JVC virtual disk imagetype (preferred)
-  - **VDK** - VDK virtual disk image type
-  - **35** - Creates a 35 track virtual disk image
-  - **40** - Creates a 40 track virtual disk image
-  - **80** - Creates an 80 track virtual disk image
-  - **Double Sided** - Checking this creates a double sided disk
-
-Push "Yes" to confirm our choices or "No" to cancel.  Vcc does not format the new disk for you - the disk must still be formatted using DECB (dskini) or OS9/NitrOS9 (format) commands.
-
-- **FD502 Config**
-  
-  <p align=center><img src="images/ugima17.jpeg" alt="UG Image 17"></img></p>
-
-The "Dos Image" section allows you to select the ROM image to access the disk:
-
-- **External ROM Image** - Loads an external ROM
-- **Disk BASIC** - Use the DECB (Disk Extended Color Basic) ROM.
-- **RGB DOS** - Uses the included RGBDOS ROM to access with harddisks"
-
-If "External ROM Image" is selected the "External Disk ROM Image" file name field and "Browse" button can be used to select the rom file to use.
-
-- **OverClock Disk Drive** - Checked, allows VCC to use it's virtual drives at PC speeds. Unchecked, simulates normal Coco drive speeds. (default is ON)
-- **Persistent Disk Images** - Forces VCC to load the last disk used when booting VCC (default is ON)
-- **Clock at 0xFF50-51** - Moves the RTC port to $FF50-$FF51 for use with some Hard Drive controllers (default is On)
-
-The "Physical Disks" section was meant to use the old FDRAWREAD driver for Windows that allowed VCC to read/write to real Coco floppy disks. This function most likely be removed in the future.
-
-- **A** - Selects Physical Drive A
-- **B** - Selects Physical Drive B
-
-#### Hard Disk
-
-<p align=center><img src="images/ugima18.jpeg" alt="UG Image 18"></img></p>
-
-**Hard Disk**  Installing harddisk.dll enables hard disk emulation and
-adds fields for selecting two harddrive files (.vhd)
-
-- **Hard Drive 0, 1** - Manage hard drive images
-  
-  - **Insert** - Select a VHD image to mount
-  - **Eject** - Eject the current VHD image
-
-- **Create Hard Disk Image**
-  
-  <p align=center><img src="images/ugima19.jpeg" alt="UG Image 19"></img></p>
-
-If a non-existing file is typed into a VHD "Insert" selection Vcc will
-bring up the "Create Hard Disk Image" menu in which you can create a new
-VHD of that name.
-
-- **Create New File** - Creates the VHD of the specified size.
-- **Cancel** - Cancels the operation
-- **Initial Disk Size** - Input the size (in Kilobytes) that you want for your VHD. The default size is 132,480k, which is the standard size for an HDBDOS HD with 256 RSDOS disks and a (aproximately) 92meg OS-9 HD, with HDBDOS set at an offset of \$5A000. This size can be changed to any size you want, but remember to set your OS-9 HD driver to accomidate your VHD size.
-
-When VHD files are created by Vcc they still need to be formatted using the appropriate utility in DECB or OS9/NitrOS9.
-
-#### SuperIDE
-
-<p align=center><img src="images/ugima20.jpeg" alt="UG Image 20"></img></p>
-
-**SuperIDE.dll** - Glenside IDE / SuperIDE emulation for using CF
-  card images
-
-- **IDE Master** - Insert CF (master) card image here (.img)
-- **IDE Slave** - Insert 2^nd^ (slave) CF card image here
-- **IDE Config** - IDE interface configuration settings
-  
-  <p align=center><img src="images/ugima21.jpeg" alt="UG Image 21"></img></p>
-
-#### Becker Port
+### becker.dll
 
 <p align=center><img src="images/ugima22.jpeg" alt="UG Image 22"></img></p>
 
-**becker.dll** - Becker Port emulation for DriveWire4 TCP communication
+Becker Port emulation for DriveWire4 communication
 
 <p align=center><img src="images/ugima23.jpeg" alt="UG Image 23"></img></p>
 
 **DriveWire Server** Becker Port configuration for DW4 Server address and port are specified here.  Defaults are 127.0.0.1 (localhost) and 65504.  The port number must match that used by the Drivewire server to communicate with the Becker Port. This a different port than that used by other external applications to communicate with the
-Server.
+This DLL provide Becker Port emulation for DriveWire4 and TCP communication
 
-#### GMC
+- **DriveWire Server** Select DriveWire server address and port.
 
-<p align=center><img src="images/ugima24.jpeg" alt="UG Image 24"></img></p>
+<div style="page-break-after: always;"></div>
 
-**GMC** - GMC.dll Emulates John Linville's "Game Master Cart" (GMC) for
-custom game cart design with "Syd" type sound & music.The "Select GMC ROM"
-itme is used to find and insert the GMC compatible game/sound ROM.
-
-**This Cart is still experimental, so please report any problems.**
-
-#### ACIA
+### acia.dll
 
 <p align=center><img src="images/ugima25.jpeg" alt="UG Image 25"></img></p>
 
-**ACIA** Acia.dll emulates the Tandy RS-232 pak and Modem pak (WIP).
-Inserting this cart causes the "Acia Config" item to be added to the menu
-
-**ACIA Config** The acia config dialog box
-
-<p align=center><img src="images/ugima26.jpeg" alt="UG Image 26"></img></p>
+This DLL attempts to emulate the sc6551 Asyncronous Communication Interface Adapter found in the Tandy Deluxe RS232 and Direct Connect Modem Paks.  See the ACIA Guide for more details.
 
 - Type: Select the data flow type needed
   - Console
@@ -856,52 +578,43 @@ Inserting this cart causes the "Acia Config" item to be added to the menu
 - Text - Turns on/off the sending of CR/CRLF in the Read/Write file
   modes.(see ACIA section in this manual)
 
-### Help - About
-
-<p align=center><img width="200" height="400"
-   src="images/ugima32.jpeg" alt="UG Image 32"></img></p>
-This displays the VCC "About Box" which contains the "Function Key" list and Copyright information.
-
 <div style="page-break-after: always;"></div>
 
-### Debugger
+## VCC's Debugger Menu
 
-<p align=center><img width="600" height="400"
-   src="images/ugima27.png" alt="UG Image 27"></img></p>
+<p align=center><img width="600" height="400" src="images/ugima27.png" alt="UG Image 27"></img></p>
 
-The Debugger menu allows selection of several debugger windows that allow you to view the internal state of your Coco 3. All Debugger windows are accessed through these menu options. Selecting one of these options will open the corresponding window.
+The VCC Debugger is one of the latest additions to VCC, and is probably one of the 2nd or 3rd most requested features. With the Debugger, you can view the inner workings of the Color Computer 3 as you run software. This is great for debugging your projects or just viewing how it all works.
 
 **Note:** Interrogating the machine's internals and displaying the results in real time *may* impact the frame rate of the emulator. On reasonably fast machines this will not be an issue. However, if you are playing a graphic intensive game and want to maintain 60 FPS, keep the debugger windows closed until you need them. When the windows are closed, the emulator's framerate are not impacted.
 
 <div style="page-break-after: always;"></div>
 
-#### Memory Display
+### Memory Display
 
 <p align=center><img src="images/ugima28.png" alt="UG Image 28"></img></p>
-Selecting the memory display give a hex memory dump. If the "Real Memory" box is checked a starting block number can be entered. Otherwise the 64KB processor space is shown. Entering an address in the find box will move the display to the 0-$FFFF address or block offset.  Values in the memory display are updated in real time.  Memory can be edited by double clicking on any byte in the display to enter edit mode.  The byte will turn red and can be changed by entering hex digits.  Pressing the Enter key commits the change and advances to the next byte for editing.
 
-<div style="page-break-after: always;"></div>
+Selecting the memory display give a hex memory dump. If the "Real Memory" box is checked a starting block number can be entered. Otherwise the 64KB processor space is shown. Entering an address in the find box will move the display to the 0-$FFFF address or block offset.  Values in the memory display are updated in real time.  Memory can be edited by double clicking on any byte in the display to enter edit mode.  The byte will turn red and can be changed by entering hex digits.  Pressing the Enter key commits the change and advances to the next byte for editing.
 
 ### Processor State
 
-<p align=center><img src="images/ugima54.png" alt="UG Image 54"></img></p>
-Selecting the Processor State option will show the Processor Window which shows CPU registor values and the current instruction in real time.  Use the "Halt", "Run", and "Step" buttons to control instruction execution.  Use the "SetPC" box to change the program counter to a specific hex address.  The CPU must be halted to change the PC.
+This displays the current state of the processor. Register values are displayed and updated in real time. In addition, you can halt, step, and run the processor at any time.  When the processor is halted you can also change the PC register and step or run from that point.
 
 <div style="page-break-after: always;"></div>
 
-#### Disassembler
+### Disassembler
 
 <p align=center><img src="images/ugima55.png" alt="UG Image 55"></img></p>
-Selecting the Disassembler option will show the Disassembler Window.  If you enter an address and press the "Apply" button the window will show you disassembled code for that address. Addresses must be entered in hexadecimal. The disassembled code can be used to set breakpoints. In addition, if the processor is paused (halted) while the Disassembly Window is open it will disassemble code starting at the current CPU address. A disassembler tutorial can be found at https://github.com/VCCE/VCC/wiki.
+
+This window disassembles a selected range addresses and allows the setting of breakpoints. It also tracks and displays a disassembly of code that was executing when the CPU is paused.  This provides machine level debugging for a loaded program. If you enter an address and press the "Apply" button the window will show you disassembled code for that address. Addresses must be entered in hexadecimal. The disassembled code can be used to set breakpoints. In addition, if the processor is paused (halted) while the Disassembly Window is open it will disassemble code starting at the current CPU address. A disassembler tutorial can be found at https://github.com/VCCE/VCC/wiki.
 
 <div style="page-break-after: always;"></div>
 
-#### Source Debugger
+### Source Debugger
 
 <p align=center><img src="images/ugima56.png" alt="UG Image 56"></img></p>
-Selecting the Source Debugger will allow you to load an LWASM source listing and set breakpoints.
 
-The Source Debugger can only deal with certain source listings. Currently the breakpoints window will only accept  *LWASM Source Listings*. To create such as listing, you must specificy this option on the LWASM command line.  Here is an example command line:
+This window allows you to load an LWASM assembler listing and set breakpoints. This provides a source level debugging capability for a loaded program.  To create the listing, you must use lwasm.   For example:
 
 <pre>
  lwasm \--format=decb \--list=sr3.lst \--output=sr3.bin sr3.asm
@@ -931,7 +644,7 @@ When the CPU halts, the breakpoint window will scan the source listing and locat
 
 <div style="page-break-after: always;"></div>
 
-#### MMU Monitor
+### MMU Monitor
 
 <p align=center><img width="600" height="400" src="images/ugima31.jpeg" alt="UG Image 31"></img></p>
 
@@ -941,7 +654,16 @@ On a CoCo3, the MMU has two sets of mappings of real memory to CPU memory: MAP 0
 
 The MMU will map real memory into CPU memory by 8KB pages - that is 8192 bytes per page. These pages are numbered from 0 to 3F (hex) and are placed in the MMU's 8 registers to make a mapping. The CoCo3's MMU has two sets of 8 registers, so that two maps can always be ready to be used.
 
-Thanks to Mike Rojas for the wonderful Debugger utility!!
+### Execution Trace
+
+This window allows you to record a detailed trace of instructions as they are executed.
+
+## Help Menu
+
+ This menu selection has two choices:
+
+- **About VCC** - Displays the VCC "About Box" which contains the "Function Key" list and Copyright information.
+- **User Guide** - Launches the windows system browser with a link to this document on-line.
 
 <div style="page-break-after: always;"></div>
 
@@ -958,7 +680,6 @@ Thanks to Mike Rojas for the wonderful Debugger utility!!
 - **F10** - Only used in Full screen mode. In windowed mode there is a status bar at the bottom of program window. In Full screen mode this information is displayed in a band at the top of the screen. This is used to toggle that band on and off.
 - **F11** - Switches between Full screen and Windowed mode.
 
-<div style="page-break-after: always;"></div>
 ## Keyboard Configuration and Key Mapping
 
 The default VCC keyboard layout tries to resemble the physical layout of the Color Computer 3 keyboard. This works well with Disk Extended Color Basic (DECB) but not so well with the more powerful OS-9 and NitrOS-9 operating systems. Also some PCs do not have number pads or have uncommon layouts. For these reasons VCC provides three built-in keyboard layouts (CoCo, Natural, Compact) and a user modifyable Custom layout.
@@ -1014,7 +735,6 @@ Mouse clicks (or touch on a touch screen) on the virtual keyboard are used to mo
 
 Once a key mapping is changed the "Apply" button is enabled.  Pressing either the "Apply" or the "OK" button sets the new mapping. "OK" exits the editor so "Apply" should be used if more than one key is to be mapped. All changes are automatically saved to the keymap file when "OK" is pressed and are discarded if "Cancel" is.
 
-<div style="page-break-after: always;"></div>
 
 ### VCC Default Keyboard Layouts
 
@@ -1063,7 +783,7 @@ This is a view of the VCC screen showing the "status line".  The status line con
   - DriveWire4 info field. Displays "ConOK" if there is a DW4 connection. The "R" & "W" fields display data as DW4 is accessed
   - Acia status is displayed if the "acia.dll" is loaded
 
-<div style="page-break-after: always;"></div>
+
 ## Configuring VCC
 
  This section will try to explain the options to configure VCC for normal use.
@@ -1096,13 +816,15 @@ This is a view of the VCC screen showing the "status line".  The status line con
 - BitBanger/Print Monitor Window - Unchecked
 - Cartridge - Empty
 
-This about covers the VCC default settings. You can change most of these settings to suite your needs. The CPU overclocking is particularly handy when running an assembler or compiling "C" code in OS-9. Overclocking also speeds up screen scrolling in text editors as well, but it is not advised to use overclocking while running games.  It may speed up the emulator enough to make the game unplayable.
+You can change these settings to suite your needs. The CPU overclocking is particularly handy when running an assembler or compiling "C" code in OS-9. Overclocking also speeds up screen scrolling in text editors as well, but it is not advised to use overclocking while running games.  It may speed up the emulator enough to make the game unplayable.
 
 ## Setting Up A "Custom" VCC to Suit Your Needs
 
 The emulator can be configured many ways and emulate some of the more unique Color Computer 3 setups.
 
 VCC will remember any settings you make and these settings become the "default" for running VCC in the future.
+
+See the VCC Quick Start guide for common scenarios. 
 
 ### Using the MultiPak Interface
 
@@ -1136,7 +858,6 @@ The "hdbdos" and "rgbdos" ROM uses are best explained in the "HDBDOS User's Manu
 
 The ROMs included in this installation are specifically written for use with emulators.
 
-<div style="page-break-after: always;"></div>
 
 ### Loadable Modules
 
@@ -1174,7 +895,7 @@ The "Becker Port" cart emulation has been added to allow the user to utilize the
 
 #### acia.dll
 
-Acia.dll is a Vcc add-on that attempts to emulate the Deluxe RS232 program pack. It allows connection to windows serial ports and a tcpip server. It also allows reading/writing windows files and interaction with the Vcc console.  Operation of the Acia rs232 pak is detailed in the "Acia Guide" section of this manual
+Acia.dll is a Vcc add-on that attempts to emulate the Deluxe RS232 program pack. It allows connection to windows serial ports and a tcpip server. It also allows reading/writing windows files and interaction with the Vcc console.  Operation of the Acia rs232 pak is detailed in the "Acia Guide"
 
 #### ramdisk.dll
 
@@ -1196,7 +917,6 @@ All that is currently know about the GMC is that it is an emulation of the "TI S
 
 Additional information on the GMC, and some found from the "CoCopedia" WIKI site is the document "Game Master Cart Info" included in this distribution.
 
-<div style="page-break-after: always;"></div>
 ### System ROMs
 
 Program Packs (ROM) images contain 6x09 programs that are executed by the emulated Coco. They must be installed in VCC's home directory, which is "C:\\Program Files\\VCC x.x.x.x" by default.
@@ -1240,7 +960,6 @@ The VCC Development Team is not responsible for the ROM contents as they are eac
 
 Also note that the "hdblba.rom" used for SuperIDE on DECB that was distributed with some previous versions of VCC was found to be defective and has been replaced.  Be sure to use the latest version.
 
-<div style="page-break-after: always;"></div>
 ## The VCC Command Line Options
 
 VCC allows a few command line options. One has been available since at least VCC 1.42.  It is expected more options will be added.
@@ -1283,8 +1002,6 @@ In the "General" tab in the "Target" list, type (include quotes)
 Now when you click your VCC shortcut, you will start with your custom config.
 
 In addition to selecting the .ini file other command line options can be added to a shortcut to autoload a binary or to paste a basic command string. You can eve have one multiple click shortcuts for each of your favorite VCC configurations.
-
-<div style="page-break-after: always;"></div>
 
 ## Loading and Saving Custom VCC.ini Files
 
@@ -1399,7 +1116,6 @@ AciaTextMode=0<br>
 AciaFileRdPath=AciaFile.txt<br>
 AciaFileWrPath=AciaFile.txt<br>
 
-<div style="page-break-after: always;"></div>
 <h2 align="center">Disks</h2>
 
 ## Virtual Disks
@@ -1519,8 +1235,6 @@ Enables the DS1315 RTC at this address. It will be unavailable if the IDE base a
 
 If this option is not selected changing the time in the emulator will affect the time of the host computer.
 
-<div style="page-break-after: always;"></div>
-
 ### Becker Port</h2>
 
 DriveWire4 (DW4) has opened the doors to the outside world to the Coco and now it's available for VCC. To use DW4 with VCC, you must insert the "becker.dll" into one of the MPI slots, but DO NOT SELECT THE SLOT. You will need to use the "External ROM" feature of the FD-502 controller to load the becker version of HDBDOS.
@@ -1539,187 +1253,6 @@ These settings should be sufficient for most DriveWire4 uses. In the DriveWire4 
 To use DW4 from BASIC, you must have the "Cartridge/FD502 Config/External Rom" selected and the browse to your HDBDOS rom in the "Browse" box. This rom is also used when "auto booting" NitrOS9 from an HDBDOS virtual floppy drive using Robert Gault's RGBDOS menu system. If you are using "multi-partitioned" VHD images with NitrOS9 and HDBDOS images on one VHD, then you will have to use an "offset" in HDBDOS to reflect the size of the NitrOS9 partition to get to the HDBDOS partition. An explanation to this offset can be found on Robert Gault's website: [[http://aaronwolfe.com/robert.gault/Coco/Downloads/Downloads.htm]](http://aaronwolfe.com/robert.gault/Coco/Downloads/Downloads.htm).
 
 Scroll to the bottom of the page for RGBDOS. Almost all that applies to RGBDOS will also apply to HDBDOS (in most cases).
-
-<div style="page-break-after: always;"></div>
-
-## Acia Guide
-
-### Known Issues
-
-0. Baud rates are not very accurate.
-1. No hardware flow control other than RxF and TxE signals
-2. No detection of serial port modem events when reading: Break,
-   ring, CTS, DSR, RX and DX changes, etc.
-
-### Acia Quick Start
-
-To use acia.dll insert it in the cartridge slot or a MPI slot. This will cause "Acia Config" to be added to the Cartridge menu. Clicking on this menu item allows selection of one of the acia modes: Console, File read, File write, TCPIP (client), and COMx.
-
-The Name and Port fields are used to set parameters for modes that require them. The text mode check box when checked causes acia.dll to do CR to CRLF translations when using the file read and write modes. The default mode is CONSOLE.
-
-For a quick test leave the ACIA config mode set to console and enter and run the following basic program. (You can cut and paste using Vcc Edit, Paste Basic Code)
-
-<pre>
-   10 POKE &HFF6A,1
-   20 IF (PEEK(&HFF69) AND 8)=0 THEN 20
-   30 PRINT CHR$(PEEK(&HFF68));
-   40 GOTO20
-</pre>
-
-The Vcc console should come up. The console is a CMD type window that is connected to the ACIA. Anything typed in the console will be read and printed by the basic program. To close the console POKE &FF6A,0 or press F5 from the Vcc window.
-
-The following program does the opposite, characters typed in the Vcc window are written to the console and CR writes CRLF:
-
-<pre>
-   10 POKE &HFF6A,1
-   20 K$=INKEY$: IF K$="" THEN 20
-   30 C=ASC(K$)
-   40 IF (PEEK(&HFF69) AND 16)=0 THEN 40
-   50 POKE &HFF68,C
-   60 IF C<>13 THEN 20
-   70 C=10: GOTO 40
-</pre>
-
-Console mode is most useful when using Os9 which is described later.
-
-### SC6551 Operation
-
-The sc6551 emulation is controlled one of two blocks of port addresses, 0xFF68-0xFF6B or 0xFF68-0xFF6F, the block used is selected by a Acia config dialog Radio button. The CPU controls the sc6551 by writing to these addresses and gets status and data from the sc6551 by reading them. A sc6551 datasheet will explain these in detail - what follows is a brief explaination of the most important bits to acia.dll.
-
-0xFF68 (0xFF6C) is the data register. A write to the address will transmit a byte of data and a read will receive a byte of data.
-
-0xFF69 (0xFF6D) is the status byte. The CPU reads this port to determine the status of the sc6551. Bits 0, 1, and 2 of the status byte are error indicators. Bit 3 indicates that a data byte is ready to read. Bit 4 indicates that the sc6551 is ready to transmit a byte.  Bits 5 and 6 are modem and data set ready bits, and Bit 7 indicates the sc6551 has asserted and IRQ. Acia.dll does not set the error bits and bits 5 and 6 are always clear to indicate mode and data ready states.
-
-Data flow is controlled by status bit 3 (RxF) and bit 4 (TxE). When the CPU wants to send data it first must verify bit 4 (TxE) is set before writing to the data register, and when it wants to recieve data it must first check that bit 3 (RxF) is set before reading the data register.
-
-Acia.dll will assert an IRQ and set status bit 7 when data becomes ready to read if Bit 1 of the command register 0xFF6A (0xFF6E) is clear. The coco can use the interrupt to reduce input polling.
-
-0xFF6A (0xFF6E) is the command register. Bit 0 of the command register is the DTR bit. This bit enables or disables the sc6551. If this bit is set by the coco CPU then communications are active (open) and if it is cleared communications are inactive (closed). Other command register bits set IRQ behavior and parity. Refer to data sheet for details.
-
-0xFF6B (0xFF6F) is the control register. Bits 0-3 of the control register set the baud rate according to the following table. Datasheet rates that are not supported by acia.dll have replaced by the next higher value. Acia.dll uses screen sync signal to time the input speeds. These are only approximate and if F8 is toggled (Screen refresh throttle) the rates are invalid.
-
-<pre>
-   val  rate    val   rate
-
-   ---  -----   ---  -----
-
-    0    MAX      8   1200
-    1     75      9   2400
-    2     75     10   2400
-    3    110     11   4800
-    4    300     12   4899
-    5    300     13   9600
-    6    300     14   9600
-    7    600     15  19200
-
-</pre>
-
-Bits 5 and 6 of 0xFF6B (0xFF6F) set the data length and Bit 7 sets the number of stop bits. B5-6: 00=8 01=7 10=6 11=5 len. B7 0=1, 1=2 stops.
-
-Basic programs can enable acia by poking 1 to &HFF6A and disable it by poking 0. They can then peek &HFF69 and test the result for RxF by anding 8 or test for TxE by anding 16. Then peek &HFF68 to read data and poke &HFF68 to write it.
-To demonstrate here is a simple Basic program that will read data from the emulated acia:
-
-<pre>
-   10 POKE &HFF6A,1
-   20 S=PEEK(&HFF69) AND 8
-   30 IF S=0 THEN 20
-   40 PRINT CHR$(PEEK(&HFF68));
-   50 GOTO20
-</pre>
-
-To test it set the Acia Config dialog to read a text file from the PC.  (Filename is relative to user directory). When the program is run Basic will print it's contents. If you press break and then continue the program will resume printing where it left off. If you poke 0 to &HFF6A acia will close the file and when the program is run again it will reopen and start from the file's beginning.
-
-Since the baud rate has not been set acia defaults to 0 which is max speed. In this case the program\'s output is throttled by the PRINT rate. If F8 is toggled it runs much faster.
-
-This simple program does not check for end of file so you have to use break to end it because acia.dll will endlessly send EOF and CR sequences as basic attempts to read past the end of file.
-
-More detail on file read mode can be found later in this document.
-
-### RS232.ROM
-
-If the file "rs232.rom" is in the Vcc execution directory it will be automatically loaded when acia.dll is selected but not started. (make sure Autostart Cart in Misc Config dialog is unchecked) To start it do "EXEC &HE010" from RSDOS command prompt. The rom is a copy of the 4K rom from the Radio Shack Deluxe RS232 program Pack. The RS232 rom is only usefull if FF68 (RS-232 Pak) is selected in the config dialog. If a different ROM is used it must be 4096 bytes long. Note that if acia.dll is in a MPI slot but not selected it can still be used but
-the pack rom will not be accessible.
-
-### Communications Modes
-
-Communications modes are set using the Acia Interface config dialog which can be reached from the Vcc Cartridge menu when the DLL is loaded. The dialog has radio buttons for Console, File read, File write, TCPIP, and COMx modes of operation. When activated Console mode brings up the Vcc console window. File write mode causes all data output to go to a file. File read mode does the reverse; data is input from a file. TCPIP mode establishes a client connection with a network server and COMx mode establishes a connection with a windows serial port. When File read or Write mode is selected the filename relative to user home directory must be inserted into the Name field.
-
-When COMx mode is selected the port name (eg: COM3) must be placed in the Name field with no leading blanks. When TCPIP mode is selected the server address must be in the Name field and the port number in the Port field.
-
-Additional detail of these modes follows.
-
-### Console mode
-
-Console mode was initially written to test the Vcc sc6551 interface. It turned out to be usefull so it was left in.  If can be very useful when using (Nitr)Os9 with the t2 device and associated sc6551 driver. t2 and sc6551 must both be loaded at boot (in the OS9Boot file) to work properly.
-
-Note that the stock t2 driver assumes the Acia address is FF68.
-
-Caution: There can only be one console associated with Vcc. Conflicts will occur is the console is used for other purposes, such as for debug logging.
-
-/t2 settings for Windows console should be as follows:
-
- xmode /t2
-
- -upc -bsb bsl echo lf null=0 pause pag=32 bsp=08
-
- del=18 eor=0D eof=1B reprint=09 dup=19 psc=17 abort=03 quit=05 bse=08
- bell=07 type=80 baud=06 xon=11 xoff=13
-
- Some of these settings are not honored by the sc6551 driver. Xon,
- Xoff, and baud xmode settings seem to have no effect.
-
-The console uses standard OS9 text window settings. Acia.dll will translate many OS9 text screen control codes to do the proper console functions. Colors default to white on black. Only colors 0-7 are supported.
-
-To launch a shell simply do: shell i=/t2 and the console will come up. Typing \"ex\" in the console window causes the console to close.
-
-The console handles scrolling fairly well. The windows system automatically moves the console window within the screen buffer to keep the cursor visible. This causes text to appear to scroll as long as the cursor is within the boundaries of the buffer.
-
-By default the windows screen buffer is large but eventually it becomes full. To handle this acia.dll deletes lines from the top of the buffer when the cursor tries to move to a line below the bottom.  This affects full screen editors. They use cursor move sequences to control positioning within the screen boundaries but must scroll text when the cursor tries to move beyond the screen boundaries.
-
-Vim (fixed tsedit) works pretty well. It takes care of deleting lines from the top of the screen when the cursor nears the bottom and replaces the lines when scrolling up. Vim seems to be hard coded to 24 lines so the screen must be at least 24 lines long. (changing tspars or typing v to set the screen type does not seem to work)
-
-Scred assumes the terminal will delete lines from the top of the screen when the cursor is at the bottom of the screen. (emphasis on screen) This means screen length must match what scred thinks for it to work properly. Since acia.dll console does the delete based on buffer size it actually is that size that scred must be aware of.  To use scred set the windows screen buffer to a reasonable size and then use scred\'s -l=\<screen buffer len\> argument to match. (500 lines still seems to work). The size of the buffer can be changed from the windows properties menu in the console title bar.
-
-We did a brief check of uemacs. It seems to work okay except the lack of support of arrow keys can be annoying. If you are used to vi the vim editor may be a better choice.
-
-### File Read and File Write Modes
-
-File modes allow reading or writing to/from a windows file. After selecting the appropriate radio button in the Acia Interface config dialog the file name relative to user home directory should be entered in the Name field. For example: \"test\\myfile.txt\" in the name field refers to %USERPROFILE%\\test\\myfile.txt
-
-There are two file modes, File Read and File Write. Read mode causes acia to receive characters from the file specified and write mode sends charactes. Writes in read mode are ignored and reads in write mode returns nulls.
-
-It is sometimes best to turn off local echo and pause on the os9 /t2 device to avoid I/O errors, eg: xmode /t2 -echo - pause
-
-Text mode. When text mode is checked end of line translations (CR \<-\> CRLF). This is recommended when using
-/t2 in os9 unless attempting to write binary files to windows. Reading binary files is difficult under os9 because the sc6551 driver does not report end of file conditions. To avoid hangs acia.dll returns a \<CR\>\<ESC\> sequence when an attempt is made to read past the end of a file regardless of text mode settings.
-
-Sending command output to a file can be done with something like \'dir -e \> /t2\' If doing a long listing it is better to place the output in a os9 file and copy that to /t2, for example:
-
-dir -e -x \> cmds.list copy cmds.list /t2
-
-When using other programs to read or write files it is important to note that setting DTR opens the file and clearing DTR closes it. The NitrOS9 driver takes care of this but many terminal programs do not.  DTR is controlled by bit 0 in 0xFF6A (0xFF6E).
-
-### TCPIP Mode
-
-TCPIP mode causes acia to do a client connection to a tcpip server.
-
-After selecting TCPIP radio button on the Acia config dialog the server hostname or IP address should be entered in the Name field (default is localhost) and the server port in the Port field. Setting bit 0 in 0xFF6A (0xFF6E) opens the connection and clearing it closes it.
-
-Testing tcpip mode was done using netcat on Linux as a server.
-
-On Linux \' nc -l -p 48000\' 48000 is the port number being used.  After launching a shell connected to /t2 on (Nitr)Os9 the Linux session becomes a terminal connected to Os9.
-
-Also Twilight Term (TWI-TERM.BIN) was used to test connection with a telnet BBS on the internet. (Set the address on the BBS in the acia interface config name field and 23 in the port field)
-
-COMx Serial Port Mode
-
-After selecting COMx radio button the port name should be entered in the Name field, for example "COM3". Leading blanks will not work, port name must be left justified.
-
-Valid baud rates are 110,300,600,1200,2400,4800,9600,19200
-
-Testing of the COM port mode was done using a com0com port emulator in windows along with putty. com0com was used to 'wire' two psuedo port COM20 and COM21 together. Acia was connected to COM20 and PuTTy was connected to COM21. This simulated connecting a terminal to a coco.  Also tested with a USRobotics faxmodem via a Radio Shack USB to serial adapter and the legacy USBSER driver on windows.
-
-<div style="page-break-after: always;"></div>
 
 ### VCC Bugs
 
