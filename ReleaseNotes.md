@@ -6,6 +6,8 @@
     - Disassembler documentation
     - Support CR line endings when pasting text
     - User Guide fixes
+    - Configuration menu changed from tabbed dialog to dropdown menu items - EJJ
+    - Add swap joysticks configuration item.
 
 - VCC v2.1.8.3 Jan/2024
     - Add web link in help menu to User Guide - EJJaquay 
