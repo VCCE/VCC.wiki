@@ -3,25 +3,25 @@
 
 # Virtual Color Computer User Guide (VCC)
 
-This Guide is written using github markdown and is available online at <https://github.com/VCCE/VCC/wiki>. The online version is updated frequenty and is likely to be more up-to-date but might describe features not yet in the release you are using. The MarkText program (github.com/marktext/marktext) is used to generate the PDF version of the guide.
+This guide is written using github markdown and is available online at <https://github.com/VCCE/VCC/wiki>. The online version is updated frequently and is likely to be more up-to-date, but might describe features not yet in the release you are using. The MarkText program (github.com/marktext/marktext) is used to generate the PDF version of the guide.
 
 VCC is a Tandy Color Computer 3 emulator that runs on the Windows operating system (Windows XP or greater). It allows software written for this 30+ year old computer to run on modern hardware.  Please take the time to read this guide to discover some of the features and shortcomings of this emulator.  Vcc is a CoCo3 emulator only, it does not emulate a CoCo2 or CoCo1.
 
-You should be aware that VCC by it's self only emulates the Coco 3 with no peripherals. Peripherals are added by run-time plug-ins that emulate the various add-in cards that were/are available. See the section on Loadable Modules for an explanation of this.
+You should be aware that VCC by itself only emulates the Coco 3 with no peripherals. Peripherals are added by run-time plug-ins that emulate the various add-in cards that were or are available. See the section on Loadable Modules for an explanation of this.
 
-The Color Computer 3 was the last of a line of micro-computers designed by, and distributed through Radio Shack stores, released in 1986, it developed a rather large and loyal following that continues to this day. Some of the system's specs are as follows.
+The Color Computer 3 was the last of a line of micro-computers designed by, and distributed through Radio Shack stores. Released in 1986, it developed a rather large and loyal following that continues to this day. Some of the system's specs are as follows:
 
-- 64k system memory, 128K via bank switching.
+- 64k system memory, 128k via bank switching.
 - 512K upgrade available from Radio Shack as well as 1, 2. & 8 meg memory upgrades from 3rdparty vendors.
 - 32, 40, and 80 column hardware text modes.
-- Hi-res graphics resolutions up to 320x225 at 16 colors and 640 x 225 at 4 colors.
+- Hi-res graphics resolutions up to 320x225 at 16 colors and 640x225 at 4 colors.
 - Software selectable clock speeds of 0.89 and 1.78 MHz.
 - Super Extended Color Basic ROM.
 - Color Computer 2 compatibility mode.
 
-Unfortunately in 1991 Tandy decided to discontinue the line.
+Unfortunately, in 1991, Tandy decided to discontinue the line.
 
-Lack of support didn't seem to deter the fans. Third party vendors stepped in to fill the void. New products were and are still being developed. Today you can buy 512k memory cards, IDE and SCSI hard disk interfaces and faster, more powerful CPUs in the HD63B09E. There is even a free user supported Realtime Multi-tasking Multi-User operating system 'NitrOS9' available for this more than three decade old 8 bit machine.
+Lack of support didn't seem to deter the fans. Third-party vendors stepped in to fill the void. New products were and are still being developed. Today, you can buy 512k memory cards, IDE and SCSI hard disk interfaces, and faster, more powerful CPUs in the HD63B09E. There is even a freei, user-supported real-time multi-tasking multi-User operating system 'NitrOS9' available for this more than-three-decade old 8-bit machine.
 
 The home of "VCC" is <https://github.com/VCCE/VCC/releases/>. There you will find the latest binary downloads as well as the sources for VCC.
 
@@ -29,55 +29,53 @@ The home of "VCC" is <https://github.com/VCCE/VCC/releases/>. There you will fin
 
 # Copyrights
 
-VCC Copyright 2012 Joseph Forgeone
+VCC Copyright 2012, Joseph Forgeone
 
-VCC is free software: you can redistribute it and/or modifyit under the terms of the GNU General Public License as published bythe Free Software Foundation, either version 3 of the License, or(at your option) any later version.
+VCC is free software: you can redistribute it and/or modif yit under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License or (at your option) any later version.
 
 VCC is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.
 
 You should have received a copy of the GNU General Public License along with this program. If not, see <http://www.gnu.org/licenses/>.
 
-The code that comprises this emulator was written by Joseph Forgeone with the following exceptions:
+The code that comprises this emulator was written by Joseph Forgeone, with the following exceptions:
 
-The RGB to composite color conversion algorithm, Floppy disk CRC algorithm and the 32x16 font set were borrowed from M.E.S.S. The MESS source is a valuable source of technical information, without which, this emulator would not be as good as it is today.
+The RGB to composite color conversion algorithm, floppy disk CRC algorithm, and the 32x16 font set were borrowed from MESS. The MESS source is a valuable source of technical information, without it, this emulator would not be as good as it is today.
 
-The "Becker Port" implementation was patched by Aaron Wolfe and David Ladd, giving "VCC 1.4.3b" the ability to communicate to the host PC via the DriveWire4 protocol and since then, in VCC 2.0.1, the Becker Port was moved to a cartridge emulation "becker.dll" and must be loaded into the MPI.
+The "Becker Port" implementation was patched by Aaron Wolfe and David Ladd, giving "VCC 1.4.3b" the ability to communicate to the host PC via the DriveWire4 protocol, and since then, in VCC 2.0.1, the Becker Port was moved to a cartridge emulation "becker.dll" and must be loaded into the MPI.
 
-The "MS Visual Studio 2015 Community" port of the old "MS Visual C++ 6" sources was done by Gary Coulborne (Thanks Gary!) and is allowing VCC to now move forward on the more "modern" versions of Windows.
+The "MS Visual Studio 2015 Community" port of the old "MS Visual C++ 6" sources was done by Gary Coulborne (thanks Gary!) and is allowing VCC to now move forward on the more "modern" versions of Windows.
 
 Various bugs cropped up in the move from VS6 to VS2015, and Wes Gale stepped in to lend a hand at getting the code usable.
 
-The HD6309 code was unfinished and incomplete and was finally put in place by Walter Zambotti
+The HD6309 code was unfinished and incomplete and was finally put in place by Walter Zambotti.
 
-There have been various additions, enhancements and bug fixes by Bill Pierce, Gary Coulborne, Wes Gale, Walter Zambotti, James Ross, Peter Westburg, James Rye, EJ Jaquay, Trey Tomes and Mike Rojas.
+There have been various additions, enhancements, and bug fixes by Bill Pierce, Gary Coulborne, Wes Gale, Walter Zambotti, James Ross, Peter Westburg, James Rye, EJ Jaquay, Trey Tomes, and Mike Rojas.
 
-We welcome anyone interested in programming & enhancement of the VCCE project. Contact us on the "Color Computer" FaceBook group with your ideas and we will determine if it fits the direction we are headed with the VCC project.
+We welcome anyone interested in the programming and enhancement of the VCCE project. Contact us on the "Color Computer" Facebook group with your ideas, and we will determine if they fit the direction we are headed with the VCC project.
 
 # Credits
 
-First and foremost, Joseph Forgeone, the original author of the VCC Color Computer 3 emulator. Without all his hard work, this wonderful emulator would have never come about.
+First and foremost, Joseph Forgeone, the original author of the VCC Color Computer 3 emulator, without all his hard work, this wonderful emulator would have never come about.
 
-Robert Gault for his contribution of the "RGBDOS" implementation, the emudsk Nitros9 driver, and all his testing and suggestions during development of VCC.  Robert has contributed more to the Coco Community than anyone could know.
+Robert Gault for the "RGBDOS" implementation, the emudsk Nitros9 driver, and all his testing and suggestions during the development of VCC.  Robert has contributed more to the Coco community than anyone could know.
 
-Aaron Wolfe and David Ladd for the addition of the "Becker Port" for using VCC with DriveWire4. This has allowed VCC to communicate to the outside world and has opened many doors that were closed before.
+Aaron Wolfe and David Ladd for the addition of the "Becker Port" for using VCC with DriveWire4. This has allowed VCC to communicate with the outside world and has opened many doors that were closed before.
 
 Gary Colbourn for his work in converting Joseph's Visual Studio 6 C++ code to compile in Visual Studio 2015 Community Edition.
 
 Wes Gale for his bug hunting and squashing during the initial release of VCC to open source.
 
-Walter Zambotti for his contribution in fixing the HD6309 CPU to function properly and adding in the missing instructions. Also for inspiring us to add a second hard drive.
+Walter Zambotti for his contributions to the HD6309 CPU emulation and for inspiring us to add a second hard drive.
 
-David Johnson for an extensive proofreading of the VCC manual and pointing out MANY typos for me.
+David Johnson for an extensive proofreading of the VCC manual.
 
-Mike Rojas for his great work on the VCC Debugger. This one has been a long time coming and we hope it will get even better in the future.
+Mike Rojas for his great work on the VCC Debugger. This one has been a long time coming, and we hope it will get even better in the future.
 
-Bill Pierce for keeping the project alive, for all his great insights, contacts, and knowledge of how Color Computers are being used by the community.  Without Bill VCC would not have advanced much beyond Joesph Forgeone's orginal work
+Bill Pierce for keeping the project alive, for all his great insights, contacts, and knowledge of how the Color Computer is being used by the community.  Without Bill VCC would not have advanced much beyond Joseph Forgeone's original work.
 
 Especially James Ross, James Rye, Peter Westburg (R.I.P.), Ed Jaquay, and Trey Tomes for their endless work on the enhancements and bug fixes of the last couple of releases. Without them, we would not be making this release.
 
-Last but not least, everyone in the Coco Community as the help and support of the Coco Community is what has kept the interest in the Color Computer going strong and made VCC possible in the first place!
-
-Let's make VCC the BEST Color Computer 3 emulator ever! (In our opinion, it already IS!)
+Last but not least, everyone in the Coco community. The help and support of the community is what has kept the interest in the Color Computer going strong and made VCC possible in the first place!
 
 VCC is maintained by the VCCE Open Source Project Team:
 
@@ -99,12 +97,12 @@ Programming Contributors:
 - Trey Tomes
 - MIke Rojas
 
-VCC Manual, Repository Maintenance, Packaging & Distribution:
+VCC Manual, Repository Maintenance, Packaging, and Distribution:
 
 - Bill Pierce
 - Ed Jaquay
 
-Inspiration and Continued Support:
+Inspiration and continued support:
 
 - The Tandy Color Computer Community
 
@@ -112,35 +110,33 @@ Inspiration and Continued Support:
 
 # Forward
 
-VCC version 1.4.2 was originally written by Joseph Forgeone. In or about 2012, several of the Coco Community had contacted Joseph about VCC since he hadn't updated the software in several years. Joseph informed us that he would like to release the VCC source files to the public as an "Open Source Project" so that it could be enhanced by others. His desire was to remove the Tandy ROMs (for copyright reasons) and make small changes in his copyrights before releasing the sources. He told us he should have it ready for release in a couple of months. As a "token of good faith", he offered to send us the sources to "play with" until he made his release.
+VCC version 1.4.2 was originally written by Joseph Forgeone. In or about 2012, several members of the Coco Community contacted Joseph about VCC since he hadn't updated the software in several years. Joseph informed us that he would like to release the VCC source files to the public as an open source project so that it could be enhanced by others. His desire was to remove the Tandy ROMs (for copyright reasons) and make small changes in his copyrights before releasing the sources. He told us he should have it ready for release in a couple of months. As a token of good faith he offered to send us the sources to "play with" until he made his release.
 
-After that, Joseph seemed to disappear from the map. He had not replied to many emails nor could any posts be found on any of the forums as he was a regular on some Coco forums. He seemed to have disappeared into thin air.
+After that, Joseph seemed to disappear from the map. He had not replied to many emails, nor could any posts be found on any of the forums he was a regular on. He seemed to have disappeared into thin air.
 
-As the events above describe, several of us ended up with sources to VCC. We could not release these sources without Joseph's  permission.  But in frustration of the situation, holders of the sources started "playing" with them as Joseph had suggested. The main goal being to add support for the Becker Port system developed by Gary Becker as well as to fix a few minor known bugs. Since Joseph could no longer be contacted, the decision was made to release some changes to VCC only in "binary" form in executable packages therefore keeping the sources from public view. Thus VCC 1.4.3b Beta w/Becker Port was born.
+As the events above describe, several of us ended up with sources for VCC and started "playing" with them as Joseph had suggested. The main goal being to add support for the Becker Port system developed by Gary Becker as well as to fix a few minor known bugs. Since Joseph could no longer be contacted, the decision was made to release some changes to VCC only in binary form therefore keeping the sources from public view. Thus VCC 1.4.3b Beta w/Becker Port was born.
 
-As the "Becker Port" patch eventually started causing a few *internal* problems in VCC, the Becker Port developers decided to move the port to an external "cartridge port" as a "Rom Cart", therefore removing all influences of the Becker Port from VCC proper. So now, to use the Becker Port, you must load the "becker.dll" into either VCC's cartridge slot or a slot in VCC's MPI. We find this new implementation of the Becker Port to be much more stable than the original version.
+The "Becker Port" patch eventually started causing a few *internal* problems in VCC so the Becker Port was to an external cartridge, therefore removing all influences of the Becker Port from VCC proper. So now, to use the Becker Port, you must load becker.dll into either VCC's cartridge slot or a slot in VCC's MPI. We find this new implementation of the Becker Port to be much more stable than the original version.
 
-Several of the Coco community decided that after a couple of years of not hearing from Joseph (VCC author), that they would follow his intentions and release the VCC sources as an "Open Source Project". In doing so, we decided to make a public announcement in advance to allow anyone having claims to the copyrights of VCC to step up. Amazingly, the first person to reply was Joseph Forgeone!!
+Several members of the Coco community decided after a couple of years of not hearing from Joseph, that they could follow his intentions and release the VCC sources as open source. In doing so, we decided to make a public announcement in advance to allow anyone with claims to the copyrights of VCC to step up. The first person to reply was Joseph Forgeone!
 
-Not only did we get the "VCC Open Source Project" started, but we did so with Joseph on board and contributing to the project. We have now moved the VCC sources from the old "MS Visual Studio 6" programming environment into the "MS Visual Studio 2015 Community" programming suite which is a free download from the Microsoft website. The VCC sources can now be compiled in Windows 7, 8, 10, & 11.
+Not only did we get the "VCC Open Source Project" started, but we did so with Joseph on board and contributing to the project. We have now moved the VCC sources from the old "MS Visual Studio 6" programming environment into the "MS Visual Studio 2015 Community" programming suite, which is a free download from the Microsoft website. The VCC sources can now be compiled for Windows 7, 8, 10, and 11.
 
-Needless to say, we now have new development of "VCC" which should be much more compatible with modern versions of Windows. There are new enhancements, bug fixes and there are plans to port the code to Linux and Mac operating systems The future is bright for VCC!!
+We now have an improved VCC which is more compatible with modern versions of Windows and Visual Studio. There are many new enhancements and bug fixes. The future is bright for VCC!
 
-This document is meant to be an enhanced version of Joseph's original VCC User's Manual with expanded content that was never added to the original manual as well as documentation of the new enhancements and bug fixes. Hopefully, it will cover a larger amount of information than Joseph's original document with more information on the operation of VCC. It is my goal to make VCC as easy to use as possible so that everyone can enjoy this package as much as we have, as we are  avid user of VCC as well as the "real" Color Computer 1, 2, & 3 hardware.  As new developments are made on VCC, we hope to expand this manual as needed.
-
-As one last note: VCC is continously in a BETA state and by no means is a finished product. Quite a few things have been changed from the original. There are still many bugs to be worked out and enhancements to be added. It is this very reason the VCC Color Computer 3 emulator has been released as an open source project in hopes that outside contributors and/or programmers will get involved and help this become the best Color Computer 3 emulator available!
+One last note: VCC is continuously in a beta state and by no means is a finished product. Quite a few things have been changed from the original. There are still bugs to be worked out and enhancements to be added. It is for this reason that the VCC Color Computer 3 emulator has been released as open source.  It is hoped that outside contributors and/or programmers will get involved and help this become the best Color Computer 3 emulator available!
 
 <div style="page-break-after: always;"></div>
 
 # System Requirements
 
-Currently VCC runs only under Microsoft Windows but has been successfully installed on Linux systems using the Wine Windows emulation package for Linux as well as "Winebottle" on Mac. We do not know much about these installations, but are told they work well.
+VCC runs under most versions of Microsoft Windows. It runs on Linux systems using the Wine Windows emulation package for Linux and on Mac using Winebottle.
 
 The Windows requirements are:
 
 1. Microsoft Windows XP SP2 or greater (Windows Vista, 7, 8, 10, & 11 are supported).
 
-2. A Hard Drive large enough for the Windows OS and the VCC installation (2.5 meg) as well as space for any Coco ".dsk" (virtual floppy disk images) and ".vhd" (virtual hard drive images) files you plan to be using. Also you will need space for DriveWire4 if you are planning to use this system as well. Today's *modern* computers have no problem with storage space with their large capacity storage systems.
+2. Storage large enough for the Windows OS and the VCC installation, as well as space for any Coco ".dsk" (virtual floppy disk images) and ".vhd" (virtual hard drive images) files you plan to be using. Also, you will need space for DriveWire4 if you are planning to use this system as well. Today's computers should have no problem with storage space.
 
 3. On older Windows systems (XP), We suggest at least 512 meg of memory.  On newer systems (Vista and greater), We suggest at least 1 gigabyte or memory, and 4 gigs for heavy users, especially if using DriveWire4.
 
@@ -152,25 +148,23 @@ The Windows requirements are:
 
 # VCC Installation
 
-VCC is distributed in a self-installing executable package. Just "double click" the "VCC setup.exe" and follow the prompts. Windows will install all components and provide a Desktop icon for starting VCC.  If you want to install VCC in a different location than the default, choose the "Custom" option when installing, otherwise, VCC will normally install to "C:\\Program Files (x86)\\VCC" on your hard drive.
+VCC is distributed in a self-installing executable package. Just run VCC setup and follow the prompts. Windows will install all components and provide a Desktop icon for starting VCC.  If you want to install VCC in a different location than the default, choose the "Custom" option when installing, otherwise, VCC will normally install to "C:\\Program Files (x86)\\VCC" on your hard drive.
 
 Alternately, you can download the VCC 2.x.x.x zip file and install VCC as you please. This can be unzipped to your desired folder. All .dll's and supplied .rom files should be kept in the same folder as Vcc.exe. Newer versions of Windows may require you to mark the files as "safe."
 
 VCC allows several setup configurations with RGB or Composite monitor emulation, 6809 or 6309 CPU, from 128k to 8 megabytes of memory, and many others. In these next sections we will try to step through each option and explain its function.
 
-NOTE: In previous versions of VCC running under Windows 7 and up, the user was forced to run VCC in "Administrator Mode" to allow VCC to maintain it's configuration file due to permissions changes in the newer versions of Windows. Hopefully we now have that problem solved and VCC will no longer need to be given administrator rights to work properly. Please let us know on the "Issues" page of our GitHub distribution site is there are any problems with this.
-
-In fixing the permissions problem, VCC now stores it's settings file under "%AppData%\\VCC\\vcc.ini", which allows VCC to update and keep settings without special permissions.  We now have the ability to Load/Save "Custom" \*.ini files, so those with multiple VCC installations can load different configurations.
+VCC normally keeps its settings it the "%AppData%\\VCC\\vcc.ini" file which allows VCC to update and keep settings without special permissions.  You can also save and load settings with different files so multiple configurations can be kept.
 
 ## The VCC Installer
 
-The VCC team uses the "Inno Setup Compiler" & the "Inno Script Studio" to compile it's installation system. The Inno system is an open source project and is used by literally thousands of software distributors including many commercial software houses. Care has been taken to make the VCC installation as easy as possible.
+The VCC team uses Inno to create the installer. Inno is an open source project that is used by thousands of software distributors, including many commercial software houses. Care has been taken to make the VCC installation as easy as possible.
 
-When first run, the VCC installer, like any other installer, requests the usual license agreement. After the license agreement, a text file is displayed, explaining a few of the distribution items contained in the package and how to use them. It is best, if you have not read this article, to do so now. You can click "Cancel" at any time to cancel the VCC installation.
+When first run, the VCC installer requests the usual license agreement. After the license agreement, a text file is displayed, explaining a few of the distribution items contained in the package and how to use them. It is best, if you have not read this article, to do so now. You can click "Cancel" at any time to cancel the VCC installation.
 
-Next you are given the chance to select your installation directory path. The default path is "C:\\Program Files (x86)\\VCC 2.x.x.x". To install to a different directory, click the "Browse" button to the right and select your directory. You will need at least 2.5 meg available for installation. Click "Next" and VCC is set to install in the directory displayed.
+Next, you are given the chance to select your installation directory path. The default path is "C:\\Program Files (x86)\\VCC 2.x.x.x". To install in a different directory, click the "Browse" button to the right and select your directory.
 
-The next dialog let's you choose the components to be installed.  Checking/Unchecking the boxes determines which components the installer will use. These choices are:
+The next dialog let's you choose the components to be installed.  Checking or unchecking the boxes determines which components the installer will use. These choices are:
 
 - VCC 2.x.x.x Coco 3 Emulator
   - Support Files for the VCC 2.x.x.x Coco 3 6809-6309 Emulator
@@ -181,31 +175,30 @@ The next dialog let's you choose the components to be installed.  Checking/Unche
   - WImg Tool for OS9 Disk Images
   - WImg Tool for MSDOS Disk Images
 
-Basically, you want to install all files, as all the first category are needed, and the manual includes any updates to the current version being installed. This manual will be installed to "Documents\\Coco Manuals". Clicking "Next" continues the installation.
+Basically, you want to install all files, as all in the first category are needed, and the manual includes  updates to the current version being installed. This manual will be installed to "Documents\\Coco Manuals". Clicking "Next" continues the installation.
 
-The next dialog allows you to select the name of your "Start Menu" group in which the VCC shortcut will reside. This also determines the name given to your VCC shortcut. Unless you have more than one installation of VCC, we suggest this be left "as is". Click "Next" to continue.
+The next dialog allows you to select the name of the "Start Menu" group in which the VCC shortcut will reside. This also determines the name given to your VCC shortcut. Unless you have more than one installation of VCC, we suggest this be left as is. Click "Next" to continue.
 
-This dialog lets you select if you want a "Desktop Shortcut" or not.  The shortcut will be named using the above selected name. Click "Next"
-to continue.
+This dialog lets you select if you want a "Desktop Shortcut" or not. The shortcut will be named using the above selected name. Click "Next" to continue.
 
-This final dialog is your last chance to cancel, or change your VCC setup. A review of your previous choices are shown to make sure this is what you want.
+This final dialog is your last chance to cancel, or change your VCC setup. A review of your previous choices is shown to make sure this is what you want.
 
-Clicking "Back" will of course take you back to previous dialogs, allowing you to make changes to your setup. Once you click "Install", the installer will install the VCC files in the manner you have chosen.
+Clicking "Back" will take you to previous dialogs, allowing you to make changes to your setup. Once you click "Install", the installer will install the VCC files in the manner you have chosen.
 
-In the installation, if another VCC folder of the same name is present, the installer will overwrite any previously installed files with the new installation and your old version of VCC will be updated.  Any old "Configurations" from the previous version will be maintained.
+In the installation, if another VCC folder of the same name is present, the installer will overwrite any previously installed files with the new installation, and your old version of VCC will be updated.  Any old configurations from the previous version will be maintained.
 
-Before the installation proceeds, you may or may not be greeted by a standard Windows permission dialog asking if you to allow this installation to proceed. Just click "Allow" or "OK" (based on your Windows version) and installation will continue.
+Before the installation proceeds, you may or may not be greeted by a standard Windows permission dialog asking if you want to allow this installation to proceed. Just click "Allow" or "OK" and installation will continue.
 
 The VCC Color Computer 3 installation is complete.
 
 ## Package Contents
 
-The VCC installation package & VCC Zip Package contain these files:
+The VCC installation package and VCC Zip package contain these files:
 
 - VCC 2.x.x.x Coco 3 Emulator (Installed to the VCC program folder)
 - Vcc.exe (The VCC emulator itself)
-- wimgtool-os9.exe (OS9 Disk Utility) wimgtool-rsdos.exe (RSDOS Disk
-    Utility
+- wimgtool-os9.exe (OS9 Disk Utility)
+- wimgtool-rsdos.exe (RSDOS Disk Utility)
 - acia.dll (Tandy RS232 pak emulation)
 - becker.dll (Becker Port Cartridge for DriveWire4)
 - fd502.dll (Tandy FD-502 Disk Controller)
@@ -217,26 +210,25 @@ The VCC installation package & VCC Zip Package contain these files:
 - GMC.dll (Game Master Cart by John Linville)
 - coco3.rom (the Coco 3 BASIC ROM, auto loaded)
 - disk11.rom (the Disk BASIC Rom, used by the FD502.dll, auto loaded)
-- hdbdw3bc3 w-offset 5A000.rom (Variant of the HDBDOS ROM, see ROM descriptions)
-- hdbdw3bc3.rom (Variant of the HDBDOS ROM, see ROM descriptions)
-- hdbdw3bck w-offset 5A000.rom (Variant of the HDBDOS ROM, see ROM descriptions)
-- hdbdw3bck.rom (Variant of the HDBDOS ROM, see ROM descriptions)
-- hdblba.rom (Variant of the HDBDOS ROM for SuperIDE, see ROM descriptions)
+- hdbdw3bc3 w-offset 5A000.rom (variant of the HDBDOS ROM, see ROM descriptions)
+- hdbdw3bc3.rom (variant of the HDBDOS ROM, see ROM descriptions)
+- hdbdw3bck w-offset 5A000.rom (variant of the HDBDOS ROM, see ROM descriptions)
+- hdbdw3bck.rom (variant of the HDBDOS ROM, see ROM descriptions)
+- hdblba.rom (variant of the HDBDOS ROM for SuperIDE, see ROM descriptions)
 - orch90.rom (Orchestra90 ROM used by Orc90.dll, auto loaded)
 - rgbdos.rom (RGBDOS ROM for VCC's harddisk.dll)
 - rs232.rom (Rom for Tandy RS232 program pak)
-- cyd_gmc.rom (Optional demo rom for the GMC cart)
+- cyd_gmc.rom (optional demo rom for the GMC cart)
 - license.txt (License Agreement)
 - ReadMe.txt (ReadMe file displayed in installation)
-- VCC-UserGuide (This document)
-- Release-Notes.txt (Brief listing of changes with each VCC version)
+- VCC-UserGuide (this document)
+- Release-Notes.txt (a brief listing of changes with each VCC version)
 
 <div style="page-break-after: always;"></div>
 
 # VCC's Menus
 
-Through it's additional modules ("Cartridge" menu & DLL files) and configuration settings ("Configuration" menu), VCC can be set up to mimic a variety of custom Color Computer 3 setups. Vcc supports a limited number of command line parameters but none are needed to fully
-configure Vcc.
+Through it's additional modules (Cartridge and DLL files) and configuration settings, VCC can be set up to mimic a variety of custom Color Computer 3 setups. Vcc supports a limited number of command-line parameters but none are needed to fully configure Vcc.
 
 The VCC MenuBar resides across the top of the VCC window. Here you'll find menus and choices for configuring the various functions of the VCC emulator. All of VCC's options start here. Any changes you make are remembered and recalled each time you run VCC.
 
@@ -246,26 +238,26 @@ Following is a discussion of the menus and choices for configuring VCC.
 
 <p align=center><img src="images/ugima2.jpeg" alt="UG Image 2"></img></p>
 
-- **Run** - Turns on the VCC Color Computer 3's emulation.  Not necessary if you have "Auto Start Emulation" check in "Misc Config."
+- **Run** - Turns on the VCC Color Computer 3's emulation.  It is not necessary if you have "Auto Start Emulation" check in "Misc Config."
 - **Save Config** - Saves you current configuration to the "VCC.ini" file or you can save a custom ini file of your own to recall at any time.
 - **Load Config** - You can load any custom configuration file you may have saved. As the default, "VCC.ini" is loaded automatically on startup.
-- **[F9] Hard Reset** - Toggles the Coco off and then on, which hard resets the emulation. Anything in memory will be lost.  If the F9 key is used it must be pressed twice, once for off, and again for on.
-- **[F5] Soft Reset** - The same as hitting the reset button on your Coco 3.
+- **[F9] Hard Reset** - Toggles the Coco off and then on, which hard resets the emulation. Anything in memory will be lost.  If the F9 key is used it must be pressed twice: once for off, and again for on.
+- **[F5] Soft Reset** - This is the same as hitting the reset button on your Coco 3.
 - **[F7] Pause** - Pauses the emulation.  (Toggles)
-- **Exit** - This ends the VCC emulation and returns you to Windows. Any unsaved data and or programs will be lost as the program ends with no prompts and control returns to the Windows OS.
+- **Exit** - This ends the VCC emulation and returns you to Windows. Any unsaved data or programs will be lost as the program ends with no prompts and control returns to the Windows OS.
 
 ## VCC's Edit Menu
 
 <p align=center><img src="images/ugima3.jpeg" alt="UG Image 3"></img></p>
 
-The **Edit Menu** enables text editing options for VCC.  It contains probably the most requested feature for VCC - COPY & PASTE.
+The **Edit Menu** enables text editing options for VCC. It contains probably the most requested feature for VCC: copy and paste
 
-- **Copy Text** - Clicking this item immediately copies *ALL* text on the VCC screen into your PC's clipboard for pasting into your PC text documents. (RSDOS & OS-9/NitrOS9)
-- **Paste Text** - Click this item will paste text from your PC's clipboard onto your VCC's screen as if you typed it in. Good for command line entries and works well in most text editors. This function does not work well pasting BASIC listings, see below.  (RSDOS & OS-9/NitrOS9)
+- **Copy Text** - Clicking this item immediately copies *ALL* text on the VCC screen into your PC's clipboard for pasting into your PC text documents. (RSDOS and OS-9/NitrOS9)
+- **Paste Text** - Click this item will paste text from your PC's clipboard onto your VCC's screen as if you typed it in. Good for command line entries and works well in most text editors. This function does not work well for pasting BASIC listings; see below.  (RSDOS and OS-9/NitrOS9)
 - **Paste BASIC Code (Merge)** - Clicking this will paste a BASIC listing from your PC's clipboard onto VCC's screen just as if you typed it, merging your file with any file that may already be in memory. It works very similar to DECB's "MERGE" command. (RSDOS only)
-- **Paste BASIC Code (with NEW)** - Clicking this item will first issue a **NEW** command, wiping any program in memory, the pasting the contents of your PC's clipboard. (RSDOS only)
+- **Paste BASIC Code (with NEW)** - Clicking this item will first issue a **NEW** command to wipe any program in memory and then pasting the contents of your PC's clipboard. (RSDOS only)
 
-<span style="color:red">NOTE: Copy and Paste **ONLY** work on the Coco 3's hardware text screens (both RSDOS and OS-9/NitrOS9). You **CANNOT** copy or paste from/to a Coco 3 graphics screen.</span>
+<span style="color:red">NOTE: Copy and paste **ONLY** work on the Coco 3's hardware text screens (both RSDOS and OS-9/NitrOS9). You **cannot** copy or paste from or to a Coco 3 graphics screen.</span>
 
 <div style="page-break-after: always;"></div>
 
@@ -273,9 +265,9 @@ The **Edit Menu** enables text editing options for VCC.  It contains probably th
 
 <p align=center><img src="images/ugima46.png" alt="UG Image 46"></img></p>
 
-After installation when you start VCC, you will be greeted with the familiar "green screen" and Tandy/Microsoft/ Microware Extended BASIC logo. You have basically started a Tandy Color Computer 3 (Coco3) just as it came out the box with 128k and *nothing* attached. From here you have *many* choices and they all start with the "Configuration" & "Cartridge" menus at the top of the VCC Window.
+After installation, when you start VCC, you will be greeted with the familiar "green screen" and Tandy/Microsoft/ Microware Extended BASIC logo. You have basically started a Tandy Color Computer 3 (Coco3) just as it came out of the box with 128k and *nothing* attached. From here you have *many* choices and they all start with the "Configuration" and "Cartridge" menus at the top of the VCC window.
 
-First, you want to configure you Coco3 to the basic machine you desire, whether you run RSDOS or OS-9 or both, it really doesn't matter. Maybe you want to emulate your actual Coco3 setup, or maybe you want to setup that *Dream* System you never had. This starts with the "Configuration" menu:
+First, you want to configure the Coco3 to the basic machine you desire; whether you run RSDOS, OS-9, or both, it really doesn't matter. Maybe you want to emulate your actual Coco3 setup, or maybe you want to setup that *Dream* System you never had. This starts with the "Configuration" menu:
 
 ### Flip Artifact Colors
 
@@ -291,13 +283,11 @@ This will swap the joystick settings from left to right.
 
 <p align=center><img src=images/ugima4.png alt="UG Image 4"></img></p>
 
-This can usually be left "as is" as it automatically recognizes your Windows computer defaults and should not need to be changed.  However there are those users who may have more than one audio output or card and may want to change these setting to suit their needs. For instance, a musician & recording engineer might have several sound options on the computer which makes this tab useful to then.
+This can usually be left as is. It automatically recognizes your Windows computer defaults and should not need to be changed.  However there are those users who may have more than one audio output or card and may want to change these setting to suit their needs. For instance, a musician & recording engineer might have several sound options on the computer.
 
-- **Output Device** - A drop down menu which shows your PC system's choices in sound output devices. Most will use the "Primary Sound Drive" used by most Windows programs.
+- **Output Device** - A drop down menu that shows your PC system's choices for sound output devices. Most will use the "Primary Sound Drive" used by most Windows programs.
 - **Mute** - Disables audio output.
-- **VU Meters** - (horizontal bars) These meters are a visual representation of the sound volume in VCC
-
-Note: Currently Windows 10 and 11 is not able to chage the audio output device. This is due to the way these handle audio devices. This is expected to be fixed in future versions.
+- **VU Meters** - (horizontal bars) These meters are a visual representation of the sound volume in VCC.
 
 <div style="page-break-after: always;"></div>
 
@@ -305,9 +295,9 @@ Note: Currently Windows 10 and 11 is not able to chage the audio output device. 
 
 <p align=center><img src=images/ugima5.png alt="UG Image 5"></img></p>
 
-This allows you to select various Coco 3 system defaults such as memory, CPU type, and Overclocking.
+This allows you to select various Coco 3 system defaults, such as memory, CPU type, and overclocking.
 
-- **Over-Clocking** - The slider will set the speed in which the CPU operates. Minimum is .87mhz/1.778mhz", maximum is 202.938mhz. This can also be accessed via the F3 & F4 keys.
+- **Over-Clocking** - The slider will set the speed at which the CPU operates. Minimum is .87mhz/1.778mhz", maximum is 202.938mhz. This can also be accessed via the F3 and F4 keys.
 - **Memory Size** - Set the maximum amount of memory your Coco3 will be allowed to use.
   - **128k** - Emulates a stock Coco3 straight out of the box
   - **512k** - Emulates the 512k upgrade available through Tandy and many 3rd party vendors
@@ -316,7 +306,7 @@ This allows you to select various Coco 3 system defaults such as memory, CPU typ
 - **CPU**
   - **Motorola MC6809 CPU** - Emulates the stock CPU installed in the Coco3.
   - **Hitachi HD6309 CPU** - Emulates the aftermarket Hitachi 6309 instruction/speed enhanced CPU.
-- **Enable Break** - Checking this box enables lwasm BREAK instruction ($113E).  If unchecked this instruction acts as a two byte NOP.
+- **Enable Break** - Checking this box enables the lwasm BREAK instruction ($113E).  If checked this instruction causes the emulator to halt.
 
 <span style="color:red">WARNING: If the CPU type or memory size is changed the Coco3 will reset and all memory contents will be erased.</span>
 
@@ -335,7 +325,7 @@ Allows you to set your VCC windowed PC display to match your choice of standard 
 - **Scan Lines** - Allows VCC to "blank" the odd scans to the screen (as a real Coco would).
 - **Force Aspect** - Forces VCC to keep the screen in the proper proportions when resized. The "Full Screen" mode will NOT retain it's aspect and will stretch.
 - **Remember Screen Size** Allows you to resize the VCC window and exit, the VCC will remember your previous screen size and return to it the next time you run VCC.
-- **[F8] Throttle Speed** - Turns off all speed restraints and allows VCC to run at the speed of the host PC, including the keyboard rollover which may cause pressed keys to repeat at an unusable rate.
+- **[F8] Throttle Speed** - Turns off all speed restraints and allows VCC to run at the speed of the host PC, including the keyboard rollover, which may cause pressed keys to repeat at an unusable rate.
 
 <div style="page-break-after: always;"></div>
 
@@ -343,11 +333,11 @@ Allows you to set your VCC windowed PC display to match your choice of standard 
 
 <p align=center><img src="images/ugima7.png" alt="UG Image 7"></img></p>
 
-Allows you to remap your PC keyboard to different keymaps to emulate the layout of a real Coco 3 keyboard, or use it similar to an AT or PS/2 keyboard interface.  Keyboard Mapping is selected by choosing one of the radio buttons.
+Allows you to remap your PC keyboard to different keymaps to emulate the layout of a real Coco 3 keyboard, or use it similar to an AT or PS/2 keyboard interface.  Keyboard mapping is selected by choosing one of the radio buttons.
 *(See the "VCC Keyboard Map" section for actual keymaps)*
 
 - **Coco (DECB)** - The PC keyboard is remapped to emulate the layout of an actual Coco 3 (as much as possible)
-- **Natural (OS-9)** - The PC keyboard is mapped "as is" with the exception of a few special keys
+- **Natural (OS-9)** - The PC keyboard is mapped "as is" with the exception of a few special keys.
 - **Compact (OS-9)** - Same as above but mapped with consideration of laptop keyboards with compact key sets
 - **Custom** - Allows loading of custom keymaps (see "KeyMap Editor") To edit the custom map one of the following buttons can be clicked:
 - **Choose File** - Load a Custom KeyMap file
@@ -359,11 +349,11 @@ Allows you to remap your PC keyboard to different keymaps to emulate the layout 
 
 <p align=center><img src="images/ugima8.png" alt="UG Image 8"></img></p>
 
-**Joysticks** contains controls for using the mouse or keyboard as Coco joysticks. There are two panels for settings, one for the Left Joystick and one for the Right Joystick.
+**Joysticks** contains controls for using the mouse or keyboard as Coco joysticks. There are two panels for settings, one for the left joystick and one for the right joystick.
 
 - **Audio** - Disabled. The intent is this will be used to emulate 6 bit audio sampling through the Joystick port similar to some Coco software sampling packages.
 - **Joystick** - Allows selection of any joystick connected to the PC.
-- **Mouse** - Selects the PC mouse as your joystick
+- **Mouse** - Selects the PC mouse as a joystick
 - **Keyboard** - Defines keys on the PC keyboard to be used as a 2 button joystick. WARNING this will disable the normal use of these keys.
   - **Left** - Select key to define Left joystick movement (default \<Left Arrow\>)
   - **Right** - Select key to define Right joystick movement (default \<Right Arrow\>)
@@ -403,7 +393,7 @@ Cartridge emulation settings
   - **cas** - A specially encoded, digital representation of the program data. This format is much more compact than wav and loads much faster.>
 - **Record** - Sets the tape emulation to record. The tape will stay on "pause" until you issue a "CSAVE" or "CSAVEM" command from basic.
 - **Play** - Sets the tape player to "play" and as above, stays on pause until a "CLOAD" or "CLOADM" command is issued fro BASIC.
-- **Stop** - This will stop the recorder just as on a real tape deck.  It will not respond to any BASIC commands while stopped. The current "cas" or "wav" file remains in the buffer.
+- **Stop** - This will stop the recorder, just as on a real tape deck.  It will not respond to any BASIC commands while stopped. The current "cas" or "wav" file remains in the buffer.
 - **Eject** - This button closes then "unloads" the tape image from VCC. You will no longer have access to this image until it's loaded again.
 - **Rewind** - This will rewind the "tape" image to the beginning of the tape.
 - **Mode --** Displays the current mode of the tape recorder (Play, Stop, Record Etc)
@@ -417,12 +407,12 @@ Cartridge emulation settings
 
 <p align=center><img src="images/ugima11.png" alt="UG Image 11"></img></p>
 
-The BitBanger port is included as a means for VCC to print Coco text files to PC text file. All transfers are in raw ASCII text.
+The BitBanger port is included as a means for VCC to print a Coco text file to a PC text file. All transfers are in raw ASCII text.
 
 - **Open** - This button "opens" a selected capture file. Any data sent to the serial port will be sent to this file in raw ASCII format.
 - **Close** - This closes the serial capture file.
-- **Add LF to CR** - Checking this item will cause VCC to add a Line Feed character to every Carriage Return VCC encounters while sending data to the capture file. PC text files use CR/LF as a standard where the Coco uses CR alone.
-- **Print Monitor Window** - Opens an extra window panel on your Windows desktop that will display any data sent to the bitbanger port
+- **Add LF to CR** - Checking this item will cause VCC to add a line feed character to every carriage return VCC encounters while sending data to the capture file. PC text files use CR/LF as a standard where the Coco uses CR alone.
+- **Print Monitor Window** - Opens an extra window panel on your Windows desktop that will display any data sent to the bitbanger port.
 
 <div style="page-break-after: always;"></div>
 
@@ -430,13 +420,13 @@ The BitBanger port is included as a means for VCC to print Coco text files to PC
 
 <p align=center><img src="images/ugima12.jpeg" alt="UG Image 12"></img></p>
 
-The "Cartridge" selection is an emulation of the Coco's cartridge slot in that here, you will insert cartridge .ROM or .DLL files that emulate various Coco controller carts, such as, the Multipak Interface, Orchestra 90, the FD-502 disk controller, several HD controllers, the Becker Port cart, and RS232 program paks.
+The "Cartridge" selection is an emulation of the Coco's cartridge slot. Here you insert cartridge .ROM or .DLL files that emulate various Coco controller carts, such as, the Multipak Interface, Orchestra 90, the FD-502 disk controller, several HD controllers, the Becker Port cart, and RS232 program paks.
 
-Most Coco cartridges contained read only memory (ROM) for a Coco program that would run as soon as the cartridge was started. This is typical for game cartridges. These are inserted into the Vcc cartidge menu as .ROM image files.
+Most Coco cartridges contained read only memory (ROM) for a Coco program that would run as soon as the cartridge was started. This is typical for game cartridges. These are inserted into the Vcc cartridge menu as .ROM image files.
 
-Other cartridges, such as the Multipak interface, Disk controllers, Orchestra 90, and others, also contained the add on hardware needed to interface external devices.  These are inserted into the Vcc cartridge menu as DLL files. The DLL file contains Windows software that emulates the peripheral hardware. If the DLL requires a .ROM file it will try to automatically install it.
+Other cartridges, such as the Multipak interface, Disk controllers, Orchestra 90, and others, also contained extra hardware needed to interface external devices. These are inserted into the Vcc cartridge menu as DLL files. The DLL file contains Windows software that emulates the extra hardware. If the DLL requires a .rom file it will try to automatically install it.
 
-The Cartridge Menu is dynamic, as DLL cartridges are added the menu expands to include items for configuring the cartridge added.
+The Cartridge Menu is dynamic, as DLL cartridges are added the menu expands to include items for configuring them.
 
 The DLL files included with Vcc that add to the Cartridge menu are as follows:
 
@@ -448,12 +438,12 @@ The DLL files included with Vcc that add to the Cartridge menu are as follows:
 
 The Tandy Multipak Interface. Allows insertion of up to 4 additional ROMS or DLL files. Inserting the mpi.dll module into the emulator cartridge slot add the following entries to the Cartridge menu:
 
-- **Slot 4** - Browse Cart images to loaded into Slot 4
-- **Slot 3** - Browse Cart images to loaded into Slot 3
-- **Slot 2** - Browse Cart images to loaded into Slot 2
-- **Slot 1** - Browse Cart images to loaded into Slot 1
-- **MPI Config** - Displays which Carts are inserted and configures the MPI settings
-  - **Slot Select** - Selects the Slot to become the *active* Slot.  The active slot controls which module will load the rom needed for the module to function using Coco Basic. This action may reset the Coco 3 based cartridge settings in the Misc tab. There is no advantage to selecting a module that does not require a rom.
+- **Slot 4** - Browse Cart images to load into Slot 4
+- **Slot 3** - Browse Cart images to load into Slot 3
+- **Slot 2** - Browse Cart images to load into Slot 2
+- **Slot 1** - Browse Cart images to load into Slot 1
+- **MPI Config** - Displays which carts are inserted and configures the MPI settings
+  - **Slot Select** - Selects the Slot to become the *active* Slot.  The active slot controls which module will load the rom needed for the module to function using Coco Basic. This action may reset the Coco 3 based cartridge settings in the Misc tab. There is no advantage to selecting a module that does not contain or install rom.
   - **Persistent Pak Images** - Allows VCC to *remember* which carts you have selected and reloads them each time you run VCC. This works unless you remove and reinsert the MPI.
 
 <div style="page-break-after: always;"></div>
@@ -462,7 +452,7 @@ The Tandy Multipak Interface. Allows insertion of up to 4 additional ROMS or DLL
 
 <p align=center><img src="images/ugima15.jpeg" alt="UG Image 15"></img></p>
 
-Tandy FD-502 Disk controller. Inserting this adds entries to the cartrige that allow you to Insert virtual disk images (.DSK) into drive slots and to configute the controller.
+Tandy FD-502 Disk controller. Inserting this adds entries to the menu that allow you to insert virtual disk images (.DSK) into drive slots and configure the controller.
 
 - **FD-502 Drive 0** - Browse virtual disk images (.dsk) into Slot 0
 - **FD-502 Drive 1** - Browse virtual disk images (.dsk) into Slot 1
@@ -472,7 +462,7 @@ Tandy FD-502 Disk controller. Inserting this adds entries to the cartrige that a
 
 <p align=center><img src="images/ugima16.jpeg" alt="UG Image 19"></img></p>
 
-This menu comes up when a non-existing filename is entered when inserting a disk into a slot. Here you can specify an image type and track count for a new disk image and VCC will create the file for you
+This menu comes up when a non-existing filename is entered when inserting a disk into a slot. Here you can specify an image type and track count for a new disk image and VCC will create the file.
 
   - **DMK** - DMK virtual disk image type
   - **JVC** - JVC virtual disk imagetype (preferred)
@@ -482,7 +472,7 @@ This menu comes up when a non-existing filename is entered when inserting a disk
   - **80** - Creates an 80 track virtual disk image
   - **Double Sided** - Checking this creates a double sided disk
 
-Push "Yes" to confirm our choices or "No" to cancel.  Vcc does not format the new disk for you - the disk must still be formatted using DECB (dskini) or OS9/NitrOS9 (format) commands.
+Push "Yes" to confirm our choices or "No" to cancel.  Vcc does not format the new disk; the disk must still be formatted using DECB (dskini) or OS9/NitrOS9 (format) commands.
 
 - **FD-502 Config** - Configure the FD-502 controller
   - **DOS Image -** Selects what DOS rom is to be used
@@ -516,7 +506,7 @@ If a non-existing file is typed into a VHD "Insert" selection Vcc will bring up 
 
 - **Create New File** - Creates the VHD of the specified size.
 - **Cancel** - Cancels the operation
-- **Initial Disk Size** - Input the size (in Kilobytes) that you want for your VHD. The default size is 132,480k, which is the standard size for an HDBDOS HD with 256 RSDOS disks and a (aproximately) 92meg OS-9 HD, with HDBDOS set at an offset of \$5A000. This size can be changed to any size you want, but remember to set your OS-9 HD driver to accomidate your VHD size.
+- **Initial Disk Size** - Input the size (in Kilobytes) that you want for your VHD. The default size is 132,480k, which is the standard size for an HDBDOS HD with 256 RSDOS disks and a (aproximately) 92meg OS-9 HD, with HDBDOS set at an offset of \$5A000. This size can be changed to any size you want, but remember to set your OS-9 HD driver to accommodate your VHD size.
 
 When VHD files are created by Vcc they still need to be formatted using the appropriate utility in DECB or OS9/NitrOS9.
 
@@ -537,7 +527,7 @@ Glenside IDE / SuperIDE emulation for using CF card images
 
 ### GMC.dll
 
-The GMC DLL Emulates John Linville's "Game Master Cart" (GMC) for custom game cart design with "Syd" type sound & music. **This Cart is still experimental, so please report any problems.**
+The GMC dll emulates John Linville's "Game Master Cart" (GMC) for custom game cart design with "Syd" type sound & music. **This cart is still experimental, so please report any problems.**
 
 - **Select GMC ROM** - Select and insert the GMC compatible game/sound ROM.
 
@@ -551,10 +541,7 @@ Becker Port emulation for DriveWire4 communication
 
 <p align=center><img src="images/ugima23.jpeg" alt="UG Image 23"></img></p>
 
-**DriveWire Server** Becker Port configuration for DW4 Server address and port are specified here.  Defaults are 127.0.0.1 (localhost) and 65504.  The port number must match that used by the Drivewire server to communicate with the Becker Port. This a different port than that used by other external applications to communicate with the
-This DLL provide Becker Port emulation for DriveWire4 and TCP communication
-
-- **DriveWire Server** Select DriveWire server address and port.
+**DriveWire Server** Selects Drivewire server address and port.  Defaults are 127.0.0.1 (localhost) and 65504. The port number must match that used by the Drivewire server to communicate with the Becker Port.  Note that this is a different port than that used by other external applications to communicate with the Drivewire server.
 
 <div style="page-break-after: always;"></div>
 
@@ -586,7 +573,7 @@ This DLL attempts to emulate the sc6551 Asyncronous Communication Interface Adap
 
 The VCC Debugger is one of the latest additions to VCC, and is probably one of the 2nd or 3rd most requested features. With the Debugger, you can view the inner workings of the Color Computer 3 as you run software. This is great for debugging your projects or just viewing how it all works.
 
-**Note:** Interrogating the machine's internals and displaying the results in real time *may* impact the frame rate of the emulator. On reasonably fast machines this will not be an issue. However, if you are playing a graphic intensive game and want to maintain 60 FPS, keep the debugger windows closed until you need them. When the windows are closed, the emulator's framerate are not impacted.
+**Note:** Interrogating the machine's internals and displaying the results in real time *may* impact the frame rate of the emulator. On reasonably fast machines this will not be an issue. However, if you are playing a graphically intensive game and want to maintain 60 FPS, keep the debugger windows closed until you need them. When the windows are closed, the emulator's framerate is not impacted.
 
 <div style="page-break-after: always;"></div>
 
@@ -594,7 +581,7 @@ The VCC Debugger is one of the latest additions to VCC, and is probably one of t
 
 <p align=center><img src="images/ugima28.png" alt="UG Image 28"></img></p>
 
-Selecting the memory display give a hex memory dump. If the "Real Memory" box is checked a starting block number can be entered. Otherwise the 64KB processor space is shown. Entering an address in the find box will move the display to the 0-$FFFF address or block offset.  Values in the memory display are updated in real time.  Memory can be edited by double clicking on any byte in the display to enter edit mode.  The byte will turn red and can be changed by entering hex digits.  Pressing the Enter key commits the change and advances to the next byte for editing.
+Selecting the memory display gives a hex memory dump. If the "Real Memory" box is checked a starting block number can be entered. Otherwise the 64KB processor space is shown. Entering an address in the find box will move the display to the 0-$FFFF address or block offset.  Values in the memory display are updated in real time.  Memory can be edited by double clicking on any byte in the display to enter edit mode.  The byte will turn red and can be changed by entering hex digits.  Pressing the Enter key commits the change and advances to the next byte for editing.
 
 ### Processor State
 
@@ -608,7 +595,7 @@ This displays the current state of the processor. Register values are displayed 
 
 <p align=center><img src="images/ugima55.png" alt="UG Image 55"></img></p>
 
-This window disassembles a selected range addresses and allows the setting of breakpoints. It also tracks and displays a disassembly of code that was executing when the CPU is paused.  This provides machine level debugging for a loaded program. If you enter an address and press the "Apply" button the window will show you disassembled code for that address. Addresses must be entered in hexadecimal. The disassembled code can be used to set breakpoints. In addition, if the processor is paused (halted) while the Disassembly Window is open it will disassemble code starting at the current CPU address. A disassembler tutorial can be found at https://github.com/VCCE/VCC/wiki.
+This window disassembles a selected range of addresses and allows the setting of breakpoints. It also tracks and displays a disassembly of code that was executing when the CPU was paused.  This provides machine level debugging for a loaded program. If you enter an address and press the "Apply" button the window will show you the disassembled code for that address. Addresses must be entered in hexadecimal. The disassembled code can be used to set breakpoints. In addition, if the processor is paused (halted) while the Disassembly Window is open it will automatically disassemble code starting at the paused CPU address. A disassembler tutorial can be found at https://github.com/VCCE/VCC/wiki.
 
 <div style="page-break-after: always;"></div>
 
@@ -640,9 +627,9 @@ When the listing is loaded, it scans the file looking for the 4-byte address (60
 
 When the CPU halts, the breakpoint window will scan the source listing and locate the source line with the matching address. This allows you to see the source exactly as it appears in the listing including any comments.
 
-**Note 1:** The source listing is used as the only means of source debugging. No disassembly of machine code is performed. This means if the program uses self-modifying code or data as instructions, the source listing window may not reflect exactly what the machine is executing. The memory window will contain the exact bytes seen by the processor, but the source listing may not. However, the breakpoint window will try its best to stay relevant to the area of the code being executed.
+**Note 1:** The source listing is used as the only means of source debugging. No disassembly of machine code is performed. This means that if the program uses self-modifying code or data as instructions, the source listing window may not reflect exactly what the machine is executing. The memory window will contain the exact bytes seen by the processor, but the source listing may not. However, the breakpoint window will try its best to stay relevant to the area of the code being executed.
 
-**Note 2** The Source Debugger only works for programs currently loaded in memory accessible to the processor.  Programs not mapped by the MMU can not be debugged with this tool.
+**Note 2** The Source Debugger only works for programs currently loaded in memory accessible to the processor.  Programs not mapped by the MMU can not easily be debugged with this tool.
 
 <div style="page-break-after: always;"></div>
 
@@ -650,7 +637,7 @@ When the CPU halts, the breakpoint window will scan the source listing and locat
 
 <p align=center><img src="images/ugima31.png" alt="UG Image 31"></img></p>
 
-Selecting the MMU Monitor option will allow you to see the current state of the Memory Management Unit (MMU). This device handles the mapping of the machine's real memory (128KB or 512KB in most CoCo3s) to the CPU's 64KB memory space. The MMU will map real memory into CPU memory in 8KB pages (8192 bytes).  The page numbers are placed in the MMU's 8 registers to make a mapping. The CoCo3's MMU has two sets of 8 registers, so that two maps can always be ready to be used. The mapping is used is determined by the MMU Task Bit (0 = MAP 0, 1 = MAP 1). The monitor will display which map is in effect by drawing lines from the MAP column to the CPU Memory ranges.
+Selecting the MMU Monitor option will allow you to see the current state of the Memory Management Unit (MMU). This device handles the mapping of the machine's real memory (128KB or 512KB in most CoCo3s) to the CPU's 64KB memory space. The MMU will map real memory into CPU memory in 8KB pages (8192 bytes).  The page numbers are placed in the MMU's 8 registers to make a mapping. The CoCo3's MMU has two sets of 8 registers, so that two maps can always be ready to be used. The mapping used is determined by the MMU Task Bit (0 = MAP 0, 1 = MAP 1). The monitor will display which map is in effect by drawing lines from the MAP column to the CPU memory ranges.
 
 ### Execution Trace
 
@@ -662,7 +649,7 @@ This window allows you to record a detailed trace of instructions as they are ex
 
  This menu selection has two choices:
 
-- **About VCC** - Displays the VCC "About Box" which contains the "Function Key" list and Copyright information.
+- **About VCC** - Displays the VCC "About Box" which contains the "Function Key" list and copyright information.
 - **User Guide** - Launches the windows system browser with a link to this document on-line.
 
 <div style="page-break-after: always;"></div>
@@ -682,25 +669,25 @@ This window allows you to record a detailed trace of instructions as they are ex
 
 ## Keyboard Configuration and Key Mapping
 
-The default VCC keyboard layout tries to resemble the physical layout of the Color Computer 3 keyboard. This works well with Disk Extended Color Basic (DECB) but not so well with the more powerful OS-9 and NitrOS-9 operating systems. Also some PCs do not have number pads or have uncommon layouts. For these reasons VCC provides three built-in keyboard layouts (CoCo, Natural, Compact) and a user modifyable Custom layout.
+The default VCC keyboard layout tries to resemble the physical layout of the Color Computer 3 keyboard. This works well with Disk Extended Color Basic (DECB) but not so well with the more powerful OS-9 and NitrOS-9 operating systems. Also some PCs do not have number pads or have uncommon layouts. For these reasons VCC provides three built-in keyboard layouts (CoCo, Natural, Compact) and a user-modifiable custom layout.
 
 The Coco (DECB) layout maps the PC's keyboard in a layout similar to an actual Coco 3 keyboard.
 
 Natural (OS-9) maps the PC's keyboard to match the keycaps on a US QWERTY keyboard with the exception of a few special keys.
 
-Compact (OS-9) is simular to Natural, but with some keys altered to compensate for missing the number pad keys on smaller laptops.
+Compact (OS-9) is similar to Natural, but with some keys altered to compensate for missing the number pad keys on smaller laptops.
 
-The Custom layout is stored in a seperate file while the built-in layouts are hardcoded within the VCC executable. The mapping is selected by a radio button on the VCC Config Keyboard tab.  Also on the Config Keyboard tab there are two buttons in the Custom Keyboard section, as follows:
+The Custom layout is stored in a separate file, while the built-in layouts are hardcoded within the VCC executable. The mapping is selected by a radio button on the VCC configure keyboard window.  Also on the configure keyboard window there are two buttons in the Custom Keyboard section, as follows:
 
-The \"Choose File\" button changes the custom keymap file. If the chosen file exists the keymap is loaded. If the file does not exist a new file is created containing the selected keymapping. This allows user to create a file that contains a copy of any of the built-in keymaps.
+The \"Choose File\" button changes the custom keymap file. If the file exists the keymap is loaded. If the file does not exist a new file is created containing the currently selected keymap. This allows user to create a file that contains a modifiable copy of a built-in keymap.
 
-The \"EDIT\" button modifies the Custom keymap. Changes made in the editor take immediate effect and are automatically saved to the keymap file unless Cancel is selected within the Editor. Using the keymap editor will cause the Custom keymap to be automatically selected.
+The \"EDIT\" button modifies the Custom keymap. Changes made in the editor take immediate effect and are automatically saved to the keymap file unless Cancel is selected within the editor. Using the keymap editor will cause the Custom keymap to be automatically selected.
 
 It is possible to modify custom keymap files using a text editor. This should not be done while VCC is running. Otherwise VCC might overwrite the changes.
 
 ### Custom Keyboard Map File
 
-The keyboard map file is used to map host PC key codes into Color Computer 3 keys. This file has the default name \"custom.keymap\" and normally resides in the user\'s Vcc appdata directory. The file contains lines of text, each contains four fields (two pairs) seperated by one or more spaces or tabs. Blank lines, lines starting with \"\#\", or anything on a line beyond four fields are comments.  All other lines are key definitions. The first two fields of a key definition are the PC code and it\'s modifier. The next two fields are the CoCo key and it\'s modifier.
+The keyboard map file is used to map host PC key codes into Color Computer 3 keys. This file has the default name \"custom.keymap\" and normally resides in the user's Vcc appdata directory. The file contains lines of text, each contains four fields (two pairs) separated by one or more spaces or tabs. Blank lines, lines starting with \"\#\", or anything on a line beyond four fields are comments.  All other lines are key definitions. The first two fields of a key definition are the PC code and its modifier. The next two fields are the CoCo key and its modifier.
 
 PC keynames start with "DIK_" and CoCo key names start with "COCO_" <br>Key modifiers are specified with a single digit as follows: <br>0=not modified, 1=shift, 2=control, 3=alt.  A list of valid PC and CoCo key names can be found in keynames.h in Vcc sources. Here are some example entry lines:
 
@@ -715,9 +702,9 @@ The above example maps PC \'=\' to \'Shift+\' and PC \'Shift-\' key to \'Control
 
 Any CoCo key that is not mapped in the keymap file will be dead in Vcc. However shifted letter keys do not need to be mapped to make them uppercase because both DECB and OS-9 will handle this internally.
 
-It is important to note that some PC keys can not be mapped.  Specifically the F3-F11 keys can not be mapped, they are used for Vcc control. Keys selected for joystick input via the Joysticks config tab can not be mapped. Adding mappings for any of these keys in the keymap file will have no effect. Also the both Right Shift and Right Control keys are automatically mapped to match their left counterparts so they can not be independantly mapped.
+It is important to note that some PC keys can not be mapped.  Specifically the F3-F11 keys can not be mapped, they are used for Vcc control. Keys selected for joystick input via the Joysticks config tab can not be mapped. Adding mappings for any of these keys in the keymap file will have no effect. Also both the right shift and right control keys are automatically mapped to match their left counterparts so they can not be independently mapped.
 
-Whenever Vcc updates the keymap file all comments after the first valid map entry will be removed. This means user comments should be confined to the head of the file. Entry order may be changed by the Edit Custom Key Map dialog.
+Whenever Vcc updates the keymap file all comments after the first valid map entry will be removed. This means user added comments should be confined to the head of the file.
 
 ### Edit Custom Key Map screen
 
@@ -725,28 +712,28 @@ Whenever Vcc updates the keymap file all comments after the first valid map entr
 
 The Edit Custom Key Map screen is activated by clicking the "EDIT" button on the configuration menu Keyboard tab. The screen shows a virtual CoCo 3 keyboard, a "Host Key" text box, a "Coco Key" text box, and three buttons:
 
-- Apply - To apply an individual key modfication.
+- Apply - To apply an individual key modification.
 - OK - To save the changes and exit the editor.
 - Cancel - To undo changes and exit the editor.
 
-Pressing a key on the PC keyboard causes it to be shown in the "Host Key" text box and if the key is mapped that will be shown in the "CoCo Key" text box and the key on the virtual keyboard to appear as pressed. Pressing a different PC key (other than a modifier) deselects the previous key and selects the new one. Modifier keys can be toggled either before or after non-modifier keys. This functionality allows easy toggling through various PC key combinations to see the CoCo mapping of each.
+Pressing a key on the PC keyboard causes it to be shown in the "Host Key" text box and if the key is mapped that will be shown in the "CoCo Key" text box and the key on the virtual keyboard will appear as pressed. Pressing a different PC key (other than a modifier) deselects the previous key and selects the new one. Modifier keys can be toggled either before or after non-modifier keys. This functionality allows easy toggling through various PC key combinations to see the CoCo mapping of each.
 
-Mouse clicks (or touch on a touch screen) on the virtual keyboard are used to modify the PC key mapping. The Shift, Alt, and Control modifier keys can be combined with the PC or CoCo keys being pressed.  Clicking a key button when no PC key is selected causes an warning popup to be issued.
+Mouse clicks (or touches on a touch screen) on the virtual keyboard are used to modify the PC key mapping. The Shift, Alt, and Control modifier keys can be combined with the PC or CoCo keys being pressed.  Clicking a key button when no PC key is selected causes an warning popup to be issued.
 
 Once a key mapping is changed the "Apply" button is enabled.  Pressing either the "Apply" or the "OK" button sets the new mapping. "OK" exits the editor so "Apply" should be used if more than one key is to be mapped. All changes are automatically saved to the keymap file when "OK" is pressed and are discarded if "Cancel" is.
 
 
 ### VCC Default Keyboard Layouts
 
-When the keyboard layout is set to "Coco (DECB)", the PC keyboard is reconfigured to that of the Coco 3 as close as possible. The "Natural (OS-9)" mode is meant to be the full PC keyboard with a few slight modifications. The "Compact (OS-9)" mode is similar to the Natural mode, but configured for laptop computers with limited keys. The layout looks something like this:
+When the keyboard layout is set to "Coco (DECB)", the PC keyboard is reconfigured to that of the Coco 3 as closely as possible. The "Natural (OS-9)" mode is meant to be the full PC keyboard with a few slight modifications. The "Compact (OS-9)" mode is similar to the Natural mode, but configured for laptop computers with limited keys. The layout looks something like this:
 
 <p align=center><img width="100%" src="images/ugima50.png" alt="UG Image 50"></img></p>
 
- Some changes have been made to the "Natural (OS-9)" keyboard layout to better faciliate it's use in NitrOS9 and some text editors. These changes are:
+ Some changes have been made to the "Natural (OS-9)" keyboard layout to better facilitate its use in NitrOS9 and some text editors. These changes are:
 
-- END has been changed from BRK to SHIFT-RIGHT to faciliate the "End Of Line" sequence in NitrOS9 and ShellPlus. Also, in the "Ed 3.1" text editor, this key will now produce a true TAB.
+- END has been changed from BRK to SHIFT-RIGHT to facilitate the "End Of Line" sequence in NitrOS9 and ShellPlus. Also, in the "Ed 3.1" text editor, this key will now produce a true TAB.
 - ESC is now mapped as BRK
-- ESC has also been mapped to F12 for use with CTRL-BRK used with some games/utilities.
+- ESC has also been mapped to F12 for use with CTRL-BRK in some games and utilities.
 - INSERT has been mapped to CTRL-RIGHT
 - DELETE has been mapped to CTRL-LEFT
 - PAGE UP has been mapped to SHIFT-UP
@@ -816,13 +803,13 @@ Here are the default settings for VCC.
 - BitBanger/Print Monitor Window - Unchecked
 - Cartridge - Empty
 
-You can change these settings to suite your needs. The CPU overclocking is particularly handy when running an assembler or compiling "C" code in OS-9. Overclocking also speeds up screen scrolling in text editors as well, but it is not advised to use overclocking while running games.  It may speed up the emulator enough to make the game unplayable.
+You can change these settings to suit your needs. The CPU overclocking is particularly handy when running an assembler or compiling "C" code in OS-9. Overclocking also speeds up screen scrolling in text editors, but it is not advised to use overclocking while running games.  It may speed up the emulator enough to make the game unplayable.
 
 ## Setting Up A "Custom" VCC to Suit Your Needs
 
-The emulator can be configured many ways and emulate some of the more unique Color Computer 3 setups.
+The emulator can be configured many ways and emulates some of the more unique Color Computer 3 setups.
 
-VCC will remember any settings you make and these settings become the "default" for running VCC in the future.
+VCC saves most settings you make in the Vcc.ini.
 
 See the VCC Quick Start guide for common scenarios.
 
@@ -1237,7 +1224,7 @@ Enables the DS1315 RTC at this address. It will be unavailable if the IDE base a
 
 If this option is not selected changing the time in the emulator will affect the time of the host computer.
 
-### Becker Port</h2>
+### Becker Port
 
 DriveWire4 (DW4) has opened the doors to the outside world to the Coco and now it's available for VCC. To use DW4 with VCC, you must insert the "becker.dll" into one of the MPI slots, but DO NOT SELECT THE SLOT. You will need to use the "External ROM" feature of the FD-502 controller to load the becker version of HDBDOS.
 
