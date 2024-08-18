@@ -1,11 +1,11 @@
 <h2 align="center">Vcc Change Log</h2>
 
 - VCC v2.1.9.0 Jul/2024
+    - Switch to Visual Studio 2022 for release builds - EJJ.
     - Disassembler window breakpoints and step code when paused - EJJ.
     - Support for lwasm "BREAK" instruction (0x113E) - EJJ
     - Disassembler documentation
     - Support CR line endings when pasting text
-    - User Guide fixes
     - Configuration menu changed from tabbed dialog to dropdown menu items - EJJ
     - Add swap joysticks configuration item.
 
@@ -98,7 +98,7 @@
       disabled).- This allows custom .ini files for different
       configurations. - EJ Jaquay.
     - Also added the ability to load custom ".ini" files when running
-      VCC frrom the command line - EJ Jaquay.
+      VCC from the command line - EJ Jaquay.
     - Updated manual - Bill Pierce
 
 - VCC v2.1.0a Oct/2020

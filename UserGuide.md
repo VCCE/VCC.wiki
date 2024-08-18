@@ -150,11 +150,13 @@ The Windows requirements are:
 
 VCC is distributed in a self-installing executable package. Just run VCC setup and follow the prompts. Windows will install all components and provide a Desktop icon for starting VCC.  If you want to install VCC in a different location than the default, choose the "Custom" option when installing, otherwise, VCC will normally install to "C:\\Program Files (x86)\\VCC" on your hard drive.
 
-Alternately, you can download the VCC 2.x.x.x zip file and install VCC as you please. This can be unzipped to your desired folder. All .dll's and supplied .rom files should be kept in the same folder as Vcc.exe. Newer versions of Windows may require you to mark the files as "safe."
+Alternately, you can download the VCC-2.x.x.x.zip file and install VCC as you please. This can be unzipped to your desired folder. All .dll's and supplied .rom files should be kept in the same folder as Vcc.exe. Newer versions of Windows may require you to mark the files as "safe."
 
 VCC allows several setup configurations with RGB or Composite monitor emulation, 6809 or 6309 CPU, from 128k to 8 megabytes of memory, and many others. In these next sections we will try to step through each option and explain its function.
 
 VCC normally keeps its settings it the "%AppData%\\VCC\\vcc.ini" file which allows VCC to update and keep settings without special permissions.  You can also save and load settings with different files so multiple configurations can be kept.
+
+<span style="color:red"> IMPORTANT:  VCC versions starting with 2.1.9.0 will no longer run on XP unless built using a depreciated version of Visual Studio. For convienance a zip file containing a "legacy" version that will run on XP can be found on github.  For VCC version 2.1.9.0 the vcc-2.1.9.0_legacy.zip contains binaries built for XP but the installer and the vcc-2.1.9.0.zip file contains binaries build for newer Windows systems.  </span>
 
 ## The VCC Installer
 
