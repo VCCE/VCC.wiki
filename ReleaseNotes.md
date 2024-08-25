@@ -1,5 +1,9 @@
 <h2 align="center">Vcc Change Log</h2>
 
+- VCC v2.1.9.1 (pre-release)
+    - Gime timer enhancements to improve game sounds - EJJ
+    - Minor tweak to special char greek beta to match real Coco3 - EJJ
+
 - VCC v2.1.9.0 Jul/2024
     - Switch to Visual Studio 2022 for release builds - EJJ.
     - Disassembler window breakpoints and step code when paused - EJJ.
