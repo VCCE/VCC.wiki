@@ -4,6 +4,7 @@
     - Gime timer enhancements to improve game sounds - EJJ
     - Minor tweak to special char greek beta to match real Coco3 - EJJ
     - Debugger hotkey to toggle CPU tracking - EJJ
+    - Fix backslash paste from text - EJJ
 
 - VCC v2.1.9.0 Jul/2024
     - Switch to Visual Studio 2022 for release builds - EJJ.
