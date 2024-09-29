@@ -758,14 +758,14 @@ Modifiers: 0=none, 1=shift, 2=control 3=alt
 
 ## The Status Line
 
-<p align=center><img src="images/ugima34.jpeg" alt="UG Image 34"></img></p>
+<p align=center><img src="images/ugima34.png" alt="UG Image 34"></img></p>
 
 This is a view of the VCC screen showing the "status line".  The status line contains useful information about the status of the emulation.
 
 - Current frame skip setting. It means draw every nth frame. So 1 is every frame , 2 is every other frame etc.
 - Average frames per second. Should always read 60. if it consistently reads lower try selecting a higher frame skip or turning on scan lines. See the configuration dialogs section.
 - CPU type currently being emulated, MC6809 or HD6309, and clock speed.  .89 and 1.79 MHz are stock. Over-clocking up to 89 MHz is supported.
-- MPI status, number of carts, cart selected
+- MPI cart number selected
 - Cartridge data fields. Pluggable cart dlls can also display information on the status line:
   - Hard Drive info is displayed if the "harddisk.dll" cart is loaded
   - FD-502 info is  displayed if the "fd502.dll" is loaded
