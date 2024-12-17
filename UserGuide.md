@@ -240,7 +240,7 @@ Following is a discussion of the menus and choices for configuring VCC.
 
 <p align=center><img src="images/ugima2.jpeg" alt="UG Image 2"></img></p>
 
-- **Run** - Turns on the VCC Color Computer 3's emulation.  It is not necessary if you have "Auto Start Emulation" check in "Misc Config."
+- **Run** - Turns on the VCC Color Computer 3's emulation.  It is not necessary if you have "Auto Start Emulation" check in "Cpu Config."
 - **Save Config** - Saves you current configuration to the "VCC.ini" file or you can save a custom ini file of your own to recall at any time.
 - **Load Config** - You can load any custom configuration file you may have saved. As the default, "VCC.ini" is loaded automatically on startup.
 - **[F9] Hard Reset** - Toggles the Coco off and then on, which hard resets the emulation. Anything in memory will be lost.  If the F9 key is used it must be pressed twice: once for off, and again for on.
@@ -309,6 +309,9 @@ This allows you to select various Coco 3 system defaults, such as memory, CPU ty
   - **Motorola MC6809 CPU** - Emulates the stock CPU installed in the Coco3.
   - **Hitachi HD6309 CPU** - Emulates the aftermarket Hitachi 6309 instruction/speed enhanced CPU.
 - **Enable Break** - Checking this box enables the lwasm BREAK instruction ($113E).  If checked this instruction causes the emulator to halt.
+- **AutoStart Emulation** - Unchecked starts VCC in an "Off" state. You must press "F9" or use the File Menu to turn the emulation on. Checked, VCC will start with the power "On".
+- **AutoStart Cartridge** - Unchecked, program paks will not "autostart". This simulates disabling the cartridge detect pin on a cart. This is useful for using the Orchestra90 cart emulation for stereo sound.  When using the MPI (MultiPak Interface) module, the carts will only autostart when the MPI slot switch is set to the slot in which the cart is inserted. When using the "Quick Load" command line argument for .CCC or .ROM files autostart must be checked for Vcc to autostart these cart images.
+
 
 <span style="color:red">WARNING: If the CPU type or memory size is changed the Coco3 will reset and all memory contents will be erased.</span>
 
@@ -373,17 +376,6 @@ Allows you to remap your PC keyboard to different keymaps to emulate the layout 
 
 <div style="page-break-after: always;"></div>
 
-### Misc
-
-<p align=center><img src="images/ugima9.png" alt="UG Image 9"></img></p>
-
-Cartridge emulation settings
-
-- **AutoStart Emulation** - Unchecked starts VCC in an "Off" state. You must press "F9" or use the File Menu to turn the emulation on. Checked, VCC will start with the power "On".
-- **AutoStart Cart** - Unchecked, program paks will not "autostart". This simulates disabling the cartridge detect pin on a cart. This is useful for using the Orchestra90 cart emulation for stereo sound.  When using the MPI (MultiPak Interface) module, the carts will only autostart when the MPI slot switch is set to the slot in which the cart is inserted. When using the "Quick Load" command line argument for .CCC or .ROM files autostart must be checked for Vcc to autostart these cart images.
-
-<div style="page-break-after: always;"></div>
-
 ### Tape
 
 <p align=center><img src="images/ugima10.png" alt="UG Image 10"></img></p>
@@ -420,7 +412,7 @@ The BitBanger port is included as a means for VCC to print a Coco text file to a
 
 ## VCC's Cartridge Menu
 
-<p align=center><img src="images/ugima12.jpeg" alt="UG Image 12"></img></p>
+<p align=center><img src="images/ugima12.png" alt="UG Image 12"></img></p>
 
 The "Cartridge" selection is an emulation of the Coco's cartridge slot. Here you insert cartridge .ROM or .DLL files that emulate various Coco controller carts, such as, the Multipak Interface, Orchestra 90, the FD-502 disk controller, several HD controllers, the Becker Port cart, and RS232 program paks.
 
@@ -436,7 +428,7 @@ The DLL files included with Vcc that add to the Cartridge menu are as follows:
 
 ### mpi.dll
 
-<p align=center><img src="images/ugima13.jpeg" alt="UG Image 13"></img></p>
+<p align=center><img src="images/ugima13.png" alt="UG Image 13"></img></p>
 
 The Tandy Multipak Interface. Allows insertion of up to 4 additional ROMS or DLL files. Inserting the mpi.dll module into the emulator cartridge slot add the following entries to the Cartridge menu:
 
@@ -445,14 +437,14 @@ The Tandy Multipak Interface. Allows insertion of up to 4 additional ROMS or DLL
 - **Slot 2** - Browse Cart images to load into Slot 2
 - **Slot 1** - Browse Cart images to load into Slot 1
 - **MPI Config** - Displays which carts are inserted and configures the MPI settings
-  - **Slot Select** - Selects the Slot to become the *active* Slot.  The active slot controls which module will load the rom needed for the module to function using Coco Basic. This action may reset the Coco 3 based cartridge settings in the Misc tab. There is no advantage to selecting a module that does not contain or install rom.
+  - **Slot Select** - Selects the Slot to become the *active* Slot.  The active slot controls which module will load the rom needed for the module to function using Coco Basic. This action may reset the Coco 3 based on the auto start cartridge setting in Config/Cpu . There is no advantage to selecting a module that does not contain or install rom.
   - **Persistent Pak Images** - Allows VCC to *remember* which carts you have selected and reloads them each time you run VCC. This works unless you remove and reinsert the MPI.
 
 <div style="page-break-after: always;"></div>
 
 ### fd502.dll
 
-<p align=center><img src="images/ugima15.jpeg" alt="UG Image 15"></img></p>
+<p align=center><img src="images/ugima15.png" alt="UG Image 15"></img></p>
 
 Tandy FD-502 Disk controller. Inserting this adds entries to the menu that allow you to insert virtual disk images (.DSK) into drive slots and configure the controller.
 
@@ -493,7 +485,7 @@ Push "Yes" to confirm our choices or "No" to cancel.  Vcc does not format the ne
 
 ### harddisk.dll
 
-<p align=center><img src="images/ugima18.jpeg" alt="UG Image 18"></img></p>
+<p align=center><img src="images/ugima18.png" alt="UG Image 18"></img></p>
 
 This dll enables hard drive emulation.  To use this dll fd502.dll should also be installed if a version of Disk Extended Basic is needed (Such as DOS or RGB DOS)
 
@@ -516,7 +508,7 @@ When VHD files are created by Vcc they still need to be formatted using the appr
 
 ### SuperIDE.dll
 
-<p align=center><img src="images/ugima20.jpeg" alt="UG Image 20"></img></p>
+<p align=center><img src="images/ugima20.png" alt="UG Image 20"></img></p>
 
 Glenside IDE / SuperIDE emulation for using CF card images
 
@@ -537,7 +529,7 @@ The GMC dll emulates John Linville's "Game Master Cart" (GMC) for custom game ca
 
 ### becker.dll
 
-<p align=center><img src="images/ugima22.jpeg" alt="UG Image 22"></img></p>
+<p align=center><img src="images/ugima22.png" alt="UG Image 22"></img></p>
 
 Becker Port emulation for DriveWire4 communication
 
@@ -583,7 +575,7 @@ The VCC Debugger is one of the latest additions to VCC, and is probably one of t
 
 <p align=center><img src="images/ugima28.png" alt="UG Image 28"></img></p>
 
-Selecting the memory display gives a hex memory dump. If the "Real Memory" box is checked a starting block number can be entered. Otherwise the 64KB processor space is shown. Entering an address in the find box will move the display to the 0-$FFFF address or block offset.  Values in the memory display are updated in real time.  Memory can be edited by double clicking on any byte in the display to enter edit mode.  The byte will turn red and can be changed by entering hex digits.  Pressing the Enter key commits the change and advances to the next byte for editing.
+Selecting the memory display gives a hex memory dump. The CPU dropdown allows you to select CPU, Real, ROM, or PAK to control which is displayed. Entering an address in the find box will scroll the display to select the byte at that address for editing. The byte to edit can also be selected by clicking on the cell containing it. A new value can then be entered and the memory will be modified.
 
 ### Processor State
 
@@ -645,7 +637,7 @@ Selecting the MMU Monitor option will allow you to see the current state of the 
 
 <p align=center><img src="images/ugima58.png" alt="UG Image 58"></img></p>
 
-This window allows you to record a detailed trace of instructions as they are executed.
+This window allows you to record a detailed trace of instructions as they are executed. Pressing 'Enable' will start capture.  Stop/Start triggers can be set to control where trace starts or starts. After collecting a trace you can export it to a file.
 
 ## Help Menu
 
@@ -790,17 +782,16 @@ Here are the default settings for VCC.
 - CPU/Overclocking - 1.788 MHz (stock Coco 3 speed). VCC will
     actually start at .89MHz with 1.788MHz available through software
     POKEs.
+- CPU/AutoStart Emulation - Checked
+- CPU/AutoStart Cartridge - Checked
 - Display/Monitor Type - RGB
 - Display/Frame Skip - 1
 - Display/Scan Lines - Unchecked
 - Display/Allow Resize - Checked
 - Display/Throttle Speed - Checked
-- Keyboard/Keyboard Mapping - Coco (DECB), emulates the Coco 3
-    keyboard
+- Keyboard/Keyboard Mapping - Coco (DECB), emulates the Coco3 keyboard
 - Joysticks/Left Joystick - Mouse
 - Joysticks/Right Joystick - Mouse
-- Misc/AutoStart Emulation - Checked
-- Misc/AutoStart Cart - Checked
 - BitBanger/Add LF to CR - Checked
 - BitBanger/Print Monitor Window - Unchecked
 - Cartridge - Empty
@@ -854,7 +845,7 @@ As stated before, the VCC emulator alone does not know anything about the variou
 
 #### orch90.dll
 
-This is the simplest module. It emulates the Orchestra-90 program pack. It has no menu options and returns no status. The sound from the Orchestra-90 pak will play in full stereo through your PC's speakers.  To use the Orchestra-90 as the original, you must have the Orchestra-90 rom in the VCC installation folder along with the other roms. The "Autostart Cart" checkbox must be checked in the "Config/Misc" menu and if using the MPI, the MPI selector switch must be set to the same slot as the Orch90 pak. Hit "F5" to reset the emulator and start the cart.
+This is the simplest module. It emulates the Orchestra-90 program pack. It has no menu options and returns no status. The sound from the Orchestra-90 pak will play in full stereo through your PC's speakers.  To use the Orchestra-90 as the original, you must have the Orchestra-90 rom in the VCC installation folder along with the other roms. The "Autostart Cart" checkbox must be checked in the "Config/Cpu" menu and if using the MPI, the MPI selector switch must be set to the same slot as the Orch90 pak. Hit "F5" to reset the emulator and start the cart.
 
 #### mpi.dll
 
@@ -958,7 +949,7 @@ VCC allows a few command line options. One has been available since at least VCC
 
 **Quick File Load** Certain files can be automatically loaded and started when VCC starts by specifying them on the command line.  The files are identified by their extensions; .CCC, .ROM, or .BIN
 
-.CCC and .ROM files are considered to be images from Color Computer Cartridges. They are loaded and will auto start if "AutoStart Cart" is checked in Vcc Options "Misc" tab.
+.CCC and .ROM files are considered to be images from Color Computer Cartridges. They are loaded and will auto start if "AutoStart is checked in Vcc Cpu Options.
 
 .BIN files are in the format DECB uses to save binary files using "SAVEM". If you have a .dsk file containing these files you can use a coco .dsk utility such as "decb" from the "toolshed" package to copy them to windows.
 
@@ -1136,7 +1127,7 @@ Just select the parameters for the new image and click yes. The image will be cr
 
 If harddisk.dll is installed in any MMI slot the Cartridge Menu will contain two entries for adding hard disks:
 
-<p align=center><img src="images/ugima35.jpeg" alt="UG Image 35"></img></p>
+<p align=center><img src="images/ugima18.png" alt="UG Image 18"></img></p>
 
 Also harddisk status will be added to the status bar and will show the following:
 
@@ -1232,7 +1223,7 @@ DriveWire4 (DW4) has opened the doors to the outside world to the Coco and now i
 
 The becker.dll cart will add another menu option to the "Cartridge" menu:
 
-<p align=center><img height="320" width="480" src="images/ugima44.jpeg" alt="UG Image 44"></img></p>
+<p align=center><img height="320" width="480" src="images/ugima44.png" alt="UG Image 44"></img></p>
 This menu option allows the setting for the Becker port to be changed to fit the user's needs. In most cases, the default settings are what is needed and it should not have to be changed.
 
 The default settings are:
