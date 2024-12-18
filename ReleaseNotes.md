@@ -1,10 +1,18 @@
 <h2 align="center">Vcc Change Log</h2>
 
-- VCC v2.1.9.1 (pre-release)
-    - Gime timer enhancements to improve game sounds - EJJ
-    - Minor tweak to special char greek beta to match real Coco3 - EJJ
-    - Debugger hotkey to toggle CPU tracking - EJJ
-    - Fix backslash paste from text - EJJ
+- VCC v2.1.9.1 Dec/2024
+    - Gime timer enhancements to improve game sounds
+    - Minor tweak to special char greek beta to match real Coco3
+    - Debugger hotkey to toggle CPU tracking
+    - Allow backslash paste from text
+    - Use correct address from Coco3.rom for interrupt vectors - B.ONeill
+    - Debugger Memory Display added dump of ROM and PAK memory
+    - Debugger Disassembler easier entry of block/offset for NitrOS9 debugging.
+    - Add export trace to file to Debugger Execution Trace
+    - Floppy create new file now defaults to JVC
+    - Moved Auto Start checkboxes from Configuration/Misc to Configuration/CPU
+    - Various other minor interface tweaks and bug fixes
+    - Updates to UserGuide, QuickStartGuide, and DisassemblerTurtorial
 
 - VCC v2.1.9.0 Jul/2024
     - Switch to Visual Studio 2022 for release builds - EJJ.
