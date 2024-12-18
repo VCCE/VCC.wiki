@@ -21,7 +21,7 @@ This guide is to get you started and *not* an explanation of it's components.  D
 
 Settings shown here are found in the Configuration and Cartridge menus.
 
-<span style="color:red">NOTE: In versions of VCC previous to 2.1.9.1 the Auto Start settings were in Configuratio/Misc.  In versions previous to 2.1.9.0 the configuration settings were in a single "Tabbed" dialog reached by Configuration/Config.</span>
+$\textcolor{red}{Version Note:}$ In versions of VCC previous to 2.1.9.1 the Auto Start settings were in Configuration/Misc.  In versions previous to 2.1.9.0 the configuration settings were in a single "Tabbed" dialog reached by Configuration/Config.
 
 ## Gaming
 
@@ -77,7 +77,7 @@ This setup is for using the Orchestra90 Program Pak.
   - **MPI Config:** set it to Slot 1 for the Orchestra90cc Program Pak
   - **FD-502 Drive 0:** Insert music disks here
 
-<span style="color:red">NOTE: Orchestra90 will only use Drive 0 for it's music disks. Disks must be formatted for RSDOS and ONLY used with Orchestra90</span>
+$\textcolor{red}{Note:}$ Orchestra90 will only use Drive 0 for it's music disks. Disks must be formatted for RSDOS and ONLY used with Orchestra90.
 
 ## OS-9/NitrOS9
 
