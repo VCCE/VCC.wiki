@@ -1,4 +1,4 @@
-<p align=center><img src="images/ugima1.jpeg" alt="UG Image 1"></img></p>
+<p align=center><img src="images/ugima1.jpeg" alt="Image 1"></img></p>
 <div style="page-break-after: always;"></div>
 
 # Virtual Color Computer User Guide (VCC)
@@ -238,7 +238,7 @@ Following is a discussion of the menus and choices for configuring VCC.
 
 ## VCC's File Menu
 
-<p align=center><img src="images/ugima2.jpeg" alt="UG Image 2"></img></p>
+<p align=center><img src="images/ugima2.jpeg" alt="Image 2"></img></p>
 
 - **Run** - Turns on the VCC Color Computer 3's emulation.  It is not necessary if you have "Auto Start Emulation" check in "Cpu Config."
 - **Save Config** - Saves you current configuration to the "VCC.ini" file or you can save a custom ini file of your own to recall at any time.
@@ -250,7 +250,7 @@ Following is a discussion of the menus and choices for configuring VCC.
 
 ## VCC's Edit Menu
 
-<p align=center><img src="images/ugima3.jpeg" alt="UG Image 3"></img></p>
+<p align=center><img src="images/ugima3.jpeg" alt="Image 3"></img></p>
 
 The **Edit Menu** enables text editing options for VCC. It contains probably the most requested feature for VCC: copy and paste
 
@@ -265,7 +265,7 @@ The **Edit Menu** enables text editing options for VCC. It contains probably the
 
 ## VCC's Configuration Menu
 
-<p align=center><img src="images/ugima46.png" alt="UG Image 46"></img></p>
+<p align=center><img src="images/ugima46.png" alt="Image 46"></img></p>
 
 After installation, when you start VCC, you will be greeted with the familiar "green screen" and Tandy/Microsoft/ Microware Extended BASIC logo. You have basically started a Tandy Color Computer 3 (Coco3) just as it came out of the box with 128k and *nothing* attached. From here you have *many* choices and they all start with the "Configuration" and "Cartridge" menus at the top of the VCC window.
 
@@ -283,7 +283,7 @@ This will swap the joystick settings from left to right.
 
 ### Audio
 
-<p align=center><img src=images/ugima4.png alt="UG Image 4"></img></p>
+<p align=center><img src=images/ugima4.png alt="Image 4"></img></p>
 
 This can usually be left as is. It automatically recognizes your Windows computer defaults and should not need to be changed.  However there are those users who may have more than one audio output or card and may want to change these setting to suit their needs. For instance, a musician & recording engineer might have several sound options on the computer.
 
@@ -295,7 +295,7 @@ This can usually be left as is. It automatically recognizes your Windows compute
 
 ### CPU
 
-<p align=center><img src=images/ugima5.png alt="UG Image 5"></img></p>
+<p align=center><img src=images/ugima5.png alt="Image 5"></img></p>
 
 This allows you to select various Coco 3 system defaults, such as memory, CPU type, and overclocking.
 
@@ -319,7 +319,7 @@ This allows you to select various Coco 3 system defaults, such as memory, CPU ty
 
 ### Display
 
-<p align=center><img src="images/ugima6.png" alt="UG Image 6"></img></p>
+<p align=center><img src="images/ugima6.png" alt="Image 6"></img></p>
 
 Allows you to set your VCC windowed PC display to match your choice of standard Coco 3 display types
 
@@ -336,7 +336,7 @@ Allows you to set your VCC windowed PC display to match your choice of standard 
 
 ### Keyboard
 
-<p align=center><img src="images/ugima7.png" alt="UG Image 7"></img></p>
+<p align=center><img src="images/ugima7.png" alt="Image 7"></img></p>
 
 Allows you to remap your PC keyboard to different keymaps to emulate the layout of a real Coco 3 keyboard, or use it similar to an AT or PS/2 keyboard interface.  Keyboard mapping is selected by choosing one of the radio buttons.
 *(See the "VCC Keyboard Map" section for actual keymaps)*
@@ -352,7 +352,7 @@ Allows you to remap your PC keyboard to different keymaps to emulate the layout 
 
 ### Joysticks
 
-<p align=center><img src="images/ugima8.png" alt="UG Image 8"></img></p>
+<p align=center><img src="images/ugima8.png" alt="Image 8"></img></p>
 
 **Joysticks** contains controls for using the mouse or keyboard as Coco joysticks. There are two panels for settings, one for the left joystick and one for the right joystick.
 
@@ -378,7 +378,7 @@ Allows you to remap your PC keyboard to different keymaps to emulate the layout 
 
 ### Tape
 
-<p align=center><img src="images/ugima10.png" alt="UG Image 10"></img></p>
+<p align=center><img src="images/ugima10.png" alt="Image 10"></img></p>
 
 **Tape** is for cassette tape emulation in VCC.  Note that the BASIC commands "MOTOR ON/OFF" and "AUDIO ON/OFF" do not affect the VCC tape recorder as on a real Coco.
 
@@ -399,7 +399,7 @@ Allows you to remap your PC keyboard to different keymaps to emulate the layout 
 
 ### BitBanger
 
-<p align=center><img src="images/ugima11.png" alt="UG Image 11"></img></p>
+<p align=center><img src="images/ugima11.png" alt="Image 11"></img></p>
 
 The BitBanger port is included as a means for VCC to print a Coco text file to a PC text file. All transfers are in raw ASCII text.
 
@@ -412,7 +412,7 @@ The BitBanger port is included as a means for VCC to print a Coco text file to a
 
 ## VCC's Cartridge Menu
 
-<p align=center><img src="images/ugima12.png" alt="UG Image 12"></img></p>
+<p align=center><img src="images/ugima12.png" alt="Image 12"></img></p>
 
 The "Cartridge" selection is an emulation of the Coco's cartridge slot. Here you insert cartridge .ROM or .DLL files that emulate various Coco controller carts, such as, the Multipak Interface, Orchestra 90, the FD-502 disk controller, several HD controllers, the Becker Port cart, and RS232 program paks.
 
@@ -428,7 +428,7 @@ The DLL files included with Vcc that add to the Cartridge menu are as follows:
 
 ### mpi.dll
 
-<p align=center><img src="images/ugima13.png" alt="UG Image 13"></img></p>
+<p align=center><img src="images/ugima13.png" alt="Image 13"></img></p>
 
 The Tandy Multipak Interface. Allows insertion of up to 4 additional ROMS or DLL files. Inserting the mpi.dll module into the emulator cartridge slot add the following entries to the Cartridge menu:
 
@@ -444,7 +444,7 @@ The Tandy Multipak Interface. Allows insertion of up to 4 additional ROMS or DLL
 
 ### fd502.dll
 
-<p align=center><img src="images/ugima15.png" alt="UG Image 15"></img></p>
+<p align=center><img src="images/ugima15.png" alt="Image 15"></img></p>
 
 Tandy FD-502 Disk controller. Inserting this adds entries to the menu that allow you to insert virtual disk images (.DSK) into drive slots and configure the controller.
 
@@ -454,7 +454,7 @@ Tandy FD-502 Disk controller. Inserting this adds entries to the menu that allow
 - **FD-502 Drive 3** - Browse virtual disk images (.dsk) into Slot 3
 - **New Disk Image**
 
-<p align=center><img src="images/ugima16.jpeg" alt="UG Image 19"></img></p>
+<p align=center><img src="images/ugima16.jpeg" alt="Image 16"></img></p>
 
 This menu comes up when a non-existing filename is entered when inserting a disk into a slot. Here you can specify an image type and track count for a new disk image and VCC will create the file.
 
@@ -485,7 +485,7 @@ Push "Yes" to confirm our choices or "No" to cancel.  Vcc does not format the ne
 
 ### harddisk.dll
 
-<p align=center><img src="images/ugima18.png" alt="UG Image 18"></img></p>
+<p align=center><img src="images/ugima18.png" alt="Image 18"></img></p>
 
 This dll enables hard drive emulation.  To use this dll fd502.dll should also be installed if a version of Disk Extended Basic is needed (Such as DOS or RGB DOS)
 
@@ -494,7 +494,7 @@ This dll enables hard drive emulation.  To use this dll fd502.dll should also be
 
 - **Create Hard Disk Image**
 
-<p align=center><img src="images/ugima19.jpeg" alt="UG Image 19"></img></p>
+<p align=center><img src="images/ugima19.jpeg" alt="Image 19"></img></p>
 
 If a non-existing file is typed into a VHD "Insert" selection Vcc will bring up the "Create Hard Disk Image" menu in which you can create a new VHD of that name.
 
@@ -508,7 +508,7 @@ When VHD files are created by Vcc they still need to be formatted using the appr
 
 ### SuperIDE.dll
 
-<p align=center><img src="images/ugima20.png" alt="UG Image 20"></img></p>
+<p align=center><img src="images/ugima20.png" alt="Image 20"></img></p>
 
 Glenside IDE / SuperIDE emulation for using CF card images
 
@@ -529,11 +529,11 @@ The GMC dll emulates John Linville's "Game Master Cart" (GMC) for custom game ca
 
 ### becker.dll
 
-<p align=center><img src="images/ugima22.png" alt="UG Image 22"></img></p>
+<p align=center><img src="images/ugima22.png" alt="Image 22"></img></p>
 
 Becker Port emulation for DriveWire4 communication
 
-<p align=center><img src="images/ugima23.jpeg" alt="UG Image 23"></img></p>
+<p align=center><img src="images/ugima23.jpeg" alt="Image 23"></img></p>
 
 **DriveWire Server** Selects Drivewire server address and port.  Defaults are 127.0.0.1 (localhost) and 65504. The port number must match that used by the Drivewire server to communicate with the Becker Port.  Note that this is a different port than that used by other external applications to communicate with the Drivewire server.
 
@@ -541,7 +541,7 @@ Becker Port emulation for DriveWire4 communication
 
 ### acia.dll
 
-<p align=center><img src="images/ugima25.jpeg" alt="UG Image 25"></img></p>
+<p align=center><img src="images/ugima25.jpeg" alt="Image 25"></img></p>
 
 This DLL attempts to emulate the sc6551 Asyncronous Communication Interface Adapter found in the Tandy Deluxe RS232 and Direct Connect Modem Paks.  See the ACIA Guide for more details.
 
@@ -563,7 +563,7 @@ This DLL attempts to emulate the sc6551 Asyncronous Communication Interface Adap
 
 ## VCC's Debugger Menu
 
-<p align=center><img width="600" height="400" src="images/ugima27.png" alt="UG Image 27"></img></p>
+<p align=center><img width="600" height="400" src="images/ugima27.png" alt="Image 27"></img></p>
 
 The VCC Debugger is one of the latest additions to VCC, and is probably one of the 2nd or 3rd most requested features. With the Debugger, you can view the inner workings of the Color Computer 3 as you run software. This is great for debugging your projects or just viewing how it all works.
 
@@ -573,13 +573,13 @@ The VCC Debugger is one of the latest additions to VCC, and is probably one of t
 
 ### Memory Display
 
-<p align=center><img src="images/ugima28.png" alt="UG Image 28"></img></p>
+<p align=center><img src="images/ugima28.png" alt="Image 28"></img></p>
 
 Selecting the memory display gives a hex memory dump. The CPU dropdown allows you to select CPU, Real, ROM, or PAK to control which is displayed. Entering an address in the find box will scroll the display to select the byte at that address for editing. The byte to edit can also be selected by clicking on the cell containing it. A new value can then be entered and the memory will be modified.
 
 ### Processor State
 
-<p align=center><img src="images/ugima57.png" alt="UG Image 57"></img></p>
+<p align=center><img src="images/ugima57.png" alt="Image 57"></img></p>
 
 This displays the current state of the processor. Register values are displayed and updated in real time. In addition, you can halt, step, and run the processor at any time.  When the processor is halted you can also change the PC register and step or run from that point.
 
@@ -587,7 +587,7 @@ This displays the current state of the processor. Register values are displayed 
 
 ### Disassembler
 
-<p align=center><img src="images/ugima55.png" alt="UG Image 55"></img></p>
+<p align=center><img src="images/ugima55.png" alt="Image 55"></img></p>
 
 This window disassembles a selected range of addresses and allows the setting of breakpoints. It also tracks and displays a disassembly of code that was executing when the CPU was paused.  This provides machine level debugging for a loaded program. If you enter an address and press the "Apply" button the window will show you the disassembled code for that address. Addresses must be entered in hexadecimal. The disassembled code can be used to set breakpoints. In addition, if the processor is paused (halted) while the Disassembly Window is open it will automatically disassemble code starting at the paused CPU address. A disassembler tutorial can be found at https://github.com/VCCE/VCC/wiki.
 
@@ -595,7 +595,7 @@ This window disassembles a selected range of addresses and allows the setting of
 
 ### Source Debugger
 
-<p align=center><img src="images/ugima56.png" alt="UG Image 56"></img></p>
+<p align=center><img src="images/ugima56.png" alt="Image 56"></img></p>
 
 This window allows you to load an LWASM assembler listing and set breakpoints. This provides a source level debugging capability for a loaded program.  To create the listing, you must use lwasm.   For example:
 
@@ -629,13 +629,13 @@ When the CPU halts, the breakpoint window will scan the source listing and locat
 
 ### MMU Monitor
 
-<p align=center><img src="images/ugima31.png" alt="UG Image 31"></img></p>
+<p align=center><img src="images/ugima31.png" alt="Image 31"></img></p>
 
 Selecting the MMU Monitor option will allow you to see the current state of the Memory Management Unit (MMU). This device handles the mapping of the machine's real memory (128KB or 512KB in most CoCo3s) to the CPU's 64KB memory space. The MMU will map real memory into CPU memory in 8KB pages (8192 bytes).  The page numbers are placed in the MMU's 8 registers to make a mapping. The CoCo3's MMU has two sets of 8 registers, so that two maps can always be ready to be used. The mapping used is determined by the MMU Task Bit (0 = MAP 0, 1 = MAP 1). The monitor will display which map is in effect by drawing lines from the MAP column to the CPU memory ranges.
 
 ### Execution Trace
 
-<p align=center><img src="images/ugima58.png" alt="UG Image 58"></img></p>
+<p align=center><img src="images/ugima58.png" alt="Image 58"></img></p>
 
 This window allows you to record a detailed trace of instructions as they are executed. Pressing 'Enable' will start capture.  Stop/Start triggers can be set to control where trace starts or starts. After collecting a trace you can export it to a file.
 
@@ -702,7 +702,7 @@ Whenever Vcc updates the keymap file all comments after the first valid map entr
 
 ### Edit Custom Key Map screen
 
-<p align=center><img src="images/ugima33.jpeg" alt="UG Image 33"></img></p>
+<p align=center><img src="images/ugima33.jpeg" alt="Image 33"></img></p>
 
 The Edit Custom Key Map screen is activated by clicking the "EDIT" button on the configuration menu Keyboard tab. The screen shows a virtual CoCo 3 keyboard, a "Host Key" text box, a "Coco Key" text box, and three buttons:
 
@@ -721,7 +721,7 @@ Once a key mapping is changed the "Apply" button is enabled.  Pressing either th
 
 When the keyboard layout is set to "Coco (DECB)", the PC keyboard is reconfigured to that of the Coco 3 as closely as possible. The "Natural (OS-9)" mode is meant to be the full PC keyboard with a few slight modifications. The "Compact (OS-9)" mode is similar to the Natural mode, but configured for laptop computers with limited keys. The layout looks something like this:
 
-<p align=center><img width="100%" src="images/ugima50.png" alt="UG Image 50"></img></p>
+<p align=center><img width="100%" src="images/ugima50.png" alt="Image 50"></img></p>
 
  Some changes have been made to the "Natural (OS-9)" keyboard layout to better facilitate its use in NitrOS9 and some text editors. These changes are:
 
@@ -737,20 +737,20 @@ NOTE: The LEFT ALT key is mapped as the ALT key for the Coco 3 emulation. The RI
 
 ### Coco & PC key names used for KeyMaps
 
-<p align=center><img width="100%" src="images/ugima51.png" alt="UG Image 51"></img></p>
-<p align=center><img width="100%" src="images/ugima52.png" alt="UG Image 52"></img></p>
+<p align=center><img width="100%" src="images/ugima51.png" alt="Image 51"></img></p>
+<p align=center><img width="100%" src="images/ugima52.png" alt="Image 52"></img></p>
 
 ### Default Vcc key mapping
 
 Modifiers: 0=none, 1=shift, 2=control 3=alt
 
-<p align=center><img width="100%" src="images/ugima53.png" alt="UG Image 53"></img></p>
+<p align=center><img width="100%" src="images/ugima53.png" alt="Image 53"></img></p>
 
 <div style="page-break-after: always;"></div>
 
 ## The Status Line
 
-<p align=center><img src="images/ugima34.png" alt="UG Image 34"></img></p>
+<p align=center><img src="images/ugima34.png" alt="Image 34"></img></p>
 
 This is a view of the VCC screen showing the "status line".  The status line contains useful information about the status of the emulation.
 
@@ -853,7 +853,7 @@ The MPI module emulates the standard Tandy Multi-Pack interface. It adds 5 menu 
 
 The MPI Config option is mostly informational. The Slot Select Slider picks the slot the MPI will use on startup. Displayed on the left are the names of all loaded modules. On the right is a list of API interfaces the currently selected module needs.
 
-<p align=center><img src="images/ugima37.png" alt="UG Image 37"></img></p>
+<p align=center><img src="images/ugima37.png" alt="Image 37"></img></p>
 
 This module will add an MPI item to the status line. Following this are two numbers. The first is the slot the Chip select signal is routed to, The second is the destination of the Spare Select line.  Following this is any status info returned from loaded modules. In the example above the MPI is set for slot 4 (internally slots are numbered 0 to 3) and the harddisk and fd502 modules are also loaded.
 
@@ -1114,12 +1114,12 @@ If you wish to have the disk write protected simply set the "read only" attribut
 
 Creating a new blank disk will be similar to inserting an existing image. Simple click Insert, and instead of picking an existing image type the non-existing name of a new disk image you wish to create (with the extension ".dsk").
 
-<p><img src="images/ugima38.png" alt="UG Image 38"></img></p>
-<p align=center><img src="images/ugima39.png" alt="UG Image 39"></img></p>
+<p><img src="images/ugima38.png" alt="Image 38"></img></p>
+<p align=center><img src="images/ugima39.png" alt="Image 39"></img></p>
 
 The following dialog will appear:
 
-<p align=center><img src="images/ugima40.png" alt="UG Image 40"></img></p>
+<p align=center><img src="images/ugima40.png" alt="Image 40"></img></p>
 
 Just select the parameters for the new image and click yes. The image will be created, Zero filled and mounted in the drive you've selected. Note that unlike most other emulators the act of creating a new disk **will NOT format it**. Just as you would with a real disk you must either DSKINI (DOS) or format (OS9 et al) the image before it can be used. For most disk use, you will want to use the JVC as it is the format most emulators use. The DMK and VDK formats are not fully implemented and in some cases cause problems.
 
@@ -1127,11 +1127,11 @@ Just select the parameters for the new image and click yes. The image will be cr
 
 If harddisk.dll is installed in any MMI slot the Cartridge Menu will contain two entries for adding hard disks:
 
-<p align=center><img src="images/ugima18.png" alt="UG Image 18"></img></p>
+<p align=center><img src="images/ugima18.png" alt="Image 18"></img></p>
 
 Also harddisk status will be added to the status bar and will show the following:
 
-<p align=center><img src="images/ugima36.png" alt="UG Image 36"></img></p>
+<p align=center><img src="images/ugima36.png" alt="Image 36"></img></p>
 The staus is interpreted as follows:
 
 + HD:No Image! - Indicates that no VHD image has been selected.
@@ -1145,7 +1145,7 @@ The staus is interpreted as follows:
 
 Creating a new VHD image is much like creating a new floppy image above.  In the "Insert" menu, type in a non-existent filename and the new dialog will appear.
 
-<p align=center><img src="images/ugima41.jpeg" alt="UG Image 41"></img></p>
+<p align=center><img src="images/ugima41.jpeg" alt="Image 41"></img></p>
 
 Input the size (in Kilobytes) that you want for your VHD.
 
@@ -1157,7 +1157,7 @@ You will have format this VHD before using it in RSDOS or NitrOS9
 
 ### The FD502 Configuration Dialog
 
-<p align=center><img src="images/ugima42.png" alt="UG Image 42"></img></p>
+<p align=center><img src="images/ugima42.png" alt="Image 42"></img></p>
 
 #### Dos Image
 
@@ -1195,7 +1195,7 @@ To unmap a disk either select None from the dropdown or select Eject Floppy from
 
 This is simulation of the Glenside IDE and Cloud9's SuperIDE controller with the Dallas DS1315 RTC. It provides no more functionality than RGB-DOS and the hard disk module that are included with VCC. Its primary purpose is to allow owners of the Glenside IDE or Cloud-9 Super-IDE Controller to mount and run a backup of their CF card under VCC without any driver modifications. As such it is compatible the both HDB-DOS and the Super-Driver currently in the Toolshed and NitrOS9 repositories. It adds three menu items used to Insert/Eject backup images (.IMG files) created by SideKick Utility programs and to set the base address of the virtual controller. Note that currently the SideKick utility only allows dumping of removable CF cards, Hard disks are not currently supported for safety reasons.  Sidekick and Sidekick Utilities for HDB-DOS can be found in the Color Computer Archive.
 
-<p align=center><img src="images/ugima43.jpeg" alt="UG Image 43"></img></p>
+<p align=center><img src="images/ugima43.jpeg" alt="Image 43"></img></p>
 
 #### Base Address
 
@@ -1223,12 +1223,12 @@ DriveWire4 (DW4) has opened the doors to the outside world to the Coco and now i
 
 The becker.dll cart will add another menu option to the "Cartridge" menu:
 
-<p align=center><img height="320" width="480" src="images/ugima44.png" alt="UG Image 44"></img></p>
+<p align=center><img height="320" width="480" src="images/ugima44.png" alt="Image 44"></img></p>
 This menu option allows the setting for the Becker port to be changed to fit the user's needs. In most cases, the default settings are what is needed and it should not have to be changed.
 
 The default settings are:
 
-<p align=center><img src="images/ugima45.jpeg" alt="UG Image 45"></img></p>
+<p align=center><img src="images/ugima45.jpeg" alt="Image 45"></img></p>
 
 These settings should be sufficient for most DriveWire4 uses. In the DriveWire4 server "Simple Config Wizard" utility, you will use the "Emulator or other TCP/IP" selection and use the default settings from there.
 
