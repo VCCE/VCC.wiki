@@ -575,7 +575,9 @@ The VCC Debugger is one of the latest additions to VCC, and is probably one of t
 
 <p align=center><img src="images/ugima28.png" alt="Image 28"></img></p>
 
-Selecting the memory display gives a hex memory dump. The CPU dropdown allows you to select CPU, Real, ROM, or PAK to control which is displayed. Entering an address in the find box will scroll the display to select the byte at that address for editing. The byte to edit can also be selected by clicking on the cell containing it. A new value can then be entered and the memory will be modified.
+Selecting the memory display gives a hex memory dump. The CPU dropdown allows you to select CPU, Real, ROM, or PAK to control which is displayed. "CPU" is the memory the cpu sees after the Memory Management Unit has mapped it.  "Real" is the actual physical memory. "ROM" is the Coco3.rom before it was copied to physical RAM. "PAK" is the contents of the active cartridge.
+
+Entering an address in the find box will scroll the display to select the byte at that address for editing (if permitted). The byte to edit can also be selected by clicking on the cell containing it. A new value can then be entered and the memory will be modified.  PAK contents CANNOT be modified unless a .dll associated with the cartridge enables it.
 
 ### Processor State
 
