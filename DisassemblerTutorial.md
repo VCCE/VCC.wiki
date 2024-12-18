@@ -36,7 +36,7 @@ You can toggle between real and CPU addressing at will by pressing the "M" key h
 
 -![fig dis01-03](images/dis01-3.png)
 
-Here while using real addressing I changed the address from 7A000 to 9A000 and hit enter to decode.  Then I tried "M" to remap and got an error.  When I changed the real address back to 7A000 the "M" toggle worked again because the block is mapped to the CPU.
+Here while using real addressing I changed the address from 7A000 to 9A000 and tried "M" to remap and got an error.  When I changed the address back to 7A000 the "M" toggle worked again because that block is mapped to the CPU.
 
 <div style="page-break-after: always;"></div>
 
