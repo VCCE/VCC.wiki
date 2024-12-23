@@ -8,11 +8,9 @@ The best way to use this tutorial is to fire up VCC and actually do the steps ou
 
 The Disassembler Window started as way to use opcode decoder logic that was added to VCC for the Debugger Execution Trace feature.  It was fairly simple to use the decode logic for the disassembler.  It worked reasonably well for DECB programs but not so well for looking at Nitros9 code.  This was because Nitros9 is bank switching memory blocks in and out of CPU space frequently while DECB for the most part does not.
 
-The disassembler was improved to allow users to use either CPU (0-FFFF) or real (0-1FFFFF) addressing.  This allowed users to view Nitros9 code anywhere in physical memory by either entering the absolute address or the block and offset provided by Nitros9's mdir command.  This works well except in the case where modules cross block boundaries that are not actually contiguous in real memory.
+The disassembler was improved to allow users to use either CPU (0-FFFF) or real (0-7FFFFF) addressing.  This allowed users to view Nitros9 code anywhere in physical memory by either entering the absolute address or the block and offset provided by Nitros9's mdir command.  This works well except in the case where modules cross block boundaries that are not actually contiguous in real memory.
 
 Once we could disassemble code we wanted to be able to use the decoded text for debugging. So the debugger was enhanced to allow setting of breakpoints to track the CPU program counter when paused.
-
-<div style="page-break-after: always;"></div>
 
 ### Basic disassembly
 
@@ -20,25 +18,19 @@ Select "Debugger" then "Disassembler." The disassembler window comes up.  In the
 
 ![fig dis01](images/dis01.png)
 
-<div style="page-break-after: always;"></div>
-
 ### Real vs CPU addressing
 
 The disassembly above is shown using the CPU's view of memory.  Sometimes it is necessary to view real memory.  Real memory consists of many 8K blocks. The MMU can map only eight of them at a time to CPU memory but the disassembler is capable of decoding programs in all of real memory. To see real memory press the 'M' key. This key toggles the disassembly address between CPU and real.
 
 ![fig dis01-2](images/dis01-2.png)
 
-The disassembly is changed to show real addresses and the "Real Mem" box is now checked.  Note that simply checking or unchecking the "Real Mem" box does not change the disassembly. You must use the "M" key to remap.
-
-<div style="page-break-after: always;"></div>
+The disassembly is changed to show real addresses and the "Real Address" box is now checked.  Note that simply checking or unchecking the "Real Address" box does not change the disassembly. You must use the "M" key to remap.
 
 You can toggle between real and CPU addressing at will by pressing the "M" key however it will not always work.  If the memory displayed is not currently mapped to CPU memory remaping will fail with an error message.
 
--![fig dis01-03](images/dis01-3.png)
+![fig dis01-03](images/dis01-3.png)
 
 Here while using real addressing I changed the address from 7A000 to 9A000 and tried "M" to remap and got an error.  When I changed the address back to 7A000 the "M" toggle worked again because that block is mapped to the CPU.
-
-<div style="page-break-after: always;"></div>
 
 ### Pausing and viewing code.
 
@@ -48,8 +40,6 @@ By default when the cpu is paused the Disassembler will switch to CPU addressing
 
 You can view the code that was executing at anytime by starting the Disassembler and pressing the 'P' key. The screenshot above shows the result if this is done while DECB is at the color prompt. In the Disassembler the address starting at A7D5 has automatically been decoded. The blue highlight indicates the program counter address. Pressing 'G' will unpause the CPU.  If you toggle pause several times you will notice the highlight goes away when the CPU is running and sometimes the PC pauses at A7D3 instead of A7D5. 
 
-<div style="page-break-after: always;"></div>
-
 ### The Processor State Window
 
 The "Processor State" window shows the current CPU registor values.  If you press "I" from the disassembler window the processor state window will be launched without using VCC's Debugger memu.
@@ -57,8 +47,6 @@ The "Processor State" window shows the current CPU registor values.  If you pres
 ![fig dis03](images/dis03.png)
 
 You can use Processor State "Step" button or the Disassembler 'S' key to step through code.  If you keep stepping you can see that the CPU is in a loop that changes the colors of the DECB cursor.  Most of the time the CPU running a timing subroutine that counts the X registor down to zero.
-
-<div style="page-break-after: always;"></div>
 
 ### Setting a breakpoint
 
@@ -68,15 +56,11 @@ With Vcc halted at the DECB prompt set a breakpoint on the RTS instruction at A7
 
 The "Breakpoints" listbox shows the breakpoint's real address and the original opcode.  A breakpoint can be removed by selecting it and pressing "Delete".
 
-<div style="page-break-after: always;"></div>
-
 With the breakpoint set at address A7D7 use the "G" or Run button to start the CPU. The CPU immediatly pauses and the RTS instruction highlight has changed color from red to magneta.  It is that color because the PC is at the breakpoint. Notice that pressing "G" again and again seems to do nothing but if hold the hold "G" down to auto repeat you should see the DECB cursor occasionally changing color.  What is happening is the CPU is stopping everytime it encounters the breakpoint at the RTS.
 
 ![fig dis05](images/dis05.png)
 
 You can step however. 'S' will step one instruction which will execute the RTS to return to the caller and stop.
-
-<div style="page-break-after: always;"></div>
 
 The next instruction is another subroutine call. Steping again brings the PC to the first instruction in that subroutine.  The PC is now at the bottom of the disassembly. This is because the disassembler found the already decoded address and scrolled the text to make the line visible. You can continue to step though the code and the disassembler will continue to follow the program counter.
 
@@ -84,15 +68,11 @@ The next instruction is another subroutine call. Steping again brings the PC to 
 
 A breakpoint can be removed by selected it in the disassembly screen and pressing 'R' key. Or use the breakpoints listbox to select and delete it.  Also you can press the 'K' key to remove all breakpoints. Exiting the Disassembly screen will also remove them.
 
-<div style="page-break-after: always;"></div>
-
 ### Help Message Box
 
 The "Help" button brings up a brief help message.
 
 ![fig dis11](images/dis11.png)
-
-<div style="page-break-after: always;"></div>
 
 ### Working with Nitros9
 
@@ -100,16 +80,13 @@ The "Help" button brings up a brief help message.
 
 Working with Nitros9 can be difficult because it loads modules in real memory then maps them as needed.  In this example we are working with the "Attr" module. Here "mdir -e" shows that Attr is located in block "A" with an offset of "0". Is is possible that Attr will be loaded elsewhere on your system but the steps are the same.
 
-<div style="page-break-after: always;"></div>
+![fig dis08](images/dis08-1.png)
 
-Next I started the Disassembler window and checked both the "Real Address" and "Os9 Mode" boxes. In real memory mode the disassembler allows you to enter addresses as a block number followed by an offset.  It will automatically convert these to the absolute address. So to view the attr module I entered "A 0" in the Address field. Then I hit enter to get the disassembly.  The disassembler automatically converted my "A 0" to "014000".
+Next I started the Disassembler window and checked both the "Real Address" and "Os9 Mode" boxes. In real address mode the disassembler allows you to enter addresses as a block number followed by an offset.  It will automatically convert these to the absolute address. So to view the attr module I entered "A 0" in the Address field. Then I hit enter to get the disassembly.  The disassembler automatically converted my "A 0" to "014000".
 
 ![fig dis08](images/dis08.png)
 
 This shows one of the features of Os9 Mode, the Module header has been decoded. At address 01400D I can see that this is indeed the "Attr" module. The "Os9 Mode" checkbox enables module header decoding.
-
-
-<div style="page-break-after: always;"></div>
 
 At 014009 I see the execution offset is 007B.  I add this to the module start offset (cleverly I choose a module with an zero offset) and enter the block and offset 'A 7B', in the Address field.
 
@@ -117,15 +94,10 @@ At 014009 I see the execution offset is 007B.  I add this to the module start of
 
 The disassembly now starts at 01407B which is the start address of the Attr module.  I set a breakpoint there.  
 
-<div style="page-break-after: always;"></div>
-
-
 From Nitros9 I typed in attr. NitrOS9 mapped the page the attr module was in to CPU memory and ran it. The CPU halted at my breakpoint and the disassembly switched to CPU addressing. I can now step through the attr code and watch it work.
 
 ![fig dis10](images/dis10.png)
 
 Here you can see another feature of Os9 Mode.  SWI2 instructions have been converted to "OS9" instructions.  'OS9 #$84' is a system call to open an existing file.
-
-<div style="page-break-after: always;"></div>
 
 Enjoy!
