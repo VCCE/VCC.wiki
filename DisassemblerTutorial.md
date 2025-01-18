@@ -2,11 +2,13 @@
 
 Author: E J Jaquay
 
-This document was prepared to give the reader a quick overview of the new VCC Debugger Disassembler and how it might be used to study Color Computer machine language programs.  This tutorial demonstrates features available with VCC version 2.1.9.1 and thereafter.
+This document was prepared to give the reader a quick overview of the VCC Debugger Disassembler and how it can be used to study Color Computer machine language programs.  This tutorial demonstrates features available with VCC version 2.1.9.1 and thereafter.
 
-The best way to use this tutorial is to fire up VCC and actually do the steps outlined in this tutorial but first some background.
+The best way to use this tutorial is to fire up VCC and actually do the steps outlined in this tutorial.
 
-The Disassembler Window started as way to use opcode decoder logic that was added to VCC for the Debugger Execution Trace feature.  It was fairly simple to use the decode logic for the disassembler.  It worked reasonably well for DECB programs but not so well for looking at Nitros9 code.  This was because Nitros9 is bank switching memory blocks in and out of CPU space frequently while DECB for the most part does not.
+### Background.
+
+The Disassembler Window started as an additional use of the opcode decoder logic that was added to VCC for the Execution Trace feature.  This was a fairly simple upgrade that worked reasonably well for DECB programs but not so well for looking at Nitros9 code.  This was because Nitros9 is bank switching memory blocks in and out of CPU space frequently while DECB for the most part does not.
 
 The disassembler was improved to allow users to use either CPU (0-FFFF) or real (0-7FFFFF) addressing.  This allowed users to view Nitros9 code anywhere in physical memory by either entering the absolute address or the block and offset provided by Nitros9's mdir command.  This works well except in the case where modules cross block boundaries that are not actually contiguous in real memory.
 
@@ -14,7 +16,7 @@ Once we could disassemble code we wanted to be able to use the decoded text for 
 
 ### Basic disassembly
 
-Select "Debugger" then "Disassembler." The disassembler window comes up.  In the "Address" field enter 'A000' (All addresses are entered in hexadecimal) then press the keyboard Enter key or click on the Decode button.  Disassembly text starting from address A000 is shown. (Vcc should be configured to have at least 512K of memory and DECB running to get this result)
+Select "Debugger" then "Disassembler." The disassembler window comes up.  In the "Address" field enter 'A000' (All addresses are entered in hexadecimal) then press the keyboard Enter key or click on the Decode button.  Disassembly text starting from address A000 is shown. (VCC should be configured to have at least 512K of memory and DECB running to get this result)
 
 ![fig dis01](images/dis01.png)
 
@@ -34,7 +36,7 @@ Here while using real addressing I changed the address from 7A000 to 9A000 and t
 
 ### Pausing and viewing code.
 
-By default when the cpu is paused the Disassembler will switch to CPU addressing mode and then find and highlight the code at the current PC. This lets you see what the software was doing. This behaviour can be changed by unchecking the "Auto Track" checkbox. The Vcc "F7" key, "Pause" from the "File" menu, or the Disassembler 'P' key can be used to pause the CPU.
+By default when the cpu is paused the Disassembler will switch to CPU addressing mode and then find and highlight the code at the current PC. This lets you see what the software was doing. This behaviour can be changed by unchecking the "Auto Track" checkbox. The VCC "F7" key, "Pause" from the "File" menu, or the Disassembler 'P' key can be used to pause the CPU.
 
 ![fig dis02](images/dis02.png)
 
@@ -48,9 +50,17 @@ The "Processor State" window shows the current CPU registor values.  If you pres
 
 You can use Processor State "Step" button or the Disassembler 'S' key to step through code.  If you keep stepping you can see that the CPU is in a loop that changes the colors of the DECB cursor.  Most of the time the CPU running a timing subroutine that counts the X registor down to zero.
 
+### Breakpoints
+
+The VCC disassembler hijacks the unused opcode 0x15 and treats it as a "HALT" instruction for setting breakpoints. It does this by saving and replacing the opcode at a breakpoint with 0x15. When the disasassembler window is running and the processor encounters a 0X15 HALT instruction VCC enters a paused state.  If the processor encounters this instruction when there is no breakpoint set it is treated as a NOP.
+
+The two byte opcode 0x113E can also be used to cause VCC to enter a paused state for source debugging purposes.  This instruction can be generated using the lwasm "BREAK" pseudocode.  BREAK is enabled in VCC using the Configuration/CPU Enable BREAK check box. If not enabled it is treated as a two byte NOP.
+
+Neither of these instructions will generate an illegal opcode trap interrupt when VCC is emulating a 6309 processor. 
+
 ### Setting a breakpoint
 
-With Vcc halted at the DECB prompt set a breakpoint on the RTS instruction at A7D7.  Decode and use the mouse to click on the line containing the RTS and press the 'B' key.  The address at that line will turn red to indicate that there is a breakpoint there.  If you press the 'L' key a listbox will show all the break points that have been set.  (Don't worry about remembering all these keys, clicking on the HELP button will show them)
+With VCC halted at the DECB prompt set a breakpoint on the RTS instruction at A7D7.  Decode and use the mouse to click on the line containing the RTS and press the 'B' key.  The address at that line will turn red to indicate that there is a breakpoint there.  If you press the 'L' key a listbox will show all the break points that have been set.  (Don't worry about remembering all these keys, clicking on the HELP button will show them)
 
 ![fig dis04](images/dis04.png)
 
