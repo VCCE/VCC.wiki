@@ -1,5 +1,20 @@
 <h2 align="center">Vcc Change Log</h2>
 
+- VCC v2.1.9.2 May/2024
+    - Enable MPI port isolation for disk ports with config checkbox
+    - Screen size and position control Conflg/Display check box - C.Allsop
+    - NTSC 5bit color simulation - C.Allsop
+    - Replace DirectDraw graphics with OpenGL to improved video  - C.Allsop
+    - Ability to set external Coco3.rom path in config/CPU
+    - Shfif key F1 function key help dialog
+    - Shift key F2 hot key to swap joysticks
+    - Shift key F5 hard reset
+    - Shift key F6 flip artifacts
+    - Shift key F8 and CPU config checkbox to enable overclocking
+    - Preliminary version of SDC emulator (SDC.dll)
+    - Various other interface tweaks and bug fixes
+    - Updates to UserGuide
+
 - VCC v2.1.9.1 Dec/2024
     - Gime timer enhancements to improve game sounds
     - Minor tweak to special char greek beta to match real Coco3
