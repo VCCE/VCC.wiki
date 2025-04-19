@@ -667,7 +667,7 @@ This window allows you to record a detailed trace of instructions as they are ex
 - **Shifted F2** - Swap joysticks. Left and Right are swapped.
 - **Shifted F5** - Hard reset. Same as hitting F9 twice.
 - **Shifted F6** - Flip Artifacts. Red/Blue artifact switch.
-- **Shifted F8** - Toggle Overclocking enable.  When disabled doouble speed poke sets cpu to 1.788 Mhz.  When enabled cpu speed can be much higher. A plus "+" is appended the cpu speed on the status line if overclocking is enabled.
+- **Shifted F8** - Toggle Overclocking enable.  When disabled high speed poke sets cpu to 1.788 Mhz.  When enabled cpu speed can be much higher. A plus "+" is appended the cpu speed on the status line if overclocking is enabled.
 
 ## Keyboard Configuration and Key Mapping
 
