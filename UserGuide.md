@@ -663,11 +663,11 @@ This window allows you to record a detailed trace of instructions as they are ex
 - **F9** - Hard reset. Same as pressing the Power button on a real machine. Press once for "Off" and again for "On"
 - **F10** - Only used in Full screen mode. In windowed mode there is a status bar at the bottom of program window. In Full screen mode this information is displayed in a band at the top of the screen. This is used to toggle that band on and off.
 - **F11** - Switches between Full screen and Windowed mode.
-- ** Shifted F1** - Bring up a function key help messagebox.
-- ** Shifted F2** - Swap joysticks. Left and Right are swapped.
-- ** Shifted F5** - Hard reset. Same as hitting F9 twice.
-- ** Shifted F6** - Flip Artifacts. Red/Blue artifact switch.
-- ** Shifted F8** - Toggle Overclocking enable.  When disabled doouble speed poke sets cpu to 1.788 Mhz.  When enabled cpu speed can be much higher. A plus "+" is appended the cpu speed on the status line if overclocking is enabled.
+- **Shifted F1** - Bring up a function key help messagebox.
+- **Shifted F2** - Swap joysticks. Left and Right are swapped.
+- **Shifted F5** - Hard reset. Same as hitting F9 twice.
+- **Shifted F6** - Flip Artifacts. Red/Blue artifact switch.
+- **Shifted F8** - Toggle Overclocking enable.  When disabled doouble speed poke sets cpu to 1.788 Mhz.  When enabled cpu speed can be much higher. A plus "+" is appended the cpu speed on the status line if overclocking is enabled.
 
 ## Keyboard Configuration and Key Mapping
 
