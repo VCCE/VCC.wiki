@@ -273,11 +273,11 @@ First, you want to configure the Coco3 to the basic machine you desire; whether 
 
 ### Flip Artifact Colors
 
-This will toggle PMODE artifact colors to the alternate set. Handy for games.
+This will toggle PMODE artifact colors to the alternate set. Handy for games.  Shifted F6 key will also toggle artifacts.
 
 ### Swap Joysticks
 
-This will swap the joystick settings from left to right.
+This will swap the joystick settings from left to right. Shifted F2 will also swap joysticks.
 
 <div style="page-break-after: always;"></div>
 
@@ -299,7 +299,7 @@ This can usually be left as is. It automatically recognizes your Windows compute
 
 This allows you to select various Coco 3 system defaults, such as memory, CPU type, and overclocking.
 
-- **Over-Clocking** - The slider will set the speed at which the CPU operates. Minimum is .87mhz/1.778mhz", maximum is 202.938mhz. This can also be accessed via the F3 and F4 keys.
+- **Over-Clocking** - The slider will set the speed at which the CPU operates when double speed is enabled. Minimum is 1.778Mhz", maximum is 89.400Mhz. This can also be accessed via the F3 and F4 keys. Checkbox or shifted F8 key can be used to toggle overclocking enable. 
 - **Memory Size** - Set the maximum amount of memory your Coco3 will be allowed to use.
   - **128k** - Emulates a stock Coco3 straight out of the box
   - **512k** - Emulates the 512k upgrade available through Tandy and many 3rd party vendors
@@ -311,6 +311,7 @@ This allows you to select various Coco 3 system defaults, such as memory, CPU ty
 - **Enable Break** - Checking this box enables the lwasm BREAK instruction ($113E).  If checked this instruction causes the emulator to halt.
 - **AutoStart Emulation** - Unchecked starts VCC in an "Off" state. You must press "F9" or use the File Menu to turn the emulation on. Checked, VCC will start with the power "On".
 - **AutoStart Cartridge** - Unchecked, program paks will not "autostart". This simulates disabling the cartridge detect pin on a cart. This is useful for using the Orchestra90 cart emulation for stereo sound.  When using the MPI (MultiPak Interface) module, the carts will only autostart when the MPI slot switch is set to the slot in which the cart is inserted. When using the "Quick Load" command line argument for .CCC or .ROM files autostart must be checked for Vcc to autostart these cart images.
+- ** Alt Basic Rom ** - Allows setting an alternate coco3.rom.  Usefull for trying out a custom rom or custom rom location. 
 
 
 <span style="color:red">WARNING: If the CPU type or memory size is changed the Coco3 will reset and all memory contents will be erased.</span>
@@ -662,6 +663,11 @@ This window allows you to record a detailed trace of instructions as they are ex
 - **F9** - Hard reset. Same as pressing the Power button on a real machine. Press once for "Off" and again for "On"
 - **F10** - Only used in Full screen mode. In windowed mode there is a status bar at the bottom of program window. In Full screen mode this information is displayed in a band at the top of the screen. This is used to toggle that band on and off.
 - **F11** - Switches between Full screen and Windowed mode.
+- ** Shifted F1** - Bring up a function key help messagebox.
+- ** Shifted F2** - Swap joysticks. Left and Right are swapped.
+- ** Shifted F5** - Hard reset. Same as hitting F9 twice.
+- ** Shifted F6** - Flip Artifacts. Red/Blue artifact switch.
+- ** Shifted F8** - Toggle Overclocking enable.  When disabled doouble speed poke sets cpu to 1.788 Mhz.  When enabled cpu speed can be much higher. A plus "+" is appended the cpu speed on the status line if overclocking is enabled.
 
 ## Keyboard Configuration and Key Mapping
 
