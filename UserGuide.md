@@ -49,7 +49,11 @@ Various bugs cropped up in the move from VS6 to VS2015, and Wes Gale stepped in 
 
 The HD6309 code was unfinished and incomplete and was finally put in place by Walter Zambotti.
 
-There have been various additions, enhancements, and bug fixes by Bill Pierce, Gary Coulborne, Wes Gale, Walter Zambotti, James Ross, Peter Westburg, James Rye, EJ Jaquay, Trey Tomes, and Mike Rojas.
+More recently VCC has been ported to "MS Visual Studio 2022" and a legacy build has been added to continue Windows XP support.
+
+VCC version 2.1.9.2 has been switched from Direct X to Open_GL for graphics. This has improved support for newer video cards and has alleviated some nagging video issues. Many thanks to Craig Allsop for doing this conversion.
+
+There have been various additions, enhancements, and bug fixes by Bill Pierce, Gary Coulborne, Wes Gale, Walter Zambotti, James Ross, Peter Westburg, James Rye, EJ Jaquay, Trey Tomes, Mike Rojas, and Craig Allsop.
 
 We welcome anyone interested in the programming and enhancement of the VCCE project. Contact us on the "Color Computer" Facebook group with your ideas, and we will determine if they fit the direction we are headed with the VCC project.
 
@@ -72,6 +76,8 @@ David Johnson for an extensive proofreading of the VCC manual.
 Mike Rojas for his great work on the VCC Debugger. This one has been a long time coming, and we hope it will get even better in the future.
 
 Bill Pierce for keeping the project alive, for all his great insights, contacts, and knowledge of how the Color Computer is being used by the community.  Without Bill VCC would not have advanced much beyond Joseph Forgeone's original work.
+
+Craig Allsop for many recent improvements to VCC and fixes to some long standing issues.
 
 Especially James Ross, James Rye, Peter Westburg (R.I.P.), Ed Jaquay, and Trey Tomes for their endless work on the enhancements and bug fixes of the last couple of releases. Without them, we would not be making this release.
 
@@ -96,6 +102,7 @@ Programming Contributors:
 - Ed Jaquay
 - Trey Tomes
 - MIke Rojas
+- Craig Allsop
 
 VCC Manual, Repository Maintenance, Packaging, and Distribution:
 
@@ -140,7 +147,7 @@ The Windows requirements are:
 
 3. On older Windows systems (XP), We suggest at least 512 meg of memory.  On newer systems (Vista and greater), We suggest at least 1 gigabyte or memory, and 4 gigs for heavy users, especially if using DriveWire4.
 
-4. DirectX 9 or greater.  Most Windows PC graphics systems will work with VCC.  The known incompatibilities seem to affect full screen mode. Even if full screen mode has issues, Vcc should run well in windowed mode.
+4. DirectX 9 or OpenGl.  Most Windows PC graphics systems will work with VCC.  The known incompatibilities seem to affect full screen mode. Even if full screen mode has issues, Vcc should run well in windowed mode.  Newer releases of VCC (2.1.9.2 and up) are built wih OpenGl instead of DirectX.  There are flags in BuildConfig.h (see sources) that can be adjusted to build either OpenGL or DirectX.
 
 5. If you are using VCC with DriveWire4, an internet connection is also desirable.
 
@@ -168,11 +175,9 @@ Next, you are given the chance to select your installation directory path. The d
 
 The next dialog let's you choose the components to be installed.  Checking or unchecking the boxes determines which components the installer will use. These choices are:
 
-- VCC 2.x.x.x Coco 3 Emulator
-  - Support Files for the VCC 2.x.x.x Coco 3 6809-6309 Emulator
-- Vcc 2.x.x.x Color Computer 3 Manuals
-  - Welcome to VCC 2.x.x.x
-  - Game Master Cart Info
+- VCC Coco 3 Emulator
+  - Support Files for the VCC Coco 3 6809-6309 Emulator
+- Vcc User Guide
 - Coco File Utilities for PC
   - WImg Tool for OS9 Disk Images
   - WImg Tool for MSDOS Disk Images
@@ -204,12 +209,13 @@ The VCC installation package and VCC Zip package contain these files:
 - acia.dll (Tandy RS232 pak emulation)
 - becker.dll (Becker Port Cartridge for DriveWire4)
 - fd502.dll (Tandy FD-502 Disk Controller)
-- harddisk.dll (Generic Hard Drive Controller) mpi.dll
-    (Tandy Multi-Pak Interface)
+- harddisk.dll (Generic Hard Drive Controller)
+- mpi.dll (Tandy Multi-Pak Interface)
 - orch90.dll (Orchhestra90cc Program Pack)
 - Ramdisk.dll (512k External Ram Disk Cartridge)
 - SuperIDE.dll (Cloud9 IDE Hard Drive Controller)
 - GMC.dll (Game Master Cart by John Linville)
+- SDC.dll (A simulation of the SDC floppy emulator)
 - coco3.rom (the Coco 3 BASIC ROM, auto loaded)
 - disk11.rom (the Disk BASIC Rom, used by the FD502.dll, auto loaded)
 - hdbdw3bc3 w-offset 5A000.rom (variant of the HDBDOS ROM, see ROM descriptions)
@@ -221,6 +227,7 @@ The VCC installation package and VCC Zip package contain these files:
 - rgbdos.rom (RGBDOS ROM for VCC's harddisk.dll)
 - rs232.rom (Rom for Tandy RS232 program pak)
 - cyd_gmc.rom (optional demo rom for the GMC cart)
+- sdc-dos.rom (Rom for SDC simulator)
 - license.txt (License Agreement)
 - ReadMe.txt (ReadMe file displayed in installation)
 - VCC-UserGuide (this document)
@@ -277,7 +284,7 @@ This will toggle PMODE artifact colors to the alternate set. Handy for games.  S
 
 ### Swap Joysticks
 
-This will swap the joystick settings from left to right. Shifted F2 will also swap joysticks.
+This will swap the joystick settings from left to right. Shifted F7 will also swap joysticks.
 
 <div style="page-break-after: always;"></div>
 
@@ -311,7 +318,7 @@ This allows you to select various Coco 3 system defaults, such as memory, CPU ty
 - **Enable Break** - Checking this box enables the lwasm BREAK instruction ($113E).  If checked this instruction causes the emulator to halt.
 - **AutoStart Emulation** - Unchecked starts VCC in an "Off" state. You must press "F9" or use the File Menu to turn the emulation on. Checked, VCC will start with the power "On".
 - **AutoStart Cartridge** - Unchecked, program paks will not "autostart". This simulates disabling the cartridge detect pin on a cart. This is useful for using the Orchestra90 cart emulation for stereo sound.  When using the MPI (MultiPak Interface) module, the carts will only autostart when the MPI slot switch is set to the slot in which the cart is inserted. When using the "Quick Load" command line argument for .CCC or .ROM files autostart must be checked for Vcc to autostart these cart images.
-- ** Alt Basic Rom ** - Allows setting an alternate coco3.rom.  Usefull for trying out a custom rom or custom rom location. 
+- ** Alt Basic Rom ** - Allows setting an alternate coco3.rom.  Useful for trying out a custom Coco3 rom or custom rom location. 
 
 
 <span style="color:red">WARNING: If the CPU type or memory size is changed the Coco3 will reset and all memory contents will be erased.</span>
@@ -394,7 +401,7 @@ Allows you to remap your PC keyboard to different keymaps to emulate the layout 
 - **Mode --** Displays the current mode of the tape recorder (Play, Stop, Record Etc)
 - **Counter** - Displays the position of the tape file just as a real tape counter would. Handy for tape images containing multiple programs
 
-<span style="color:red"> WARNING: If you use ".wav" files, be warned!!  If the ".wav" file is NOT recorded in "44,100 kHz, 8-bit", VCC will mangle the file just by loading it, you don't even have to "play" it.  Most "standard" wave files are in 16-bit, 44,199 kHz. These will not work in VCC and even if you just browse to them and select them into the tape interface, VCC will try to convert them to 8-bit and ruin the file. This issue is being looked into. You were warned </span>
+<span style="color:red"> WARNING: If you use ".wav" files, be warned!!  If the ".wav" file is NOT recorded in "44,100 kHz, 8-bit", older VCC versions will mangle the file just by loading it, you don't even have to "play" it.  Most "standard" wave files are in 16-bit, 44,199 kHz. These will not work in old VCC versions. You were warned </span>
 
 <div style="page-break-after: always;"></div>
 
@@ -440,6 +447,7 @@ The Tandy Multipak Interface. Allows insertion of up to 4 additional ROMS or DLL
 - **MPI Config** - Displays which carts are inserted and configures the MPI settings
   - **Slot Select** - Selects the Slot to become the *active* Slot.  The active slot controls which module will load the rom needed for the module to function using Coco Basic. This action may reset the Coco 3 based on the auto start cartridge setting in Config/Cpu . There is no advantage to selecting a module that does not contain or install rom.
   - **Persistent Pak Images** - Allows VCC to *remember* which carts you have selected and reloads them each time you run VCC. This works unless you remove and reinsert the MPI.
+  - **Disable Cart Select Signal** - The Cart Select Signal controls which slot has access to floppy ports.  If this checkbox is checked all slots have access to floppy ports.
 
 <div style="page-break-after: always;"></div>
 
@@ -644,30 +652,38 @@ This window allows you to record a detailed trace of instructions as they are ex
 
 ## Help Menu
 
- This menu selection has two choices:
+ This menu selection has three choices:
 
-- **About VCC** - Displays the VCC "About Box" which contains the "Function Key" list and copyright information.
+- **About VCC** - Displays the VCC "About Box" which contains general VCC information and copyright and information.
+- **Function Keys** - Brings up a help popup showing the VCC function key mappings (Fn)
 - **User Guide** - Launches the windows system browser with a link to this document on-line.
 
 <div style="page-break-after: always;"></div>
 
 ## VCC Function Keys
 
-- **F1 & F2** - By default these are mapped to the F1 and F2 keys on the standard coco keyboard. Alternatively they are the default Fire 1 and Fire 2 when using the keyboard to emulate joystick input in OS-9's "MouseKey" mode.
-- **F3** Decrease the CPU speed. Key repeats until minimum speed is reached
-- **F4** Increase the CPU speed. Key repeats until maximum speed is reached
+<p align=center><img src="images/ugima59.png" alt="Image 59"></img></p>
+
+VCC version 2.1.9.2 adds a bunch of new Function keys shortcuts.
+
+- **F1 & F2** - These are mapped to the F1 and F2 keys on the standard coco keyboard. They also can be mapped to Fire 1 and Fire 2 when using the keyboard to emulate joystick input.
+- **F3** Decrease the overclock CPU speed. Key repeats until minimum speed is reached
+- **F4** Increase the overclock CPU speed. Key repeats until maximum speed is reached
 - **F5** Soft Reset. Same as pressing the reset button on a real machine.
-- **F6** RGB/Composite toggle. Has the same effect as the Display Dialog setting except that unlike the configuration dialog option, changing this will not save its state to the ini file.
-- **F7** Toggle Pause/Run.
-- **F8** Toggle Throttle. Normally the emulator will display 60 frames per second that the real hardware runs at regardless of the speed of the host CPU. This is known as "throttling".  Alternatively the emulation can be allowed to run as fast as possible. This key is used to toggle between these two modes. It's useful during long loading or processing tasks to shorten the wait time. Note that unlike the configuration dialog option, changing this will not save its state to the ini file.
-- **F9** - Hard reset. Same as pressing the Power button on a real machine. Press once for "Off" and again for "On"
-- **F10** - Only used in Full screen mode. In windowed mode there is a status bar at the bottom of program window. In Full screen mode this information is displayed in a band at the top of the screen. This is used to toggle that band on and off.
-- **F11** - Switches between Full screen and Windowed mode.
-- **Shifted F1** - Bring up a function key help messagebox.
-- **Shifted F2** - Swap joysticks. Left and Right are swapped.
-- **Shifted F5** - Hard reset. Same as hitting F9 twice.
-- **Shifted F6** - Flip Artifacts. Red/Blue artifact switch.
+- **F6** RGB toggle.  Temporarly switches between RGB and Composite.  Does not change the ini file setting.
+- **F7** Toggle Pause/Run.  Stops game play or can be used to step code in the debugger.
+- **F8** Toggle Throttle. Normally the emulator is throttled to display 60 frames per second to match a real Coco. Toggling throttle off allows the emulation to run as fast as possible.
+- **F9** - Start/Start toggle. When emulation is stopped a "static" screen is shown.
+- **F10** - When in full screen mode causes the Cartridge menu to come up allowing user to switch disks, etc without leaving full screen mode.
+- **F11** - Toggles between windowed and full screen mode.
+- **F12** - Brings up function key help (this).
+- **Shifted F5** - Hard Reset.  Reloads ROMS and casues restart of CoCo Basic.
+- **Shifted F6** - Flip Artifacts. Toggles Red/Blue artifact colors when in Composite mode.
+- **Shifted F7** - Swap Joysticks. Left and Right Joystick settings are swapped.
 - **Shifted F8** - Toggle Overclocking enable.  When disabled high speed poke sets cpu to 1.788 Mhz.  When enabled cpu speed can be much higher. A plus "+" is appended the cpu speed on the status line if overclocking is enabled.
+- **Shifted F10** - When in full screen mode cause the config menu to come up allowing VCC configuration changes without leaving full screen mode.
+- **Shifted F11** - When in full screen mode Toggles a VCC status line at the top of the screen.
+- **Shifted F12** - Takes a screenshot.
 
 ## Keyboard Configuration and Key Mapping
 
@@ -832,6 +848,7 @@ VCC comes with several of these DLL carts:
 - RamDisk (ramdisk.dll) - An emulation of a 512k RAM card similar to those made by Disto.
 - Game Master Cart (GMC.dll) - An emulation of John Linville's "Game Master Cart"
 - Rs232 Pak (acia.dll) - An emulation of RS Deluxe RS232 cart
+- SDC (sdc.dll) - A simulation of Darren Atkinson's SDC floppy drive emulator
 
 Several of these carts require an external ROM image to run (included). The ROMs should *autoload* when the modules are inserted into the MPI slot. These carts & ROMS are:
 
@@ -839,6 +856,7 @@ Several of these carts require an external ROM image to run (included). The ROMs
 - orch90.dll - orch90.rom
 - GMC.dll - cyd_gmc.rom (optional,other GMC compatible ROMs may be loaded manually as well)
 - acia.dll - rs232.rom
+- sdc.dll - SDC-DOS.rom
 
 The "becker.dll", "harddisk.dll", and "SuperIDE.dll" are dependent on whatever ROM image is loaded by the "fd502.dll". This is handled in the "FD502 Config" menu under the "Cartridge" menu.
 
@@ -849,7 +867,7 @@ The ROMs included in this installation are specifically written for use with emu
 
 ### Loadable Modules
 
-As stated before, the VCC emulator alone does not know anything about the various peripherals that were available. It depends entirely on runtime loadable DLL files (Modules) to emulate them. These are windows programs that are used to emulate hardware external to the Coco.  After a module is loaded it will, if needed, add its own options to the Cartridge Menu and status line. There are currently 9 modules included. They are: "mpi.dll", "orch90.dll", "harddisk.dll", "Superide.dll", "fd502.dll", "becker.dll", "acia.dll", "GMC.dll", and "ramdisk.dll".  DLL Modules are loaded via the Cartridge menu option.
+As stated before, the VCC emulator alone does not know anything about the various peripherals that were available. It depends entirely on runtime loadable DLL files (Modules) to emulate them. These are windows programs that are used to emulate hardware external to the Coco.  After a module is loaded it will, if needed, add its own options to the Cartridge Menu and status line. There are currently 9 modules included. They are: "mpi.dll", "orch90.dll", "harddisk.dll", "Superide.dll", "fd502.dll", "becker.dll", "acia.dll", "GMC.dll", "sdc.dll", and "ramdisk.dll".  DLL Modules are loaded via the Cartridge menu option.
 
 #### orch90.dll
 
@@ -905,6 +923,12 @@ All that is currently know about the GMC is that it is an emulation of the "TI S
 
 Additional information on the GMC, and some found from the "CoCopedia" WIKI site is the document "Game Master Cart Info" included in this distribution.
 
+#### sdc.dll
+
+This cart was introduced with VCC version 2.1.9.2 and simulates Darren Atkinson's SDC floppy drive emulator. The simulator is a work in progress and some sdc features have been left out.  Most of these are features used to create and manage sdcard files. These functions are necessary on a real Coco3 but are more conveniently managed using the Windows OS that Vcc runs on. Some implimented features may not work properly, these are usually not intentional but are due to a mis-understanding of how a read SDC works.
+
+SDC requires changes to mpi.dll to work properly with the floppy driver (fd502) so make sure you have the latest version of mpi.dll if you intend to also use the floppy driver. See the SDC_Guide for usage details.
+
 ### System and DLL ROMs
 
 These are ROM images that contain 6x09 programs that are required by the emulated Coco or hardware emulation DLLs. They must be installed in VCC's home directory, which is "C:\\Program Files\\VCC x.x.x.x" by default.
@@ -919,7 +943,6 @@ This installation of VCC comes with the following ROM images installed in the VC
 
 - **"rgbdos.rom"**
   A copy of the RGBDOS ROM by Robert Gault and downloaded from his website. This ROM has "offsets" for dual partitioned VHD images with NitrOS9 and RSDOS partitions. The offsets are set at "$5A000" for *standard* VHD images that use a 90 megabyte OS-9 partition and a RSDOS partition with 256 virtual drives. To change this ROM for use with *single partition* VHD images, (in RSDOS) use:
-
 POKE&HD938,0:POKE&HD939,0:POKE&HD93A,0
 
 Or in a Windows hex editor, you can change the values permanently by changing the ROM image values directly at locations $1938, $1939, and $193A, all to $00.
@@ -938,6 +961,9 @@ Or in a Windows hex editor, you can change the values permanently by changing th
 
 - **"rs232.rom"**
    The rs232.rom is a copy of the rom from the Radio Shack Deluxe RS232 program Pack. It is loaded by acia.dll.
+
+- **"SDC-DOS.rom"**
+   The SDC-DOS.rom is a copy of SDC-DOS version 1.75.  It is loaded by sdc.dll.
 
 The RGBDOS and HDBDOS ROMs offsets can be changed to match any size VHD images with any size partitions using the methods used above for the RGBDOS ROM. The same ROM addresses apply to HDBDOS. To calculate the proper offset for your VHD partition, We suggest using Robert Gault's "SPECS.BAS" program found on "RGBDOS Tools Disk image" found on his website (listed above). This program will calculate the size of your OS-9 partition (which must come first) and give you the proper offset to the RSDOS partition. The SPECS.BAS program can be found on the "Tools.dsk" in the RGBDOS zip available for download on his site.
 
@@ -1215,7 +1241,7 @@ The default base address is 0xFF50. This address conficts with the RTC in FD502 
 
 The 0xFF70 base address will conflict with the Cloud9 RTC used with this module, so the clock will be disabled it this address is used.
 
-Note: the Hard Drive module also uses the Cloud9 RTC clock and that module currently has no menu to disble it.
+Note: the Hard Drive module also uses the Cloud9 RTC clock and some older versions of VCC have no means to disble it.
 
 #### Clock at 0xFF70
 
