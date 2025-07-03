@@ -105,12 +105,9 @@ A basic VCC setup for using OS-9/NitrOS9 with a Hard Drive. Virtual disks for th
   - **MPI Slot 3:** Insert "harddisk.dll"
   - **MPI Config:** Set to Slot 4
   - **FD-502 Drive 0:** Insert OS9/NitrOS9 boot disk (containing emudsk module if using harddrive)
-  - **FD-502 Config:** Leave Disk Basic checked unless you are using
-    Drivewire or HDBDOS.  Clock at 0dfF50-50 checked.
+  - **FD-502 Config:** Leave Disk Basic checked unless you are using Drivewire or HDBDOS. Clock at 0dfF50-50 checked.  If using DriveWire4, Check Becker Drivewire and set server address and port.
   - **Hard Drive 0** Insert OS9/NitrOS9 system disk (.VHD)
   - **Hard Drive 1** Insert your data or backup drive.
-  - **DriveWire** If using DriveWire4, set server address and
-    port.
 
 ## Game Master Cart (GMC)
 

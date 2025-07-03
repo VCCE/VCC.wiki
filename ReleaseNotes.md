@@ -5,23 +5,27 @@
     - Fix cassette counter - C.Allsop
     - Faster cassette loading - C.Allsop
     - Support for multiple cassette tape formates - C.Allsop
-    - Enable MPI port isolation for disk ports with config checkbox
+    - Enable MPI port isolation for Coco disk ports with config checkbox
     - Screen size and position control Conflg/Display check box - C.Allsop
     - NTSC 5bit color simulation - C.Allsop
     - Support FF98 bit 4 monochrome on composite - C.Allsop
     - Use OpenGL for graphics in default builds - C.Allsop
     - Ability to set external Coco3.rom path in config/CPU
     - Support for 'AUDIO ON' to hear cassette loading - C.Allsop
-    - Added Function Hot keys:
-        - Key F12 function key help dialog
+    - New Function Hot keys:
+        - Key F12 list function keys
+        - Key F10 bring up Cartridge Menu while in fullscreen
         - Shift key F5 hard reset
         - Shift key F6 flip artifacts
         - Shift key F7 hot key to swap joysticks
         - Shift key F8 toggle overclocking
+        - Shift key F10 bring up Config Menu while in fullscreen
+        - Shift key F11 toggle fullscreen status line
     - SDC simulator (SDC.dll)
+    - Move Becker interface into floppy driver (FD502.dll)
     - CPU config checkbox to enable overclocking
     - Various other interface tweaks and bug fixes
-    - Updates to UserGuide, new SDC guide.
+    - Updates to UserGuide, new SDC guide
 
 - VCC v2.1.9.1 Dec/2024
     - Gime timer enhancements to improve game sounds

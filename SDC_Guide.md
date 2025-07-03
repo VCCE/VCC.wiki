@@ -7,11 +7,9 @@ The simulator is a work in progress and some sdc features have been left out.  M
 
 Some of the games found on the 'Coco SDC Image.zip' appear to be incompatible with the simulator. Some of these games are likely intended for Coco1 and Coco2, which may explain why they don't run on a Coco3.  Also some games seem to overwite portions of the SDC-ROM code and thus fail to load additionally needed virtual floppies. 
 
-Since I do not currently own a SDC I do not know if others are a problem with the simulation or a problem with the game running with a real SDC.
-
 ## Floppy ports and port isolation
 
-The SDC uses the floppy ports.  The same ports are used to communicate with the floppy controller.  If both the SDC and a floppy interface are installed in a Multi Pak Interface the SCS pack select signal must be used to choose which controller sees the floppy ports.  SDC software relies on cart select to isolate the ports from the floppy controller.  
+The SDC uses Coco's disk ports.  Disk ports are in the range $FF40 through $FF5F and are special in that the Multi Pak Interface can direct which slot has access to them by using the Spare Cartridge Select Signal (SCS).  SDC-DOS uses this to select either the SDC or the Floppy driver to choose SDC emulated disks or a real floppy when doing disk I/O.  
 
 An enhancement to Vcc's mpi.dll was required to selectively control port isolation.  It is recommended the FD502.dll be in mpi slot 4 and SDC.dll be in mpi slot 3 with slot 3 selected.  The Disable Cart Select checkbox should not be checked.
 
@@ -21,9 +19,7 @@ The VCC SDC emulator supports JVC and VDK images.  It does not support SDF image
 
 ## Becker Interface
 
-For performance reasons most emulators, including VCC, use a pair of unused floppy ports (the Becker interface) to communicate with a drivewire server via a TCPIP socket connection.  Because VCC uses a separate MPI slot for becker.dll these ports can not be isolated like the other floppy ports.  The Multi Pak DLL has modifications to allow these ports even with the SCS signal enabled. 
-
-However, SDC-DOS is designed to work with a CoCo and that uses the bitbanger to connect to a drivewire server.  This means it does not interface to the Becker drivewire on Vcc.  A custom SDC-DOS could be modified to use the Becker interface.  This work is best done by those with experience in such modification.
+For performance reasons most emulators, including VCC, use a pair of unused disk ports (the Becker interface) to communicate with a drivewire server via a TCPIP socket connection.  However, SDC-DOS is designed to work with a CoCo and that uses the bitbanger to connect to a drivewire server.  This means it does not interface to the Becker drivewire on Vcc.  A custom SDC-DOS could be modified to use the Becker interface.  This work is best done by those with experience in such modification.
 
 ## Flash Banks
 
@@ -81,10 +77,8 @@ The "OK" button saves the settings to the Vcc ini file and exits the config dial
 
 # Known Bugs
 
-nitros9 EOU does not appear to work with 6809 CPU
-
 Some games do not work from SDC, most Sundog games do not work but most do with Vcc alone.
 
-Loading games in sets in SDC Explorer will not work.
+Loading games in sets in SDC Explorer not implmented *yet*.
 
 
