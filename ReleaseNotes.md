@@ -1,5 +1,11 @@
 <h2 align="center">Vcc Change Log</h2>
 
+- VCC v2.1.9.3-pre1
+    - SDC updates. Enable bank writes, disk file create, disk file
+      rename, delete disk, create directory, mount directoy, simulated
+      floppy reads (contras), and next disk control dialog.
+    - Several bug fixes
+
 - VCC v2.1.9.2 Jun/2025
     - Improved interupt handling - C.Allsop
     - Fix cassette counter - C.Allsop

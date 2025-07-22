@@ -1,21 +1,21 @@
 
 ## Introducing the VCC SDC simulator DLL
 
-The Vcc SDC Dll is an attempt to simulate Darren Atkinson's SDC floppy drive emulator.  It is not an emulator but is a simulation that mimics some of, but not all of, the features of Darren's emulator.  The simulator is reverse engineered from information found in the CoCoSDC UserGuide and other sources as well as from tests of software designed to work with the SDC.
+The VCC SDC dll is an attempt to simulate Darren Atkinson's SDC floppy drive emulator.  It is not an emulator but is a simulation that mimics some of, but not all of, the features of Darren's emulator.  The simulator is reverse engineered from information found in the CoCoSDC UserGuide and other sources as well as from tests of software designed to work with the SDC.
 
-The simulator is a work in progress and some sdc features have been left out.  Most of these are features used to create and manage sdcard files. These functions are necessary on a real Coco3 but are more conveniently managed using the Windows OS that Vcc runs on.  Some implimented features may not work properly, these are usually not intentional but are due to a mis-understanding of how a read SDC works.
+Some SDC features have been left out and the special SDC SDF file format is not-supported. Some implimented features may not work properly, these are usually not intentional but are due to a mis-understanding of how a real SDC works.
 
-Some of the games found on the 'Coco SDC Image.zip' appear to be incompatible with the simulator. Some of these games are likely intended for Coco1 and Coco2, which may explain why they don't run on a Coco3.  Also some games seem to overwite portions of the SDC-ROM code and thus fail to load additionally needed virtual floppies. 
+Some of the games found on the 'Coco SDC Image.zip' appear to be incompatible with the simulator. Some of these games are likely intended for Coco1 and Coco2, which may explain why they don't run on a Coco3.
 
 ## Floppy ports and port isolation
 
 The SDC uses Coco's disk ports.  Disk ports are in the range $FF40 through $FF5F and are special in that the Multi Pak Interface can direct which slot has access to them by using the Spare Cartridge Select Signal (SCS).  SDC-DOS uses this to select either the SDC or the Floppy driver to choose SDC emulated disks or a real floppy when doing disk I/O.  
 
-An enhancement to Vcc's mpi.dll was required to selectively control port isolation.  It is recommended the FD502.dll be in mpi slot 4 and SDC.dll be in mpi slot 3 with slot 3 selected.  The Disable Cart Select checkbox should not be checked.
+An enhancement to Vcc's mpi.dll was required to selectively control port isolation.  It is recommended the FD502.dll be in mpi slot 4 and SDC.dll be in mpi slot 3 with slot 3 selected.  The Disable Cart Select checkbox should not be checked when using the SDC dll.
 
 ## Virtual Disk Images
 
-The VCC SDC emulator supports JVC and VDK images.  It does not support SDF images, or any formats that contain per sector check sums or track specific information that might be found on real hardware.  SDC.dll expects image files to contain a contigous array of 256 or 512 byte sectors preceded by an optional header of less than 256 bytes.  If a header is recognized it is examined to determine the number of sides on the virtual disk. If there is no header the number of sides is inferred from the image size.
+The VCC SDC emulator supports JVC, VDK, OS9, and raw images.  It does not support SDF images.  SDC.dll expects image files to contain a contigous array of 256 or 512 byte sectors preceded by an optional header of less than 256 bytes.  If a header is recognized it is examined to determine the number of sides on the virtual disk. If there is no header the number of sides is inferred from the image size.  When images are mounted as "raw" no attempt to detect a header is done.
 
 ## Becker Interface
 
@@ -54,31 +54,21 @@ The setup I have used to test with is as follows.
 
 5. Type EXP to start the explorer if it does not auto start.  If you hold the 'C' key down while it the explorer starts the configure screen comes up.  Once the explorer is configured the way you want it is recommended that the SDCEXP.DSK be write protected at the system level (Set the file ReadOnly in Windows) to prevent accidental damage to it.
 
-## Configuration menu
+## Configuration dialog
                                    
 <p align=center><img src="images/sdc1.png" alt="SDC Config"></img></p>
 
-The SDC Config menu is reached by selecting Cartridge/SDC Config.
-
+The SDC Config dialog is reached by selecting Cartridge/SDC Config.
 
 *SD Card Path*:  At the top you can enter the SD card path.  This can be any Windows directory that you have write access to or it could be an actual SD card mounted on windows.  If you click on the '>' button a dialog comes up that allows you to select the directory.
 
-
 *Flash Banks*:  This is a list of the rom files that simulate the SDC flash bank.  Double clicking on one brings up a dialog that lets you select the rom. The bank used at VCC startup or hard reset can be set in the Startup Bank box. If SDC.dll is selected in MPI then the startup bank should contain SDC-DOS. If the startup bank is left empty the simulator (SDC.dll) will try to load SDC-DOS.rom from VCC's execution directory.
-
 
 *Enable Clock*:  This check box enables the Cloud9 clock. Replace the clock2 driver with clock2_cloud9 in OS9boot to use it.  Alternately you can use the disto Clock in the fd502.dll.  The Disto clock is subject to floppy bank isolation but should still work with Nitros9 *most of the time*.
 
-
-*Next Disk*:  The "Next Disk" button on the bottom of the config dialog mounts the next disk in a set to drive 0.  This differs from the real SDC somewhat.  If a disk is mounted using a wildcard or a partial match on the name Vcc's SDC simulator will get a list of matching disk images and will mount each is succession as "Next Disk" is pressed. Note that games that autostart when LOADM is used (eg Contras) do not work with the next disk button.
-
-
 The "OK" button saves the settings to the Vcc ini file and exits the config dialog.
 
-# Known Bugs
+## Control dialog
 
-Some games do not work from SDC, most Sundog games do not work but most do with Vcc alone.
-
-Loading games in sets in SDC Explorer not implmented *yet*.
-
+There is also a SDC Control dialog reached by selecting Cartridge/SDC Control.  This dialog is a small window showing the disk currently loaded in SDC drive 0 and a "Next Disk" button.  The button selects the next disk found in the current directory.  Moounting a diectory (DRIVE #, "directory") automatically loads the first disk in the directory.
 
