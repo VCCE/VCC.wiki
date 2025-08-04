@@ -99,7 +99,8 @@ Programming Contributors:
 - James Rye
 - Ed Jaquay
 - Trey Tomes
-- MIke Rojas
+- Mike Rojas
+- Chet Simpson
 - Craig Allsop
 
 VCC Manual, Repository Maintenance, Packaging, and Distribution:
