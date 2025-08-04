@@ -45,9 +45,9 @@ A good setup for playing Coco 3 games under RSDOS.
 - **Tape:** Default unless using a tape based game
 - **BitBanger** Defaults
 - **Cartridge:** Insert "mpi.dll"
-  - **MPI Slot 4:** Insert "fd502.dll"
-  - **MPI Slot 1:** If using a cartridge based game, insert cart here
-  - **MPI Config:** If using a cart based game, move Slot selector slider to the slot in which the game is inserted, otherwise, set it to Slot 4 for the disk controller
+  - **MPI Slot 4: "fd502.dll"
+  - **MPI Slot 1: If using cartridge based game insert cart here.
+  - **MPI check Slot 1
   - **FD-502 Drive 0:** If using disk based game, insert game disk here unless otherwise instructed by the game. Some games use Drive 1 as it's "game data" disk.
 
 ## Orchestra90
@@ -72,9 +72,9 @@ This setup is for using the Orchestra90 Program Pak.
 - **Tape:** Defaults
 - **BitBanger** Defaults
 - **Cartridge:** Insert "mpi.dll"
-  - **MPI Slot 4:** Insert "fd502.dll"
-  - **Slot 1:** Insert "orch90.dll"
-  - **MPI Config:** set it to Slot 1 for the Orchestra90cc Program Pak
+  - **MPI Slot 4: "fd502.dll"
+  - **MPI Slot 1: "orc90.dll"
+  - **MPI check Slot 1
   - **FD-502 Drive 0:** Insert music disks here
 
 $\textcolor{red}{Note:}$ Orchestra90 will only use Drive 0 for it's music disks. Disks must be formatted for RSDOS and ONLY used with Orchestra90.
@@ -101,11 +101,11 @@ A basic VCC setup for using OS-9/NitrOS9 with a Hard Drive. Virtual disks for th
 - **Tape:** Default
 - **BitBanger** Defaults
 - **Cartridge:** Insert "mpi.dll"
-  - **MPI Slot 4** Insert "fd502.dll"
-  - **MPI Slot 3:** Insert "harddisk.dll"
-  - **MPI Config:** Set to Slot 4
+  - **MPI Slot 4: "fd502.dll"
+  - **MPI Slot 3: "harddisk.dll"
+  - **MPI check Slot 4
   - **FD-502 Drive 0:** Insert OS9/NitrOS9 boot disk (containing emudsk module if using harddrive)
-  - **FD-502 Config:** Leave Disk Basic checked unless you are using Drivewire or HDBDOS. Clock at 0dfF50-50 checked.  If using DriveWire4, Check Becker Drivewire and set server address and port.
+  - **FD-502 Config:** Leave Disk Basic checked unless you are using Drivewire or HDBDOS. If using DriveWire4, Check Becker Drivewire and set server address and port.
   - **Hard Drive 0** Insert OS9/NitrOS9 system disk (.VHD)
   - **Hard Drive 1** Insert your data or backup drive.
 
@@ -134,5 +134,30 @@ A basic VCC setup for using OS-9/NitrOS9 with a Hard Drive. Virtual disks for th
 - **Cartridge:** Insert "GMC.dll"
   - **Select GMC ROM** Select the GMC compatible ROM to
   use with the GMC. Alone, the GMC does absolutely nothing.
+
+## CoCo SDC floppy emulator simulation (SDC)
+
+- **Audio:** Use defaults
+- **CPU**
+  - **Overclocking:** Minimum for games
+  - **Memory Size:** 512k 
+  - **CPU:** MC6309
+  - **Auto Start Emulation:** Checked
+  - **Auto Start Cart:** Checked
+- **Display**
+  - **Monitor Type:** RGB
+  - **Frame Skip:** Default
+  - **Scan Lines:** Unchecked                                                                                                                   - **Force Aspect:** Checked
+  - **Throttle Speed:** Checked
+- **Keyboard Mapping:** Coco (DECB)
+- **Joysticks:** None
+- **Misc**
+- **Tape:** Default
+- **BitBanger** Defaults
+- **Cartridge:** Insert "mpi.dll"
+  - **MPI Slot 4: "fd502.dll"
+  - **MPI Slot 3: "sdc.dll"
+  - **MPI check Slot 3
+
 
 Enjoy!

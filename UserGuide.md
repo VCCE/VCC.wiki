@@ -141,7 +141,7 @@ The Windows requirements are:
 
 3. On older Windows systems (XP), We suggest at least 512 meg of memory.  On newer systems (Vista and greater), We suggest at least 1 gigabyte or memory, and 4 gigs for heavy users, especially if using DriveWire4.
 
-4. DirectX 9 or OpenGl.  Most Windows PC graphics systems will work with VCC.  The known incompatibilities seem to affect full screen mode. Even if full screen mode has issues, Vcc should run well in windowed mode.  Newer releases of VCC (2.1.9.2 and up) are built wih OpenGl instead of DirectX.  There are flags in BuildConfig.h (see sources) that can be adjusted to build either OpenGL or DirectX.
+4. DirectX 9 or OpenGl.  Most Windows PC graphics systems will work with VCC.  The known incompatibilities seem to affect full screen mode. Even if full screen mode has issues, Vcc should run well in windowed mode.  Newer releases of VCC (2.1.9.2 and up) are built wih OpenGl instead of DirectX. The OpenGL builds appear to be more stable with modern video cards and when running in Wine.  There are flags in BuildConfig.h (see sources) that can be adjusted to build either OpenGL or DirectX.
 
 5. If you are using VCC with DriveWire4, an internet connection is also desirable.
 
@@ -160,7 +160,7 @@ VCC normally keeps its settings it the "%AppData%\\VCC\\vcc.ini" file which allo
 
 ## The VCC Installer
 
-The VCC team uses Inno to create the installer. Inno is an open source project that is used by thousands of software distributors, including many commercial software houses. Care has been taken to make the VCC installation as easy as possible.
+The VCC team uses Inno to create the installer. Inno is an open source project that is used by thousands of software distributors, including many commercial software houses. Care has been taken to make the VCC installation as easy as possible.  There are reports of Vcc binaries or the Inno installer occasionally triggering anti-virus software. These issues can usually be resolved by turning off cloud-delivered protection or setting exceptions for the software. You can also skip the installer and copy files in the release zip to the directory of your choice and run VCC from there.
 
 When first run, the VCC installer requests the usual license agreement. After the license agreement, a text file is displayed, explaining a few of the distribution items contained in the package and how to use them. It is best, if you have not read this article, to do so now. You can click "Cancel" at any time to cancel the VCC installation.
 
@@ -402,7 +402,7 @@ Most Coco cartridges contained read only memory (ROM) for a Coco program that wo
 
 Other cartridges, such as the Multipak interface, Disk controllers, Orchestra 90, and others, also contained extra hardware needed to interface external devices. These are inserted into the Vcc cartridge menu as DLL files. The DLL file contains Windows software that emulates the extra hardware. If the DLL requires a .rom file it will try to automatically install it.
 
-The Cartridge Menu is dynamic, as DLL cartridges are added the menu expands to include items for configuring them.
+The Cartridge Menu is dynamic, as DLL cartridges are added the menu expands to include items for configuring them.  When no carts are inserted the Cartridge Menu gives only one choice: "Load Cart".  If a cart is loaded the only choice is to unload it.  Older MPI versions had both choices enabled at all times.  This allowed users to insert a chart when one is already loaded which worked most of the time but also was the source of VCC instablility so the new version (since 2.1.9.2) forces the user to unload a cart before loading the next.
 
 The DLL files included with Vcc that add to the Cartridge menu are as follows:
 
@@ -410,16 +410,7 @@ The DLL files included with Vcc that add to the Cartridge menu are as follows:
 
 <p align=center><img src="images/ugima13.png" alt="Image 13"></img></p>
 
-The Tandy Multipak Interface. Allows insertion of up to 4 additional ROMS or DLL files. Inserting the mpi.dll module into the emulator cartridge slot add the following entries to the Cartridge menu:
-
-- **Slot 4** - Browse Cart images to load into Slot 4
-- **Slot 3** - Browse Cart images to load into Slot 3
-- **Slot 2** - Browse Cart images to load into Slot 2
-- **Slot 1** - Browse Cart images to load into Slot 1
-- **MPI Config** - Displays which carts are inserted and configures the MPI settings
-  - **Slot Select** - Selects the Slot to become the *active* Slot.  The active slot controls which module will load the rom needed for the module to function using Coco Basic. This action may reset the Coco 3 based on the auto start cartridge setting in Config/Cpu . There is no advantage to selecting a module that does not contain or install rom.
-  - **Persistent Pak Images** - Allows VCC to *remember* which carts you have selected and reloads them each time you run VCC. This works unless you remove and reinsert the MPI.
-  - **Disable Cart Select Signal** - The Cart Select Signal controls which slot has access to floppy ports.  If this checkbox is checked all slots have access to floppy ports.
+The Tandy Multipak Interface. Allows insertion of up to 4 additional ROMS or DLL files. Inserting the mpi.dll module into the emulator cartridge slot adds an "MPI Config" entry to the Cartridge menu.  From there you load cart images to any of the four slots and select the start that will be used at startup or hard reset.
 
 ### fd502.dll
 
@@ -484,6 +475,8 @@ When VHD files are created by Vcc they still need to be formatted using the appr
 
 ### SuperIDE.dll
 
+For the reset of this document we are showing the old version MMI menus for users that are still using them. The MPI Slot # entries are moved to the MPI config dialog in the new version MPI.  If you are using the new version you will not see them.
+
 <p align=center><img src="images/ugima20.png" alt="Image 20"></img></p>
 
 Glenside IDE / SuperIDE emulation for using CF card images
@@ -500,7 +493,6 @@ Glenside IDE / SuperIDE emulation for using CF card images
 The GMC dll emulates John Linville's "Game Master Cart" (GMC) for custom game cart design with "Syd" type sound & music. **This cart is still experimental, so please report any problems.**
 
 - **Select GMC ROM** - Select and insert the GMC compatible game/sound ROM.
-
 
 ### becker.dll
 
@@ -783,12 +775,13 @@ See the VCC Quick Start guide for common scenarios.
 
 Included with VCC is an emulation of the Tandy MultiPak Interface (MPI). To use the MPI, Click the "Cartridge" menu selection at the top of the emulator window. Select "Cartridge" (actually, the only choice initially). Select "Load Cart". If the navigation panel does not start in your VCC installation folder, you must navigate to this folder, usually "C:\\Program Files (x86)\\VCC xxxx" (or wherever you installed it, \"xxxx\" being the version number). Select the "mpi.dll" and click "Open". On some more *modern* versions of Windows (Vista, 7, 8 & 10), the ".dll" extension may be hidden from view. If this is the case, just select "mpi".
 
-Once you have loaded the MPI, you will notice now that the "Cartridge" menu has expanded. You will see 4 "Cartridge Slots" and an "MPI Config" selection. These "slots" are where you insert the custom "ROM carts" included with the VCC installation or most any of the "ROM carts" you can find and download from any of the Color Computer archive websites. To use a ROM cart, you must *select* the proper slot in the "MPI Config". Just move the "Slot Select" slider to the slot in which you have inserted the cart.
+Once you have loaded the MPI, you will notice now that the "Cartridge" menu has expanded. On older MPI versions you will see 4 "Cartridge Slots" and an "MPI Config" selection.  Newer MPI versions add only the "MPI Config" selection where slots can be configured.  The "slots" are where you insert the custom "ROM carts" included with the VCC installation or most any of the "ROM carts" you can find and download from any of the Color Computer archive websites. To use a ROM cart, you must *select* the proper slot in the "MPI Config". Just move the "Slot Select" slider to the slot (old DLL version) or click the radio button (new DLL version) in which you have inserted the cart.
 
 The Color Computer came with two kinds of cartridges. Most only contained rom images of programs that the Coco would run. This was typical of game and utility carts. VCC expects these to be stored as .ROM files. The other kind of cartridge contained peripheral hardware in addition to rom. VCC requires these to be custom .DLL files written specifically for it.
 
 VCC comes with several of these DLL carts:
 
+- Multi Pack Interface (mpi.dll) - Allows inserting up to four additional carts.
 - FD-502 Disk Controller (fd502.dll) - Standard Tandy FD-502 Disk controller.
 - Hard Drive Controller (harddisk.dll) - An emulation of the a typical MFM HD controller.
 - SuperIDE Hard Drive Controller (SuperIDE.dll) - An emulation of Cloud9's "SuperIDE" HD w/CF cards.
@@ -823,13 +816,13 @@ This is the simplest module. It emulates the Orchestra-90 program pack. It has n
 
 #### mpi.dll
 
-The MPI module emulates the standard Tandy Multi-Pack interface. It adds 5 menu options. The first four allow Inserting/Ejecting carts from the Multi-pack. Any loaded modules will also add there own options to the menu. As with the main emulator, each slot will accept either a Module DLL or a Program ROM pack. Don't try to insert the mpi.dll module into an MPI slot, this can not work.  Also don't try to insert the same module into more than one slot.
+The MPI module emulates the standard Tandy Multi-Pack interface. It allows Inserting or Ejecting carts from the Multi-pack. Any loaded modules will also add there own options to the menu. As with the main emulator, each slot will accept either a Module DLL or a Program ROM pack. Don't insert the mpi.dll module into an MPI slot, this can not work.  Also don't try to insert the same module into more than one slot.
 
-The MPI Config option is mostly informational. The Slot Select Slider picks the slot the MPI will use on startup. Displayed on the left are the names of all loaded modules. On the right is a list of API interfaces the currently selected module needs.
+The MPI Config option is also informational. Displayed on the left are the names of all loaded modules. On the right is a list of API interfaces the currently selected module needs.
 
-<p align=center><img src="images/ugima37.png" alt="Image 37"></img></p>
+<p align=center><img src="images/ugima13.png" alt="Image 13"></img></p>
 
-This module will add an MPI item to the status line. Following this are two numbers. The first is the slot the Chip select signal is routed to, The second is the destination of the Spare Select line.  Following this is any status info returned from loaded modules. In the example above the MPI is set for slot 4 (internally slots are numbered 0 to 3) and the harddisk and fd502 modules are also loaded.
+This module will add an MPI item to the status line. Following this are two numbers. The first is the slot the Chip select signal is routed to, The second is the destination of the Spare Select line.  Following this is any status info returned from loaded modules. In the example above the MPI is set for slot 4 (internally slots are numbered 0 to 3) and the sdc and fd502 modules are also loaded.
 
 #### fd502.dll
 
@@ -869,7 +862,7 @@ Additional information on the GMC, and some found from the "CoCopedia" WIKI site
 
 #### sdc.dll
 
-This cart was introduced with VCC version 2.1.9.2 and simulates Darren Atkinson's SDC floppy drive emulator. The simulator is a work in progress and some sdc features have been left out.  Most of these are features used to create and manage sdcard files. These functions are necessary on a real Coco3 but are more conveniently managed using the Windows OS that Vcc runs on. Some implimented features may not work properly, these are usually not intentional but are due to a mis-understanding of how a read SDC works.
+This cart was introduced with VCC version 2.1.9.2 and simulates Darren Atkinson's SDC floppy drive emulator. The simulator is a work in progress and some sdc features have been left out.  Some implimented features may not work properly, these are usually not intentional but are due to a mis-understanding of how a read SDC works.
 
 SDC requires changes to mpi.dll to work properly with the floppy driver (fd502) so make sure you have the latest version of mpi.dll if you intend to also use the floppy driver. See the SDC_Guide for usage details.
 
@@ -1032,9 +1025,11 @@ DiDevice=x (x=DeviceName)<br>
 HiRezDevise=x (0-2, 0=none, 1=RS HiRez, 2=CocoMax)<br>
 
 [MPI]<br>
-SWPosition=x (x=0-3 slot number) SLOT1=PakFilePath\\PakFileName<br>
-SLOT2=PakFilePath\\PakFileName SLOT3=PakFilePath\\PakFileName<br>
-SLOT4=PakFilePath\\PakFileName<br>
+SWPosition=x (x=0-3 slot number)
+SLOT1=PakFileName<br>
+SLOT2=PakFileName<br>
+SLOT3=PakFileName<br>
+SLOT4=PakFileName<br>
 
 [Hard Drive] VHDImage=VHDFilePath\\VHDFileName<br>
 VHDImage1=VHDFilePath\\VHDFileName<br>
@@ -1076,11 +1071,24 @@ AciaTextMode=0<br>
 AciaFileRdPath=AciaFile.txt<br>
 AciaFileWrPath=AciaFile.txt<br>
 
+[SDC]
+SDCardPath=C:/Users/ed/vcc/sets/SDRoot<br>
+FlashFile_0=C:/Users/ed/vcc/test/release/sdc-dos.rom<br>
+FlashFile_1=C:/Users/ed/vcc/test/release/disk11.rom<br>
+FlashFile_2=C:/Users/ed/vcc/test/release/rgbdos.rom<br>
+FlashFile_3=<br>
+FlashFile_4=<br>
+FlashFile_5=<br>
+FlashFile_6=<br>
+FlashFile_7=<br>
+ClockEnable=0<br>
+StarupBank=0<br>
+
 <h2 align="center">Disks</h2>
 
 ## Virtual Disks
 
-To access virtual disks the fd502.dll module must be installed.  It is traditional to install this module in MPI slot 4 and select it to get DECB started.
+To access virtual disks either the fd502.dll module or the sdc.dll must be installed.  It is traditional to install thse module in MPI slots 4and 3 and select it to get either DECB or SDC_DOS started.  The remainder of this section discusses the fd502 module.
 
 ### Floppy Images ".dsk" files
 

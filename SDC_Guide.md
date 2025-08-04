@@ -11,7 +11,7 @@ Some of the games found on the 'Coco SDC Image.zip' appear to be incompatible wi
 
 The SDC uses Coco's disk ports.  Disk ports are in the range $FF40 through $FF5F and are special in that the Multi Pak Interface can direct which slot has access to them by using the Spare Cartridge Select Signal (SCS).  SDC-DOS uses this to select either the SDC or the Floppy driver to choose SDC emulated disks or a real floppy when doing disk I/O.  
 
-An enhancement to Vcc's mpi.dll was required to selectively control port isolation.  It is recommended the FD502.dll be in mpi slot 4 and SDC.dll be in mpi slot 3 with slot 3 selected.  The Disable Cart Select checkbox should not be checked when using the SDC dll.
+An enhancement to Vcc's mpi.dll was required to selectively control port isolation.  It is recommended the FD502.dll be in mpi slot 4 and SDC.dll be in mpi slot 3 with slot 3 selected.  If the MPI version you are using has a Disable Cart Select checkbox it should not be checked when using the SDC dll.
 
 ## Virtual Disk Images
 
@@ -48,7 +48,7 @@ The setup I have used to test with is as follows.
 
 2. Download a Coco SDC Image.zip from the Coco Archive.  I have been using the 2025-04-30 version.  Unzip the contents into a directory of your choice.
 
-3. If you intend to use SDC Explorer's "RESTORE LAST SESSION" feature (set by default) in that same directory create an empty SDCX.CFG file to store session information.  If "RESTORE LAST SESSION" is checked in the explorer's Config and this file does not exist the explorer will display an "SDC NOT READY" error and image loading will not work properly.
+3. If you intend to use SDC Explorer's "RESTORE LAST SESSION" feature (set by default) in that same directory create an empty SDCX.CFG file to store session information.  If "RESTORE LAST SESSION" is checked in the explorer's Config and this file is corrupted the explorer will display an "SDC NOT READY" error and image loading will not work properly.
 
 4. In Cartridge Cartridge/SDC config int the SD Card Path box enter or locate the path to the directory created.  Leave everything else blank for now.  Hard Reset to to start the simulation. (F9 twice or shift F5)
 
