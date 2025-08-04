@@ -402,7 +402,7 @@ Most Coco cartridges contained read only memory (ROM) for a Coco program that wo
 
 Other cartridges, such as the Multipak interface, Disk controllers, Orchestra 90, and others, also contained extra hardware needed to interface external devices. These are inserted into the Vcc cartridge menu as DLL files. The DLL file contains Windows software that emulates the extra hardware. If the DLL requires a .rom file it will try to automatically install it.
 
-The Cartridge Menu is dynamic, as DLL cartridges are added the menu expands to include items for configuring them.  When no carts are inserted the Cartridge Menu gives only one choice: "Load Cart".  If a cart is loaded the only choice is to unload it.  Older MPI versions had both choices enabled at all times.  This allowed users to insert a chart when one is already loaded which worked most of the time but also was the source of VCC instablility so the new version (since 2.1.9.2) forces the user to unload a cart before loading the next.
+The Cartridge Menu is dynamic, as DLL cartridges are added the menu expands to include items for configuring them.  When no carts are inserted the Cartridge Menu gives only one choice: "Load Cart".  If a cart is loaded the only choice is to unload it.  Older MPI versions had both choices enabled at all times.  This allowed users to insert a chart when one is already loaded which worked most of the time but also was the source of VCC instablility so the new version (since 2.1.9.3) forces the user to unload a cart before loading the next.
 
 The DLL files included with Vcc that add to the Cartridge menu are as follows:
 

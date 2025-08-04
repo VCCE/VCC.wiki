@@ -62,7 +62,7 @@ The SDC Config dialog is reached by selecting Cartridge/SDC Config.
 
 *SD Card Path*:  At the top you can enter the SD card path.  This can be any Windows directory that you have write access to or it could be an actual SD card mounted on windows.  If you click on the '>' button a dialog comes up that allows you to select the directory.
 
-*Flash Banks*:  This is a list of the rom files that simulate the SDC flash bank.  Double clicking on one brings up a dialog that lets you select the rom. The bank used at VCC startup or hard reset can be set in the Startup Bank box. If SDC.dll is selected in MPI then the startup bank should contain SDC-DOS. If the startup bank is left empty the simulator (SDC.dll) will try to load SDC-DOS.rom from VCC's execution directory.
+*Flash Banks*:  This is a list of the rom files that simulate the SDC flash bank.  Clicking on '>' brings up a dialog that lets you select the rom. The bank used at VCC startup or hard reset can be set in the Startup Bank box. If SDC.dll is selected in MPI then the startup bank should contain SDC-DOS. If the startup bank is left empty the simulator (SDC.dll) will try to load SDC-DOS.rom from VCC's execution directory.  If a bank is not empty an 'X' button is displayed to empty it.
 
 *Enable Clock*:  This check box enables the Cloud9 clock. Replace the clock2 driver with clock2_cloud9 in OS9boot to use it.  Alternately you can use the disto Clock in the fd502.dll.  The Disto clock is subject to floppy bank isolation but should still work with Nitros9 *most of the time*.
 
@@ -70,5 +70,5 @@ The "OK" button saves the settings to the Vcc ini file and exits the config dial
 
 ## Control dialog
 
-There is also a SDC Control dialog reached by selecting Cartridge/SDC Control.  This dialog is a small window showing the disk currently loaded in SDC drive 0 and a "Next Disk" button.  The button selects the next disk found in the current directory.  Moounting a diectory (DRIVE #, "directory") automatically loads the first disk in the directory.
+There is also a SDC Control dialog reached by selecting Cartridge/SDC Control.  This dialog is a small window showing the disk currently loaded in SDC drive 0 and a "Next Disk" button.  The button selects the next disk found in the current directory.  Moounting a diectory (DRIVE #, "directory") automatically loads the first disk in "directory".
 
