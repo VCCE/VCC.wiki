@@ -17,7 +17,7 @@ The Name and Port fields are used to set parameters for modes that require them.
 For a quick test leave the ACIA config mode set to console and enter and run the following basic program. (You can cut and paste using Vcc Edit, Paste Basic Code)
 
 <pre>
-   10 POKE &HFF6A,1
+   10 POKE &HFF6A,3
    20 IF (PEEK(&HFF69) AND 8)=0 THEN 20
    30 PRINT CHR$(PEEK(&HFF68));
    40 GOTO20
@@ -28,7 +28,7 @@ The Vcc console should come up. The console is a CMD type window that is connect
 The following program does the opposite, characters typed in the Vcc window are written to the console and CR writes CRLF:
 
 <pre>
-   10 POKE &HFF6A,1
+   10 POKE &HFF6A,3
    20 K$=INKEY$: IF K$="" THEN 20
    30 C=ASC(K$)
    40 IF (PEEK(&HFF69) AND 16)=0 THEN 40
@@ -73,11 +73,11 @@ Acia.dll will assert an IRQ and set status bit 7 when data becomes ready to read
 
 Bits 5 and 6 of 0xFF6B (0xFF6F) set the data length and Bit 7 sets the number of stop bits. B5-6: 00=8 01=7 10=6 11=5 len. B7 0=1, 1=2 stops.
 
-Basic programs can enable acia by poking 1 to &HFF6A and disable it by poking 0. They can then peek &HFF69 and test the result for RxF by anding 8 or test for TxE by anding 16. Then peek &HFF68 to read data and poke &HFF68 to write it.
+Basic programs can enable acia by poking 3 (disable interrupt and set DTR) to &HFF6A and disable it by poking 0. They can then peek &HFF69 and test the result for RxF by anding 8 or test for TxE by anding 16. Then peek &HFF68 to read data and poke &HFF68 to write it.
 To demonstrate here is a simple Basic program that will read data from the emulated acia:
 
 <pre>
-   10 POKE &HFF6A,1
+   10 POKE &HFF6A,3
    20 S=PEEK(&HFF69) AND 8
    30 IF S=0 THEN 20
    40 PRINT CHR$(PEEK(&HFF68));
