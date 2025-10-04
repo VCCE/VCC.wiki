@@ -1,12 +1,18 @@
 <h2 align="center">Vcc Change Log</h2>
 
-- VCC v2.1.9.3-pre2
+- VCC v2.1.9.3-pre3
+    - Correct GIME registor reads
+    - Reduce Vcc crashes when DLL's are loaded/unloaded - E.Jaquay
+    - Dungeons of Daggorath audio and video fixes - Craig Alsop
     - SDC updates. Enable bank writes, disk file create, disk file
       rename, delete disk, create directory, mount directoy, simulated
-      floppy reads (contras), and next disk control dialog.
-    - New MPI config dialog eliminates Slot inserts on dynamic menu
-    - Correct 6809 TFR/EXG - Chet Simpson
-    - Several minor bug fixes
+      floppy reads (contras), SDK disk support, and next disk control dialog.
+    - New MPI config moves slot inserts to config menu.
+    - Correct 6809 TFR/EXG - C.Simpson
+    - Code updates to newer and better C++ standards. Note: This requires the use of the v141_xp tool set for legacy Vcc builds. - C.Simpson, C.Allsop, E.Jaquay
+    - Enforce MPI port isolation (checkbox removed). Note: Disabling isotation is no longer required because Becker port functionality has been added to fD502.dll.
+    - Improvements to Cartridge Menu code.
+    - Many minor bug fixes.
 
 - VCC v2.1.9.2 Jun/2025
     - Improved interupt handling - C.Allsop
@@ -172,24 +178,24 @@
     - Completed 6309 opcodes that were missing or incorrect - Walter Zambotti.
     - Updated manual - Bill Pierce
 
-- VCC v2.0.1b June/2016
+- VCC v2.0.1b Feb/2016
     - Several "Edited" releases under same versions.
     - Some cosmetic changes to dialogs.
     - Minor syntax changes to achieve working build for VS2015 - Wes Gayle
 
-- VCC v2.0.1a June/2016
+- VCC v2.0.1a Jan/2016
     - Moved code to "MS Visual Studio 2015 Community" (No Release) - Gary Coulborne
 
-- VCC v1.42c ??/2016
-    - VCC source code released to "Open Source" by Joseph Forgeone.
-
-- VCC v1.43c ??/2015
+- VCC v1.43 ??/2015
     - Move the "Boisy/Becker" port to a cartridge format to eliminate crashes
       (never released) - Aaron Wolfe, David Ladd
 
-- VCC v1.43b ??/2012
+- VCC v1.43-beta ??/2012
     - Added support for the "Boisy/Becker" interface for DriveWire4
       (Binary Release Only) - Aaron Wolfe, David Ladd
+
+- VCC v1.42c ??/2016
+    - VCC source code released to "Open Source" by Joseph Forgeone.
 
 - VCC v1.42 ??/2012
     - Source code acquired for VCC by Aaron Wolfe, David Ladd, & Bill Pierce

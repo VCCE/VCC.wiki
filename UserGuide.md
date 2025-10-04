@@ -51,7 +51,7 @@ More recently VCC has been ported to "MS Visual Studio 2022" and a legacy build 
 
 VCC version 2.1.9.2 has been switched from Direct X to Open_GL for graphics. This has improved support for newer video cards and has alleviated some nagging video issues. Many thanks to Craig Allsop for doing this conversion.
 
-There have been various additions, enhancements, and bug fixes by Bill Pierce, Gary Coulborne, Wes Gale, Walter Zambotti, James Ross, Peter Westburg, James Rye, EJ Jaquay, Trey Tomes, Mike Rojas, and Craig Allsop.
+There have been various additions, enhancements, and bug fixes by Bill Pierce, Gary Coulborne, Wes Gale, Walter Zambotti, James Ross, Peter Westburg, James Rye, EJ Jaquay, Trey Tomes, Mike Rojas, Chet Simpson, and Craig Allsop.
 
 We welcome anyone interested in the programming and enhancement of the VCCE project. Contact us on the "Color Computer" Facebook group with your ideas, and we will determine if they fit the direction we are headed with the VCC project.
 
@@ -77,7 +77,7 @@ Bill Pierce for keeping the project alive, for all his great insights, contacts,
 
 Craig Allsop for many recent improvements to VCC and fixes to some long standing issues.
 
-Especially James Ross, James Rye, Peter Westburg (R.I.P.), Ed Jaquay, and Trey Tomes for their endless work on the enhancements and bug fixes of the last couple of releases. Without them, we would not be making this release.
+Chet Simpson for bringing his considerable C++ expertese to making the code cleaner and easier to maintain.
 
 Last but not least, everyone in the Coco community. The help and support of the community is what has kept the interest in the Color Computer going strong and made VCC possible in the first place!
 
@@ -157,7 +157,7 @@ VCC allows several setup configurations with RGB or Composite monitor emulation,
 
 VCC normally keeps its settings it the "%AppData%\\VCC\\vcc.ini" file which allows VCC to update and keep settings without special permissions.  You can also save and load settings with different files so multiple configurations can be kept.
 
-<span style="color:red"> IMPORTANT:  VCC versions starting with 2.1.9.0 will no longer run on XP unless built using a depreciated version of Visual Studio. For convienance a zip file containing a "legacy" version that will run on XP can be found on github.  For VCC version 2.1.9.0 the vcc-2.1.9.0_legacy.zip contains binaries built for XP but the installer and the vcc-2.1.9.0.zip file contains binaries build for newer Windows systems.  </span>
+<span style="color:red"> IMPORTANT:  VCC versions starting with 2.1.9.0 will no longer run on XP unless built using a depreciated xp toolset. For convienance a zip file containing a "legacy" version that will run on XP can be found on github.  For VCC version 2.1.9.0 the vcc-2.1.9.0_legacy.zip contains binaries built for XP but the installer and the vcc-2.1.9.0.zip file contains binaries build for newer Windows systems.  </span>
 
 ## The VCC Installer
 
