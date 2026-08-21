@@ -1,18 +1,25 @@
 <h2 align="center">Vcc Change Log</h2>
 
-- VCC v2.1.9.3-pre3
-    - Correct GIME registor reads
-    - Reduce Vcc crashes when DLL's are loaded/unloaded - E.Jaquay
+- VCC v2.1.9.3  Aug/2026
+    - Add no-UAC-access manifest to project to eliminate Windows Defender trojan flagging.
+    - Correct CC flags display order in Processor State window.
+    - Improve Cartridge Menu - E. Jaquay
+    - Rework cartridge API. This breaks old DLL compatibility and forces the use of
+      v2.1.9.3 cartridge DLLs. C. Simpson, E. Jaquay
+    - Corrected GIME register reads
+    - Reduce VCC crashes when DLLs are loaded/unloaded - E. Jaquay
     - Dungeons of Daggorath audio and video fixes - Craig Alsop
     - SDC updates. Enable bank writes, disk file create, disk file
-      rename, delete disk, create directory, mount directoy, simulated
+      rename, delete disk, create directory, mount directory, simulated
       floppy reads (contras), SDK disk support, and next disk control dialog.
     - New MPI config moves slot inserts to config menu.
-    - Correct 6809 TFR/EXG - C.Simpson
-    - Code updates to newer and better C++ standards. Note: This requires the use of the v141_xp tool set for legacy Vcc builds. - C.Simpson, C.Allsop, E.Jaquay
-    - Enforce MPI port isolation (checkbox removed). Note: Disabling isotation is no longer required because Becker port functionality has been added to fD502.dll.
+    - Correct 6809 TFR/EXG - C. Simpson
+    - Use static library for common code to reduce duplication and improve consistency.
+    - Extensive code cleanups to modern standards - C. Simpson
+    - Convert all sources from C to C++ version 17
+    - Enforce MPI port isolation (checkbox removed). Note: Disabling isolation is no longer required because Becker port functionality has been added to fD502.dll.
     - Improvements to Cartridge Menu code.
-    - Many minor bug fixes.
+    - Many bug fixes.
 
 - VCC v2.1.9.2 Jun/2025
     - Improved interupt handling - C.Allsop
